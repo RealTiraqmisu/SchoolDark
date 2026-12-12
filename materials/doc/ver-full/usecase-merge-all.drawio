@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e" pages="9">
     <diagram id="2GiG-2USWJN6bCQwZDBz" name="all">
-        <mxGraphModel dx="4789" dy="3868" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="4050" dy="3868" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -613,7 +613,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="report-a4-v3" name="เล่มรายงาน (A4) รวม actor">
-        <mxGraphModel dx="1970" dy="1384" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="1600" dy="1384" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -884,7 +884,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="uc-adm" name="use case · งานรับสมัครนักเรียน">
-        <mxGraphModel dx="1823" dy="775" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="720" pageHeight="540" math="0" shadow="0">
+        <mxGraphModel dx="1616" dy="775" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="720" pageHeight="540" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -964,7 +964,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="uc-reg" name="use case · งานทะเบียนนักเรียน">
-        <mxGraphModel dx="2424" dy="1013" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="720" pageHeight="820" math="0" shadow="0">
+        <mxGraphModel dx="1616" dy="775" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="720" pageHeight="820" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1118,7 +1118,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="uc-set" name="use case · การตั้งค่า">
-        <mxGraphModel dx="919" dy="646" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="750" pageHeight="420" math="0" shadow="0">
+        <mxGraphModel dx="896" dy="775" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="750" pageHeight="420" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1174,7 +1174,7 @@
         </mxGraphModel>
     </diagram>
     <diagram name="Copy of เล่มรายงาน (A4) รวม actor" id="6q5D_r-PnNANNtQNERHF">
-        <mxGraphModel dx="1902" dy="1336" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="1996" dy="1384" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="KUHeU1UW0FRjGDPcZjPe-0"/>
                 <mxCell id="KUHeU1UW0FRjGDPcZjPe-1" parent="KUHeU1UW0FRjGDPcZjPe-0"/>
@@ -1445,7 +1445,7 @@
         </mxGraphModel>
     </diagram>
     <diagram name="Copy of Copy of เล่มรายงาน (A4) รวม actor" id="v43R9jX7O47HR5dNpWgT">
-        <mxGraphModel dx="638" dy="448" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="1996" dy="1384" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="zL5FXfw6eZPuyjjpEyLe-0"/>
                 <mxCell id="zL5FXfw6eZPuyjjpEyLe-1" parent="zL5FXfw6eZPuyjjpEyLe-0"/>
@@ -1716,7 +1716,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="7RyRwuq8Pb6iaHW0YbM8" name="actor hierarchy">
-        <mxGraphModel dx="276" dy="775" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="69" dy="775" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -1792,7 +1792,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="ie-howto" name="วิธีใช้ include-extend">
-        <mxGraphModel dx="1103" dy="775" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="974" dy="842" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>

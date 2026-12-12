@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e" pages="20">
     <diagram name="ER ทั้งระบบ (ต้นฉบับ · แก้ที่นี่ที่เดียว) v3" id="pg-master-v3">
-        <mxGraphModel dx="7869" dy="4888" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="7752" dy="5728" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -11430,7 +11430,7 @@
         </mxGraphModel>
     </diagram>
     <diagram name="Copy of ER ทั้งระบบ (ต้นฉบับ · แก้ที่นี่ที่เดียว) v3" id="BEvaaprRZ92RsksUyfKQ">
-        <mxGraphModel dx="8030" dy="4669" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="8868" dy="4692" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="JK8i8bq7FqXSCipR4cN1-0"/>
                 <mxCell id="JK8i8bq7FqXSCipR4cN1-1" parent="JK8i8bq7FqXSCipR4cN1-0"/>
