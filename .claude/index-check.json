@@ -1,0 +1,10 @@
+{
+  "checks": [
+    {
+      "name": "schooldark",
+      "index": ["materials/ai-bro/wiki/schooldark-index.md"],
+      "scan": ["materials/doc", "materials/ai-bro/wiki", "materials/ai-bro/raw", "materials/ai-bro/tools", "materials/ai-bro/TODO.md"],
+      "bulk": ["materials/ai-bro/raw/images", "materials/ai-bro/raw/team-books/team-a-final-proj1-images", "materials/ai-bro/raw/team-books/team-c-final-proj1-images"]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 """plan 257: แท็บ 10.1 เติมกิ่ง 'เจ้าหน้าที่ฝ่ายอื่น' + ขยายแถบบุคลากร (แตะเฉพาะ cell ของ plan 256/257)"""
 import re, sys
 sys.stdout.reconfigure(encoding="utf-8")
-SRC = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\ver-present\2026-11-11-thai-school-staff-structure.drawio"
+SRC = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\school-org\2026-11-11-thai-school-staff-structure.drawio"
 NAME = "10.1 org chart · ทีม B"
 t = open(SRC, encoding="utf-8").read()
 m = re.search(r'<diagram[^>]*name="' + re.escape(NAME) + r'".*?</diagram>', t, re.S)

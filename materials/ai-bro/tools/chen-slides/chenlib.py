@@ -2,7 +2,7 @@
 import io, re, sys
 from xml.sax.saxutils import escape
 sys.stdout.reconfigure(encoding="utf-8")
-SRC = io.open(r"C:\Users\noey\Desktop\SchoolDark\materials\doc\ver-doc\erd-hierarchical-chen-a4.drawio", encoding="utf-8").read()
+SRC = io.open(r"C:\Users\noey\Desktop\SchoolDark\materials\doc\erd\ver-doc\erd-hierarchical-chen-a4.drawio", encoding="utf-8").read()
 def _style(tab, cid):
     d = re.search(r'<diagram id="%s".*?</diagram>' % tab, SRC, re.S).group(0)
     m = re.search(r'id="%s"[^>]*?style="([^"]*)"' % cid, d) or re.search(r'style="([^"]*)"[^>]*?id="%s"' % cid, d)

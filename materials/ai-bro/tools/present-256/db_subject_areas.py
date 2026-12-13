@@ -1,7 +1,7 @@
 """plan 259: Subject Area Diagram ของฐานข้อมูล 5 กลุ่ม (เล่ม 3.4) · สร้างไฟล์ใหม่ (ไม่ทับถ้ามีอยู่แล้ว ยกเว้นส่ง --force)"""
 import sys, html, os
 sys.stdout.reconfigure(encoding="utf-8")
-OUT = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\ver-present\2026-11-17-db-subject-areas.drawio"
+OUT = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\erd\ver-present\2026-11-17-db-subject-areas.drawio"
 if os.path.exists(OUT) and "--force" not in sys.argv:
     sys.exit("file exists (use --force only if นายยังไม่ได้แก้ไฟล์ด้วยมือ)")
 FF = "fontFamily=TH SarabunPSK;html=1;whiteSpace=wrap;"

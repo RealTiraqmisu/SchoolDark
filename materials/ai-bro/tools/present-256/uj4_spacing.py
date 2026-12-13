@@ -2,7 +2,7 @@
 รันได้ครั้งเดียว: เช็กว่าเลน u4o ยังกว้างเท่าเดิม (2490) ก่อนแปลง"""
 import re, sys
 sys.stdout.reconfigure(encoding="utf-8")
-SRC = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\ver-present\2026-11-15-user-journey-old-vs-new.drawio"
+SRC = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\user-journey\2026-11-15-user-journey-old-vs-new.drawio"
 TAB = "เดิม vs ใหม่ · ส่งออกรายชื่อไปแข่ง"
 OLD_P, NEW_P, X0 = 310, 400, 30
 ROW2_OLD, DY = 270, 60

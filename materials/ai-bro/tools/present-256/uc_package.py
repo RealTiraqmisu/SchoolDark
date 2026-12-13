@@ -2,7 +2,7 @@
 รันได้ครั้งเดียว: ถ้าเจอ sys-boundary ในแท็บใดแล้วจะหยุด"""
 import re, sys
 sys.stdout.reconfigure(encoding="utf-8")
-F = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\ver-present\2026-11-17-usecase-package.drawio"
+F = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\usecase\ver-present\2026-11-17-usecase-package.drawio"
 TAB_H = 30
 SYS_B = "ระบบบริหารจัดการข้อมูลหลักและงานทะเบียนโรงเรียน (Service B)"
 SYS_ALL = "ระบบบริหารจัดการข้อมูลหลักและงานทะเบียนโรงเรียน (รวม 3 กลุ่มงาน A · B · C)"

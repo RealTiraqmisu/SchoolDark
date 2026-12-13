@@ -105,7 +105,7 @@ def extract_image(p, rid: str, images_dir: Path, seen_images: dict) -> str | Non
     if target not in seen_images:
         out_path.write_bytes(part.blob)
         seen_images[target] = out_path
-    # markdown lives in materials/ai-bro/, images in materials/ai-bro/images/
+    # markdown lives in materials/ai-bro/raw/, images in materials/ai-bro/raw/images/
     return f"![{target}](images/{target})"
 
 
@@ -249,8 +249,8 @@ def main():
     front = [
         f"<!-- AUTO-GENERATED from '{src.name}' (docx last modified {src_mtime}) · converted {now} -->",
         "<!-- Do not hand-edit: this file is the single source of truth (SRS / project documentation) for AI agents working in the SchoolDark repo. Edit the Word file instead. -->",
-        "<!-- Source rule: every .docx in materials/ai-bro/doc/ is a project file; convert the NEWEST one (sort by last modified, skip ~$ lock files). -->",
-        "<!-- Regenerate with: python materials/ai-bro/tools/convert_docx_to_md.py \"materials/ai-bro/doc/<newest>.docx\" materials/ai-bro/final-report.md materials/ai-bro/images -->",
+        "<!-- Source rule: every .docx in materials/ai-bro/raw/word/ is a project file; convert the NEWEST one (sort by last modified, skip ~$ lock files). -->",
+        "<!-- Regenerate with: python materials/ai-bro/tools/convert_docx_to_md.py \"materials/ai-bro/raw/word/<newest>.docx\" materials/ai-bro/raw/final-report.md materials/ai-bro/raw/images -->",
         "",
         toc,
         "",

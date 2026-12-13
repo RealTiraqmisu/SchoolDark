@@ -3,7 +3,7 @@
 รันซ้ำไม่ได้ (assert) · สร้างใหม่ให้รันกับ backup-2026-11-17/2026-11-15-user-journey-old-vs-new.before-272c.drawio"""
 import re, sys
 sys.stdout.reconfigure(encoding="utf-8")
-F = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\ver-present\2026-11-15-user-journey-old-vs-new.drawio"
+F = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\user-journey\2026-11-15-user-journey-old-vs-new.drawio"
 SRC = "เดิม vs ใหม่ · ส่งออกรายชื่อไปแข่ง (ชิดกัน)"
 NEW = "เดิม vs ใหม่ · ส่งออกรายชื่อไปแข่ง (กล่องสูง)"
 BW, BH, GAP, RGAP = 190, 280, 40, 70   # กล่องกว้าง สูง ช่องว่างแนวนอน ช่องว่างระหว่างแถว
