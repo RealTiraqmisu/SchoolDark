@@ -2,7 +2,7 @@
 แถวบน g1 g2 g3 · แถวล่าง g5 (ซ้าย) g4 (ใต้ g3) · รันซ้ำได้ (ตั้งค่าตำแหน่งแบบกำหนดตายตัว)"""
 import re, sys
 sys.stdout.reconfigure(encoding="utf-8")
-F = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\ver-present\2026-11-17-db-subject-areas.drawio"
+F = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\erd\ver-present\2026-11-17-db-subject-areas.drawio"
 t = open(F, encoding="utf-8").read()
 m = re.search(r'<diagram id="dbsa1".*?</diagram>', t, re.S)
 b = m.group(0)

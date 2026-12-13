@@ -1,7 +1,7 @@
 """plan 257: เพิ่มแท็บ user journey 'เดิม vs ใหม่ · ส่งออกรายชื่อไปแข่ง' ต่อท้ายไฟล์ (ไม่แตะแท็บเดิม)"""
 import sys, html
 sys.stdout.reconfigure(encoding="utf-8")
-SRC = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\ver-present\2026-11-15-user-journey-old-vs-new.drawio"
+SRC = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\user-journey\2026-11-15-user-journey-old-vs-new.drawio"
 TAB = "เดิม vs ใหม่ · ส่งออกรายชื่อไปแข่ง"
 
 F = "fontFamily=TH SarabunPSK;fontSize=30;html=1;whiteSpace=wrap;"

@@ -2,7 +2,7 @@
 รันซ้ำไม่ได้ (assert) · ถ้าจะสร้างใหม่ให้รันกับไฟล์สำรอง backup-2026-11-17/2026-11-15-user-journey-old-vs-new.before-272.drawio"""
 import re, sys
 sys.stdout.reconfigure(encoding="utf-8")
-F = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\ver-present\2026-11-15-user-journey-old-vs-new.drawio"
+F = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\user-journey\2026-11-15-user-journey-old-vs-new.drawio"
 NEW = "เดิม vs ใหม่ · ส่งออกรายชื่อไปแข่ง (ชิดกัน)"
 d = open(F, encoding="utf-8").read()
 assert f'name="{NEW}"' not in d

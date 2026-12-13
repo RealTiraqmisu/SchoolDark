@@ -1,7 +1,7 @@
 """plan 268: เพิ่มแท็บ 'เส้นทางบุคลากรหนึ่งคน · ภาพรวม' ในไฟล์ staff-record-flow (สไตล์เดียวกับ journey นักเรียน · ข้าวหลามตัด)"""
 import sys, html
 sys.stdout.reconfigure(encoding="utf-8")
-F2 = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\ver-present\2026-11-15-staff-record-flow.drawio"
+F2 = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\swimlane\ver-present\2026-11-15-staff-record-flow.drawio"
 TAB = "เส้นทางบุคลากรหนึ่งคน · ภาพรวม"
 d = open(F2, encoding="utf-8").read()
 assert f'name="{TAB}"' not in d

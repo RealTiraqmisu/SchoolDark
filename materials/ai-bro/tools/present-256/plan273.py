@@ -2,7 +2,7 @@
 รันซ้ำไม่ได้ (assert) · สร้างใหม่ให้รันกับ backup-2026-11-17/2026-11-11-thai-school-staff-structure.before-273.drawio"""
 import re, sys
 sys.stdout.reconfigure(encoding="utf-8")
-F = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\ver-present\2026-11-11-thai-school-staff-structure.drawio"
+F = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\school-org\2026-11-11-thai-school-staff-structure.drawio"
 SRC = "10.1 org chart · ทีม B"
 NEW = "10.1 org chart · ทีม B · ฝ่ายอื่นจาง"
 d = open(F, encoding="utf-8").read()

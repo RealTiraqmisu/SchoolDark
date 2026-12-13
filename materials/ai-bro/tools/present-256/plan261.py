@@ -1,9 +1,9 @@
 """plan 261: (1) กรอบระบบ use case -> SakooSite (5 แท็บ B) (2) แท็บ Subject Area แบบครบทุกตาราง ต่อท้ายไฟล์"""
 import re, sys, html
 sys.stdout.reconfigure(encoding="utf-8")
-UC = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\ver-present\2026-11-17-usecase-package.drawio"
-DB = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\ver-present\2026-11-17-db-subject-areas.drawio"
-BOOK = r"C:\Users\noey\Desktop\SchoolDark\materials\ai-bro\final-report.md"
+UC = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\usecase\ver-present\2026-11-17-usecase-package.drawio"
+DB = r"C:\Users\noey\Desktop\SchoolDark\materials\doc\erd\ver-present\2026-11-17-db-subject-areas.drawio"
+BOOK = r"C:\Users\noey\Desktop\SchoolDark\materials\ai-bro\raw\final-report.md"
 OLDNAME = "ระบบบริหารจัดการข้อมูลหลักและงานทะเบียนโรงเรียน (Service B)"
 
 # (1) rename boundary
