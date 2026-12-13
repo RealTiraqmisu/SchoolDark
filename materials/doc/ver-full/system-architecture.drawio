@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e" pages="5" scale="10" border="0">
     <diagram name="System Architecture" id="sd-arch-lr">
-        <mxGraphModel dx="2111" dy="2306" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="880" background="#ffffff" math="0" shadow="0">
+        <mxGraphModel dx="458" dy="346" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="880" background="#ffffff" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -241,7 +241,7 @@
         </mxGraphModel>
     </diagram>
     <diagram name="Service B (Component Diagram · ฉบับทางการ)" id="sd-arch-svc-b-formal">
-        <mxGraphModel dx="380" dy="415" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="700" pageHeight="984" background="#ffffff" math="0" shadow="0">
+        <mxGraphModel dx="663" dy="500" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="700" pageHeight="984" background="#ffffff" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -260,10 +260,10 @@
                 <mxCell id="f_api" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontStyle=1;align=right;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=3;fontFamily=TH SarabunPSK;fontSize=17;" value="API Layer (Routers)" vertex="1">
                     <mxGeometry height="175" width="630" x="35" y="290" as="geometry"/>
                 </mxCell>
-                <mxCell id="f_r0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=TH SarabunPSK;fontSize=17;" value="&lt;b&gt;ยืนยันตัวตนและสิทธิ์&lt;/b&gt;&lt;div&gt;(endpoint สำหรับ login และขอ token)&lt;b&gt;&lt;/b&gt;&lt;/div&gt;" vertex="1">
+                <mxCell id="f_r0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=TH SarabunPSK;fontSize=17;" value="&lt;b&gt;ยืนยันตัวตนและสิทธิ์&lt;/b&gt;&lt;div&gt;&lt;b&gt;(endpoint สำหรับ login&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;และขอ token)&lt;/b&gt;&lt;/div&gt;" vertex="1">
                     <mxGeometry height="60" width="196" x="45" y="325" as="geometry"/>
                 </mxCell>
-                <mxCell id="f_r1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=TH SarabunPSK;fontSize=17;" value="&lt;b&gt;Internal API&lt;br&gt;(สำหรับ Service&amp;nbsp;&lt;span class=&quot;a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none&quot; style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); caret-color: rgb(0, 0, 0); --Ys-XuQ: none; font-kerning: normal;&quot;&gt;Academic&lt;/span&gt;&lt;span class=&quot;a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none&quot; style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); caret-color: rgb(0, 0, 0); --Ys-XuQ: none; font-kerning: normal; color: rgb(63, 63, 63);&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;,&lt;/font&gt;&lt;/span&gt;&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;span class=&quot;a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none&quot; style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); caret-color: rgb(0, 0, 0); --Ys-XuQ: none; font-kerning: normal;&quot;&gt;Student Support&lt;/span&gt;)&lt;/b&gt;&lt;/div&gt;" vertex="1">
+                <mxCell id="f_r1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=TH SarabunPSK;fontSize=17;" value="&lt;b&gt;Internal API&lt;br&gt;(สำหรับ Service&amp;nbsp;&lt;span class=&quot;a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none&quot; style=&quot;color: rgb(63, 63, 63); scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); caret-color: rgb(0, 0, 0); --Ys-XuQ: none; font-kerning: normal;&quot;&gt;Academic&lt;/span&gt;&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;span class=&quot;a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none&quot; style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); caret-color: rgb(0, 0, 0); --Ys-XuQ: none; font-kerning: normal; color: rgb(63, 63, 63);&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;และ&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;/b&gt;&lt;b style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;&lt;span class=&quot;a_GcMg font-feature-liga-off font-feature-clig-off font-feature-calt-off text-decoration-none text-strikethrough-none&quot; style=&quot;scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); caret-color: rgb(0, 0, 0); --Ys-XuQ: none; font-kerning: normal; color: rgb(63, 63, 63);&quot;&gt;Student Support&lt;/span&gt;)&lt;/b&gt;&lt;/div&gt;" vertex="1">
                     <mxGeometry height="60" width="196" x="251" y="325" as="geometry"/>
                 </mxCell>
                 <mxCell id="f_r2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=TH SarabunPSK;fontSize=17;" value="&lt;b&gt;ระบบรับสมัคร&lt;/b&gt;" vertex="1">
@@ -297,7 +297,7 @@
                         <mxPoint x="55" y="-29" as="offset"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="f_iam" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=3;fontFamily=TH SarabunPSK;fontSize=17;" value="IAM&lt;div&gt;ตรวจ JWT และ ตรวจสิทธิ์ตามบทบาท&lt;/div&gt;" vertex="1">
+                <mxCell id="f_iam" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=2;fontColor=#000000;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=3;fontFamily=TH SarabunPSK;fontSize=17;" value="IAM&amp;nbsp;&lt;span style=&quot;font-weight: normal; color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;ตรวจ JWT และ ตรวจสิทธิ์ตามบทบาท&lt;/span&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;และรายบุคคล&lt;/span&gt;" vertex="1">
                     <mxGeometry height="80" width="125" x="540" y="530" as="geometry"/>
                 </mxCell>
                 <mxCell id="f_data" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontStyle=1;align=right;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=3;fontFamily=TH SarabunPSK;fontSize=17;" value="Data Access" vertex="1">
@@ -320,7 +320,7 @@
                 <mxCell id="f_w1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=TH SarabunPSK;fontSize=17;" value="&lt;b&gt;Tasks&lt;/b&gt;&lt;br&gt;ส่งอีเมล OTP, สร้างเอกสาร PDF" vertex="1">
                     <mxGeometry height="60" width="220" x="430" y="723" as="geometry"/>
                 </mxCell>
-                <mxCell id="f_pg" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=TH SarabunPSK;fontSize=17;" value="PostgreSQL&lt;br&gt;Schema: admission" vertex="1">
+                <mxCell id="f_pg" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=TH SarabunPSK;fontSize=17;" value="PostgreSQL&lt;br&gt;Schema: registry" vertex="1">
                     <mxGeometry height="80" width="140" x="20" y="860" as="geometry"/>
                 </mxCell>
                 <mxCell id="f_minio" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1;fontColor=#000000;fontFamily=TH SarabunPSK;fontSize=17;" value="MinIO&lt;br&gt;(Object Storage)" vertex="1">
@@ -335,12 +335,12 @@
                 <mxCell id="f_e1" edge="1" parent="1" source="f_portal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=17;labelBackgroundColor=#FFFFFF;fontFamily=TH SarabunPSK;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="f_nginx" value="① HTTPS">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="f_e2" edge="1" parent="1" source="f_nginx" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=17;labelBackgroundColor=#FFFFFF;fontFamily=TH SarabunPSK;exitX=0.5;exitY=1;entryX=0.626984126984127;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="f_api" value="② HTTPS · /api/admission">
+                <mxCell id="f_e2" edge="1" parent="1" source="f_nginx" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=17;labelBackgroundColor=#FFFFFF;fontFamily=TH SarabunPSK;exitX=0.5;exitY=1;entryX=0.626984126984127;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;" target="f_api" value="② /api/registry">
                     <mxGeometry relative="1" x="-0.3846" as="geometry">
                         <mxPoint as="offset"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="f_e3" edge="1" parent="1" source="f_ac" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=17;labelBackgroundColor=#FFFFFF;fontFamily=TH SarabunPSK;exitX=0.4;exitY=1;entryX=0.4846938775510204;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;dashed=1;dashPattern=6 3;" target="f_r0" value="③ ยืนยันสิทธิ์">
+                <mxCell id="f_e3" edge="1" parent="1" source="f_ac" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=17;labelBackgroundColor=#FFFFFF;fontFamily=TH SarabunPSK;exitX=0.4;exitY=1;entryX=0.4846938775510204;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;dashed=1;dashPattern=6 3;" target="f_r0" value="③&amp;nbsp;&lt;span style=&quot;color: rgb(63, 63, 63); font-size: 16px; background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;ตรวจ token เอง&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;font-size: 16px; background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); color: rgb(63, 63, 63);&quot;&gt;โดย&lt;/span&gt;&lt;span style=&quot;font-size: 16px; scrollbar-color: rgba(168, 169, 170, 0.52) rgb(18, 19, 20); background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: rgb(63, 63, 63);&quot;&gt;ใช้ Public Key&lt;/span&gt;">
                     <mxGeometry relative="1" x="-0.5152" as="geometry">
                         <mxPoint as="offset"/>
                     </mxGeometry>
@@ -399,7 +399,7 @@
         </mxGraphModel>
     </diagram>
     <diagram name="Service B (ฉบับเอกสาร)" id="sd-arch-svc-b-doc">
-        <mxGraphModel dx="1137" dy="799" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="792" background="#f5f5f5" math="0" shadow="0">
+        <mxGraphModel dx="1100" dy="830" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="792" background="#f5f5f5" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
