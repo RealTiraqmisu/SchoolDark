@@ -1,13 +1,12 @@
 <mxfile host="65bd71144e" pages="20">
     <diagram name="ER ทั้งระบบ (ต้นฉบับ · แก้ที่นี่ที่เดียว) v3" id="pg-master-v3">
-        <mxGraphModel dx="3599" dy="1815" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="6545" dy="3517" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
                 <mxCell id="v3-tb-pg-master-h1" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=14;fontStyle=1;fontColor=#b91c1c;" value="ER ทั้งระบบ (ต้นฉบับ) · ทุกตาราง ทุกคอลัมน์ · แก้ที่แท็บนี้ที่เดียว · แท็บ &quot;ER · …&quot; รายฟีเจอร์สร้างจากแท็บนี้ด้วยสคริปต์ (ห้ามแก้ที่นั่น) · plan 211 · 2026-11-06 · ยังไม่ตรวจใน draw.io" vertex="1">
                     <mxGeometry height="30" width="3300" x="-1500" y="-190" as="geometry"/>
                 </mxCell>
-                
                 <mxCell id="v3-tb-pg-master-h3" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#1d4ed8;" value="ตารางอยู่แท็บย่อยไหน — รับสมัคร (9): admission_round course_plan exam_room application applicant_address applicant_guardian applicant_health application_document application_status_history · ทะเบียนนักเรียน (7): student student_address student_health student_guardian student_class_history classroom classroom_homeroom_teacher · ตั้งค่าโรงเรียน (12): EducationLevels AcademicYears Semesters SchoolSchedule SchoolCalendar study_program school_room system_setting field_definition student_column_setting email_template activity_log · บุคลากร (13): Employees Education RoyalDecorations License ToeicScore JobDetails Training FamilyMember Address SubDistricts Districts Provinces Countries · ลา/บัตร (6): student_leave_type student_leave_setting_type student_leave_setting_approver student_leave_form student_leave_approval tardy_slip" vertex="1">
                     <mxGeometry height="70" width="3300" x="-1500" y="-100" as="geometry"/>
                 </mxCell>
@@ -431,12 +430,12 @@
                 <mxCell id="v3-tb-pg-master-education_level-r4" parent="v3-tb-pg-master-education_level" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="320" y="110" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-education_level-r4c0" parent="v3-tb-pg-master-education_level-r4" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=#d5e8d4;strokeColor=#82b366;connectable=0;fontColor=#1d4ed8;" value="FK" vertex="1">
+                <mxCell id="v3-tb-pg-master-education_level-r4c0" parent="v3-tb-pg-master-education_level-r4" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=none;strokeColor=#e6d9a8;connectable=0;fontColor=#1d4ed8;" value="FK" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-education_level-r4c1" parent="v3-tb-pg-master-education_level-r4" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=#d5e8d4;strokeColor=#82b366;connectable=0;" value="education_stage_id" vertex="1">
+                <mxCell id="v3-tb-pg-master-education_level-r4c1" parent="v3-tb-pg-master-education_level-r4" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=none;strokeColor=#e6d9a8;connectable=0;" value="education_stage_id" vertex="1">
                     <mxGeometry height="20" width="160" x="50" as="geometry">
                         <mxRectangle height="20" width="160" as="alternateBounds"/>
                     </mxGeometry>
@@ -449,12 +448,12 @@
                 <mxCell id="v3-tb-pg-master-education_level-r6" parent="v3-tb-pg-master-education_level" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="320" y="130" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-education_level-r6c0" parent="v3-tb-pg-master-education_level-r6" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=#d5e8d4;strokeColor=#e6d9a8;connectable=0;fontColor=#1d4ed8;" value="FK" vertex="1">
+                <mxCell id="v3-tb-pg-master-education_level-r6c0" parent="v3-tb-pg-master-education_level-r6" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=none;strokeColor=#e6d9a8;connectable=0;fontColor=#1d4ed8;" value="FK" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-education_level-r6c1" parent="v3-tb-pg-master-education_level-r6" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=#d5e8d4;strokeColor=#e6d9a8;connectable=0;" value="next_education_level_id" vertex="1">
+                <mxCell id="v3-tb-pg-master-education_level-r6c1" parent="v3-tb-pg-master-education_level-r6" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=none;strokeColor=#e6d9a8;connectable=0;" value="next_education_level_id" vertex="1">
                     <mxGeometry height="20" width="160" x="50" as="geometry">
                         <mxRectangle height="20" width="160" as="alternateBounds"/>
                     </mxGeometry>
@@ -1088,12 +1087,12 @@
                 <mxCell id="v3-tb-pg-master-JobDetails-r2" parent="v3-tb-pg-master-JobDetails" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="320" y="70" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-JobDetails-r2c0" parent="v3-tb-pg-master-JobDetails-r2" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=#d5e8d4;strokeColor=#82b366;connectable=0;fontColor=#1d4ed8;" value="FK" vertex="1">
+                <mxCell id="v3-tb-pg-master-JobDetails-r2c0" parent="v3-tb-pg-master-JobDetails-r2" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=none;strokeColor=#e6d9a8;connectable=0;fontColor=#1d4ed8;" value="FK" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-JobDetails-r2c1" parent="v3-tb-pg-master-JobDetails-r2" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=#d5e8d4;strokeColor=#82b366;connectable=0;" value="position_id" vertex="1">
+                <mxCell id="v3-tb-pg-master-JobDetails-r2c1" parent="v3-tb-pg-master-JobDetails-r2" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=none;strokeColor=#e6d9a8;connectable=0;" value="position_id" vertex="1">
                     <mxGeometry height="20" width="140" x="50" as="geometry">
                         <mxRectangle height="20" width="140" as="alternateBounds"/>
                     </mxGeometry>
@@ -1106,12 +1105,12 @@
                 <mxCell id="v3-tb-pg-master-JobDetails-r3" parent="v3-tb-pg-master-JobDetails" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="320" y="90" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-JobDetails-r3c0" parent="v3-tb-pg-master-JobDetails-r3" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=#d5e8d4;strokeColor=#82b366;connectable=0;fontColor=#1d4ed8;" value="FK" vertex="1">
+                <mxCell id="v3-tb-pg-master-JobDetails-r3c0" parent="v3-tb-pg-master-JobDetails-r3" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=none;strokeColor=#e6d9a8;connectable=0;fontColor=#1d4ed8;" value="FK" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-JobDetails-r3c1" parent="v3-tb-pg-master-JobDetails-r3" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=#d5e8d4;strokeColor=#82b366;connectable=0;" value="department_id" vertex="1">
+                <mxCell id="v3-tb-pg-master-JobDetails-r3c1" parent="v3-tb-pg-master-JobDetails-r3" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=none;strokeColor=#e6d9a8;connectable=0;" value="department_id" vertex="1">
                     <mxGeometry height="20" width="140" x="50" as="geometry">
                         <mxRectangle height="20" width="140" as="alternateBounds"/>
                     </mxGeometry>
@@ -1124,12 +1123,12 @@
                 <mxCell id="v3-tb-pg-master-JobDetails-staffType" parent="v3-tb-pg-master-JobDetails" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="320" y="110" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-JobDetails-staffTypec0" parent="v3-tb-pg-master-JobDetails-staffType" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=#d5e8d4;strokeColor=#82b366;connectable=0;fontColor=#1d4ed8;" value="FK" vertex="1">
+                <mxCell id="v3-tb-pg-master-JobDetails-staffTypec0" parent="v3-tb-pg-master-JobDetails-staffType" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=none;strokeColor=#e6d9a8;connectable=0;fontColor=#1d4ed8;" value="FK" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-JobDetails-staffTypec1" parent="v3-tb-pg-master-JobDetails-staffType" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=#d5e8d4;strokeColor=#82b366;connectable=0;" value="staff_type_id" vertex="1">
+                <mxCell id="v3-tb-pg-master-JobDetails-staffTypec1" parent="v3-tb-pg-master-JobDetails-staffType" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=none;strokeColor=#e6d9a8;connectable=0;" value="staff_type_id" vertex="1">
                     <mxGeometry height="20" width="140" x="50" as="geometry">
                         <mxRectangle height="20" width="140" as="alternateBounds"/>
                     </mxGeometry>
@@ -2258,12 +2257,12 @@
                 <mxCell id="v3-tb-pg-master-Semesters-r2" parent="v3-tb-pg-master-Semesters" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="320" y="70" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-Semesters-r2c0" parent="v3-tb-pg-master-Semesters-r2" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fontColor=#7c3aed;fillColor=#d5e8d4;strokeColor=#999999;connectable=0;" value="UK" vertex="1">
+                <mxCell id="v3-tb-pg-master-Semesters-r2c0" parent="v3-tb-pg-master-Semesters-r2" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fontColor=#7c3aed;fillColor=none;strokeColor=#999999;connectable=0;" value="UK" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-Semesters-r2c1" parent="v3-tb-pg-master-Semesters-r2" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=#d5e8d4;strokeColor=#999999;connectable=0;" value="semester_no" vertex="1">
+                <mxCell id="v3-tb-pg-master-Semesters-r2c1" parent="v3-tb-pg-master-Semesters-r2" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=none;strokeColor=#999999;connectable=0;" value="semester_no" vertex="1">
                     <mxGeometry height="20" width="140" x="50" as="geometry">
                         <mxRectangle height="20" width="140" as="alternateBounds"/>
                     </mxGeometry>
@@ -2461,12 +2460,12 @@
                 <mxCell id="v3-tb-pg-master-SchoolSchedule-r1" parent="v3-tb-pg-master-SchoolSchedule" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="345" y="50" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-SchoolSchedule-r1c0" parent="v3-tb-pg-master-SchoolSchedule-r1" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fontColor=#1d4ed8;fillColor=#d5e8d4;strokeColor=#e6d9a8;connectable=0;" value="FK" vertex="1">
+                <mxCell id="v3-tb-pg-master-SchoolSchedule-r1c0" parent="v3-tb-pg-master-SchoolSchedule-r1" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fontColor=#1d4ed8;fillColor=none;strokeColor=#e6d9a8;connectable=0;" value="FK" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-SchoolSchedule-r1c1" parent="v3-tb-pg-master-SchoolSchedule-r1" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=#d5e8d4;strokeColor=#e6d9a8;connectable=0;" value="semester_id" vertex="1">
+                <mxCell id="v3-tb-pg-master-SchoolSchedule-r1c1" parent="v3-tb-pg-master-SchoolSchedule-r1" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=none;strokeColor=#e6d9a8;connectable=0;" value="semester_id" vertex="1">
                     <mxGeometry height="20" width="165" x="50" as="geometry">
                         <mxRectangle height="20" width="165" as="alternateBounds"/>
                     </mxGeometry>
@@ -2632,12 +2631,12 @@
                 <mxCell id="v3-tb-pg-master-SchoolCalendar-r1" parent="v3-tb-pg-master-SchoolCalendar" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;strokeColor=#9673a6;" value="" vertex="1">
                     <mxGeometry height="20" width="320" y="50" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-SchoolCalendar-r1c0" parent="v3-tb-pg-master-SchoolCalendar-r1" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fontColor=#1d4ed8;fillColor=#d5e8d4;strokeColor=#82b366;connectable=0;" value="FK" vertex="1">
+                <mxCell id="v3-tb-pg-master-SchoolCalendar-r1c0" parent="v3-tb-pg-master-SchoolCalendar-r1" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fontColor=#1d4ed8;fillColor=none;strokeColor=#e6d9a8;connectable=0;" value="FK" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-SchoolCalendar-r1c1" parent="v3-tb-pg-master-SchoolCalendar-r1" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=#d5e8d4;strokeColor=#82b366;connectable=0;" value="academic_year" vertex="1">
+                <mxCell id="v3-tb-pg-master-SchoolCalendar-r1c1" parent="v3-tb-pg-master-SchoolCalendar-r1" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=none;strokeColor=#e6d9a8;connectable=0;" value="academic_year" vertex="1">
                     <mxGeometry height="20" width="140" x="50" as="geometry">
                         <mxRectangle height="20" width="140" as="alternateBounds"/>
                     </mxGeometry>
@@ -2965,12 +2964,12 @@
                 <mxCell id="v3-tb-pg-master-student_leave_setting_approver-r1" parent="v3-tb-pg-master-student_leave_setting_approver" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="380" y="50" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student_leave_setting_approver-r1c0" parent="v3-tb-pg-master-student_leave_setting_approver-r1" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fontColor=#1d4ed8;fillColor=#d5e8d4;strokeColor=#e6d9a8;connectable=0;" value="FK" vertex="1">
+                <mxCell id="v3-tb-pg-master-student_leave_setting_approver-r1c0" parent="v3-tb-pg-master-student_leave_setting_approver-r1" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fontColor=#1d4ed8;fillColor=none;strokeColor=#cdb6d6;connectable=0;" value="FK" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student_leave_setting_approver-r1c1" parent="v3-tb-pg-master-student_leave_setting_approver-r1" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=#d5e8d4;strokeColor=#e6d9a8;connectable=0;" value="student_leave_setting_type_id" vertex="1">
+                <mxCell id="v3-tb-pg-master-student_leave_setting_approver-r1c1" parent="v3-tb-pg-master-student_leave_setting_approver-r1" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=none;strokeColor=#cdb6d6;connectable=0;" value="student_leave_setting_type_id" vertex="1">
                     <mxGeometry height="20" width="200" x="50" as="geometry">
                         <mxRectangle height="20" width="200" as="alternateBounds"/>
                     </mxGeometry>
@@ -2983,12 +2982,12 @@
                 <mxCell id="v3-tb-pg-master-student_leave_setting_approver-r2" parent="v3-tb-pg-master-student_leave_setting_approver" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="380" y="70" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student_leave_setting_approver-r2c0" parent="v3-tb-pg-master-student_leave_setting_approver-r2" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fontColor=#1d4ed8;fillColor=#d5e8d4;strokeColor=#e6d9a8;connectable=0;" value="FK" vertex="1">
+                <mxCell id="v3-tb-pg-master-student_leave_setting_approver-r2c0" parent="v3-tb-pg-master-student_leave_setting_approver-r2" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fontColor=#1d4ed8;fillColor=none;strokeColor=#cdb6d6;connectable=0;" value="FK" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student_leave_setting_approver-r2c1" parent="v3-tb-pg-master-student_leave_setting_approver-r2" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=#d5e8d4;strokeColor=#e6d9a8;connectable=0;" value="student_leave_type_id" vertex="1">
+                <mxCell id="v3-tb-pg-master-student_leave_setting_approver-r2c1" parent="v3-tb-pg-master-student_leave_setting_approver-r2" style="shape=partialRectangle;top=0;left=0;bottom=1;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;right=1;fillColor=none;strokeColor=#cdb6d6;connectable=0;" value="student_leave_type_id" vertex="1">
                     <mxGeometry height="20" width="200" x="50" as="geometry">
                         <mxRectangle height="20" width="200" as="alternateBounds"/>
                     </mxGeometry>
@@ -3541,12 +3540,12 @@
                 <mxCell id="v3-tb-pg-master-admission_round-d0" parent="v3-tb-pg-master-admission_round" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="270" y="90" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-admission_round-d0c0" parent="v3-tb-pg-master-admission_round-d0" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-admission_round-d0c0" parent="v3-tb-pg-master-admission_round-d0" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-admission_round-d0c1" parent="v3-tb-pg-master-admission_round-d0" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="apply_start" vertex="1">
+                <mxCell id="v3-tb-pg-master-admission_round-d0c1" parent="v3-tb-pg-master-admission_round-d0" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="apply_start" vertex="1">
                     <mxGeometry height="20" width="110" x="50" as="geometry">
                         <mxRectangle height="20" width="110" as="alternateBounds"/>
                     </mxGeometry>
@@ -3559,12 +3558,12 @@
                 <mxCell id="v3-tb-pg-master-admission_round-d1" parent="v3-tb-pg-master-admission_round" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="270" y="110" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-admission_round-d1c0" parent="v3-tb-pg-master-admission_round-d1" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-admission_round-d1c0" parent="v3-tb-pg-master-admission_round-d1" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-admission_round-d1c1" parent="v3-tb-pg-master-admission_round-d1" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="apply_end" vertex="1">
+                <mxCell id="v3-tb-pg-master-admission_round-d1c1" parent="v3-tb-pg-master-admission_round-d1" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="apply_end" vertex="1">
                     <mxGeometry height="20" width="110" x="50" as="geometry">
                         <mxRectangle height="20" width="110" as="alternateBounds"/>
                     </mxGeometry>
@@ -3577,12 +3576,12 @@
                 <mxCell id="v3-tb-pg-master-admission_round-d2" parent="v3-tb-pg-master-admission_round" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="270" y="130" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-admission_round-d2c0" parent="v3-tb-pg-master-admission_round-d2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-admission_round-d2c0" parent="v3-tb-pg-master-admission_round-d2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-admission_round-d2c1" parent="v3-tb-pg-master-admission_round-d2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="exam_date" vertex="1">
+                <mxCell id="v3-tb-pg-master-admission_round-d2c1" parent="v3-tb-pg-master-admission_round-d2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="exam_date" vertex="1">
                     <mxGeometry height="20" width="110" x="50" as="geometry">
                         <mxRectangle height="20" width="110" as="alternateBounds"/>
                     </mxGeometry>
@@ -3595,12 +3594,12 @@
                 <mxCell id="v3-tb-pg-master-admission_round-d3" parent="v3-tb-pg-master-admission_round" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="270" y="150" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-admission_round-d3c0" parent="v3-tb-pg-master-admission_round-d3" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-admission_round-d3c0" parent="v3-tb-pg-master-admission_round-d3" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-admission_round-d3c1" parent="v3-tb-pg-master-admission_round-d3" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="announce_date" vertex="1">
+                <mxCell id="v3-tb-pg-master-admission_round-d3c1" parent="v3-tb-pg-master-admission_round-d3" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="announce_date" vertex="1">
                     <mxGeometry height="20" width="110" x="50" as="geometry">
                         <mxRectangle height="20" width="110" as="alternateBounds"/>
                     </mxGeometry>
@@ -3613,12 +3612,12 @@
                 <mxCell id="v3-tb-pg-master-admission_round-d4" parent="v3-tb-pg-master-admission_round" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="270" y="170" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-admission_round-d4c0" parent="v3-tb-pg-master-admission_round-d4" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-admission_round-d4c0" parent="v3-tb-pg-master-admission_round-d4" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-admission_round-d4c1" parent="v3-tb-pg-master-admission_round-d4" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="report_date" vertex="1">
+                <mxCell id="v3-tb-pg-master-admission_round-d4c1" parent="v3-tb-pg-master-admission_round-d4" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="report_date" vertex="1">
                     <mxGeometry height="20" width="110" x="50" as="geometry">
                         <mxRectangle height="20" width="110" as="alternateBounds"/>
                     </mxGeometry>
@@ -3631,12 +3630,12 @@
                 <mxCell id="v3-tb-pg-master-admission_round-d5" parent="v3-tb-pg-master-admission_round" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="270" y="190" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-admission_round-d5c0" parent="v3-tb-pg-master-admission_round-d5" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-admission_round-d5c0" parent="v3-tb-pg-master-admission_round-d5" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-admission_round-d5c1" parent="v3-tb-pg-master-admission_round-d5" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="enroll_date" vertex="1">
+                <mxCell id="v3-tb-pg-master-admission_round-d5c1" parent="v3-tb-pg-master-admission_round-d5" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="enroll_date" vertex="1">
                     <mxGeometry height="20" width="110" x="50" as="geometry">
                         <mxRectangle height="20" width="110" as="alternateBounds"/>
                     </mxGeometry>
@@ -3730,12 +3729,12 @@
                 <mxCell id="v3-tb-pg-master-study_program-r2" parent="v3-tb-pg-master-study_program" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="290" y="70" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-study_program-r2c0" parent="v3-tb-pg-master-study_program-r2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;fontColor=#1d4ed8;" value="FK" vertex="1">
+                <mxCell id="v3-tb-pg-master-study_program-r2c0" parent="v3-tb-pg-master-study_program-r2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;fontColor=#1d4ed8;" value="FK" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-study_program-r2c1" parent="v3-tb-pg-master-study_program-r2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="education_stage_id" vertex="1">
+                <mxCell id="v3-tb-pg-master-study_program-r2c1" parent="v3-tb-pg-master-study_program-r2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="education_stage_id" vertex="1">
                     <mxGeometry height="20" width="130" x="50" as="geometry">
                         <mxRectangle height="20" width="130" as="alternateBounds"/>
                     </mxGeometry>
@@ -4045,12 +4044,12 @@
                 <mxCell id="v3-tb-pg-master-school_room-r2" parent="v3-tb-pg-master-school_room" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="280" y="70" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-school_room-r2c0" parent="v3-tb-pg-master-school_room-r2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;fontColor=#1d4ed8;" value="FK" vertex="1">
+                <mxCell id="v3-tb-pg-master-school_room-r2c0" parent="v3-tb-pg-master-school_room-r2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#999999;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;fontColor=#1d4ed8;" value="FK" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-school_room-r2c1" parent="v3-tb-pg-master-school_room-r2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="building_id" vertex="1">
+                <mxCell id="v3-tb-pg-master-school_room-r2c1" parent="v3-tb-pg-master-school_room-r2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#999999;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="building_id" vertex="1">
                     <mxGeometry height="20" width="110" x="50" as="geometry">
                         <mxRectangle height="20" width="110" as="alternateBounds"/>
                     </mxGeometry>
@@ -5737,12 +5736,12 @@
                 <mxCell id="v3-tb-pg-master-application_document-r2" parent="v3-tb-pg-master-application_document" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="310" y="70" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-application_document-r2c0" parent="v3-tb-pg-master-application_document-r2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;fontColor=#1d4ed8;connectable=0;" value="FK" vertex="1">
+                <mxCell id="v3-tb-pg-master-application_document-r2c0" parent="v3-tb-pg-master-application_document-r2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;fontColor=#1d4ed8;connectable=0;" value="FK" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-application_document-r2c1" parent="v3-tb-pg-master-application_document-r2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="field_definition_id" vertex="1">
+                <mxCell id="v3-tb-pg-master-application_document-r2c1" parent="v3-tb-pg-master-application_document-r2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="field_definition_id" vertex="1">
                     <mxGeometry height="20" width="120" x="50" as="geometry">
                         <mxRectangle height="20" width="120" as="alternateBounds"/>
                     </mxGeometry>
@@ -6304,12 +6303,12 @@
                 <mxCell id="v3-tb-pg-master-student-n1" parent="v3-tb-pg-master-student" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="350" y="150" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-n1c0" parent="v3-tb-pg-master-student-n1" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-n1c0" parent="v3-tb-pg-master-student-n1" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-n1c1" parent="v3-tb-pg-master-student-n1" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="first_name_en" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-n1c1" parent="v3-tb-pg-master-student-n1" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="first_name_en" vertex="1">
                     <mxGeometry height="20" width="170" x="50" as="geometry">
                         <mxRectangle height="20" width="170" as="alternateBounds"/>
                     </mxGeometry>
@@ -6322,12 +6321,12 @@
                 <mxCell id="v3-tb-pg-master-student-n2" parent="v3-tb-pg-master-student" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="350" y="170" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-n2c0" parent="v3-tb-pg-master-student-n2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-n2c0" parent="v3-tb-pg-master-student-n2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-n2c1" parent="v3-tb-pg-master-student-n2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="last_name_en" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-n2c1" parent="v3-tb-pg-master-student-n2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="last_name_en" vertex="1">
                     <mxGeometry height="20" width="170" x="50" as="geometry">
                         <mxRectangle height="20" width="170" as="alternateBounds"/>
                     </mxGeometry>
@@ -6376,12 +6375,12 @@
                 <mxCell id="v3-tb-pg-master-student-n3" parent="v3-tb-pg-master-student" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="350" y="230" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-n3c0" parent="v3-tb-pg-master-student-n3" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-n3c0" parent="v3-tb-pg-master-student-n3" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-n3c1" parent="v3-tb-pg-master-student-n3" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="email" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-n3c1" parent="v3-tb-pg-master-student-n3" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="email" vertex="1">
                     <mxGeometry height="20" width="170" x="50" as="geometry">
                         <mxRectangle height="20" width="170" as="alternateBounds"/>
                     </mxGeometry>
@@ -6394,12 +6393,12 @@
                 <mxCell id="v3-tb-pg-master-student-n4" parent="v3-tb-pg-master-student" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="350" y="250" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-n4c0" parent="v3-tb-pg-master-student-n4" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-n4c0" parent="v3-tb-pg-master-student-n4" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-n4c1" parent="v3-tb-pg-master-student-n4" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="phone_number" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-n4c1" parent="v3-tb-pg-master-student-n4" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="phone_number" vertex="1">
                     <mxGeometry height="20" width="170" x="50" as="geometry">
                         <mxRectangle height="20" width="170" as="alternateBounds"/>
                     </mxGeometry>
@@ -6412,12 +6411,12 @@
                 <mxCell id="v3-tb-pg-master-student-n5" parent="v3-tb-pg-master-student" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="350" y="270" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-n5c0" parent="v3-tb-pg-master-student-n5" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-n5c0" parent="v3-tb-pg-master-student-n5" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-n5c1" parent="v3-tb-pg-master-student-n5" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="ethnicity" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-n5c1" parent="v3-tb-pg-master-student-n5" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="ethnicity" vertex="1">
                     <mxGeometry height="20" width="170" x="50" as="geometry">
                         <mxRectangle height="20" width="170" as="alternateBounds"/>
                     </mxGeometry>
@@ -6484,12 +6483,12 @@
                 <mxCell id="v3-tb-pg-master-student-r13" parent="v3-tb-pg-master-student" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="350" y="350" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-r13c0" parent="v3-tb-pg-master-student-r13" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-r13c0" parent="v3-tb-pg-master-student-r13" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-r13c1" parent="v3-tb-pg-master-student-r13" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="entry_date" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-r13c1" parent="v3-tb-pg-master-student-r13" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="entry_date" vertex="1">
                     <mxGeometry height="20" width="170" x="50" as="geometry">
                         <mxRectangle height="20" width="170" as="alternateBounds"/>
                     </mxGeometry>
@@ -6502,12 +6501,12 @@
                 <mxCell id="v3-tb-pg-master-student-r26" parent="v3-tb-pg-master-student" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="350" y="370" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-r26c0" parent="v3-tb-pg-master-student-r26" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-r26c0" parent="v3-tb-pg-master-student-r26" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-r26c1" parent="v3-tb-pg-master-student-r26" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="graduation_date" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-r26c1" parent="v3-tb-pg-master-student-r26" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="graduation_date" vertex="1">
                     <mxGeometry height="20" width="170" x="50" as="geometry">
                         <mxRectangle height="20" width="170" as="alternateBounds"/>
                     </mxGeometry>
@@ -6610,12 +6609,12 @@
                 <mxCell id="v3-tb-pg-master-student-r19" parent="v3-tb-pg-master-student" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="350" y="490" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-r19c0" parent="v3-tb-pg-master-student-r19" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-r19c0" parent="v3-tb-pg-master-student-r19" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-r19c1" parent="v3-tb-pg-master-student-r19" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="prev_school_name" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-r19c1" parent="v3-tb-pg-master-student-r19" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="prev_school_name" vertex="1">
                     <mxGeometry height="20" width="170" x="50" as="geometry">
                         <mxRectangle height="20" width="170" as="alternateBounds"/>
                     </mxGeometry>
@@ -6682,12 +6681,12 @@
                 <mxCell id="v3-tb-pg-master-student-r23" parent="v3-tb-pg-master-student" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="350" y="570" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-r23c0" parent="v3-tb-pg-master-student-r23" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-r23c0" parent="v3-tb-pg-master-student-r23" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-r23c1" parent="v3-tb-pg-master-student-r23" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="prev_school_province" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-r23c1" parent="v3-tb-pg-master-student-r23" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="prev_school_province" vertex="1">
                     <mxGeometry height="20" width="170" x="50" as="geometry">
                         <mxRectangle height="20" width="170" as="alternateBounds"/>
                     </mxGeometry>
@@ -6700,12 +6699,12 @@
                 <mxCell id="v3-tb-pg-master-student-r24" parent="v3-tb-pg-master-student" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="350" y="590" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-r24c0" parent="v3-tb-pg-master-student-r24" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-r24c0" parent="v3-tb-pg-master-student-r24" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-r24c1" parent="v3-tb-pg-master-student-r24" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="prev_degree" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-r24c1" parent="v3-tb-pg-master-student-r24" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="prev_degree" vertex="1">
                     <mxGeometry height="20" width="170" x="50" as="geometry">
                         <mxRectangle height="20" width="170" as="alternateBounds"/>
                     </mxGeometry>
@@ -6718,12 +6717,12 @@
                 <mxCell id="v3-tb-pg-master-student-r25" parent="v3-tb-pg-master-student" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="350" y="610" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-r25c0" parent="v3-tb-pg-master-student-r25" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-r25c0" parent="v3-tb-pg-master-student-r25" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-r25c1" parent="v3-tb-pg-master-student-r25" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="gpax" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-r25c1" parent="v3-tb-pg-master-student-r25" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="gpax" vertex="1">
                     <mxGeometry height="20" width="170" x="50" as="geometry">
                         <mxRectangle height="20" width="170" as="alternateBounds"/>
                     </mxGeometry>
@@ -6736,12 +6735,12 @@
                 <mxCell id="v3-tb-pg-master-student-n6" parent="v3-tb-pg-master-student" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="350" y="630" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-n6c0" parent="v3-tb-pg-master-student-n6" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-n6c0" parent="v3-tb-pg-master-student-n6" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student-n6c1" parent="v3-tb-pg-master-student-n6" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="extra_fields" vertex="1">
+                <mxCell id="v3-tb-pg-master-student-n6c1" parent="v3-tb-pg-master-student-n6" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6c9e8;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="extra_fields" vertex="1">
                     <mxGeometry height="20" width="170" x="50" as="geometry">
                         <mxRectangle height="20" width="170" as="alternateBounds"/>
                     </mxGeometry>
@@ -7191,12 +7190,12 @@
                 <mxCell id="v3-tb-pg-master-student_address-r3" parent="v3-tb-pg-master-student_address" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="310" y="90" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student_address-r3c0" parent="v3-tb-pg-master-student_address-r3" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-student_address-r3c0" parent="v3-tb-pg-master-student_address-r3" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6d7ae;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student_address-r3c1" parent="v3-tb-pg-master-student_address-r3" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="house_code" vertex="1">
+                <mxCell id="v3-tb-pg-master-student_address-r3c1" parent="v3-tb-pg-master-student_address-r3" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6d7ae;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="house_code" vertex="1">
                     <mxGeometry height="20" width="110" x="50" as="geometry">
                         <mxRectangle height="20" width="110" as="alternateBounds"/>
                     </mxGeometry>
@@ -7299,12 +7298,12 @@
                 <mxCell id="v3-tb-pg-master-student_address-phone" parent="v3-tb-pg-master-student_address" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="310" y="210" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student_address-phonec0" parent="v3-tb-pg-master-student_address-phone" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-student_address-phonec0" parent="v3-tb-pg-master-student_address-phone" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6d7ae;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student_address-phonec1" parent="v3-tb-pg-master-student_address-phone" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="phone_number" vertex="1">
+                <mxCell id="v3-tb-pg-master-student_address-phonec1" parent="v3-tb-pg-master-student_address-phone" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b6d7ae;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="phone_number" vertex="1">
                     <mxGeometry height="20" width="110" x="50" as="geometry">
                         <mxRectangle height="20" width="110" as="alternateBounds"/>
                     </mxGeometry>
@@ -9209,12 +9208,12 @@
                 <mxCell id="v3-tb-pg-master-education_stage-r5" parent="v3-tb-pg-master-education_stage" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="320" y="130" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-education_stage-r5c0" parent="v3-tb-pg-master-education_stage-r5" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
+                <mxCell id="v3-tb-pg-master-education_stage-r5c0" parent="v3-tb-pg-master-education_stage-r5" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b9d9b3;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-education_stage-r5c1" parent="v3-tb-pg-master-education_stage-r5" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="is_active" vertex="1">
+                <mxCell id="v3-tb-pg-master-education_stage-r5c1" parent="v3-tb-pg-master-education_stage-r5" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b9d9b3;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="is_active" vertex="1">
                     <mxGeometry height="20" width="160" x="50" as="geometry">
                         <mxRectangle height="20" width="160" as="alternateBounds"/>
                     </mxGeometry>
@@ -9371,12 +9370,12 @@
                 <mxCell id="v3-tb-pg-master-student_document-r2" parent="v3-tb-pg-master-student_document" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;fillColor=none;collapsible=0;dropTarget=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=0;" value="" vertex="1">
                     <mxGeometry height="20" width="310" y="70" as="geometry"/>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student_document-r2c0" parent="v3-tb-pg-master-student_document-r2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;fontColor=#1d4ed8;connectable=0;" value="FK" vertex="1">
+                <mxCell id="v3-tb-pg-master-student_document-r2c0" parent="v3-tb-pg-master-student_document-r2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b9d9b3;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;fontColor=#1d4ed8;connectable=0;" value="FK" vertex="1">
                     <mxGeometry height="20" width="50" as="geometry">
                         <mxRectangle height="20" width="50" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="v3-tb-pg-master-student_document-r2c1" parent="v3-tb-pg-master-student_document-r2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="field_definition_id" vertex="1">
+                <mxCell id="v3-tb-pg-master-student_document-r2c1" parent="v3-tb-pg-master-student_document-r2" style="shape=partialRectangle;top=0;left=0;right=1;bottom=1;fillColor=none;strokeColor=#b9d9b3;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;whiteSpace=wrap;html=1;fontSize=11;connectable=0;" value="field_definition_id" vertex="1">
                     <mxGeometry height="20" width="120" x="50" as="geometry">
                         <mxRectangle height="20" width="120" as="alternateBounds"/>
                     </mxGeometry>
@@ -11496,11 +11495,176 @@
                 <mxCell id="v3-tb-pg-master-email_template-mergenote" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#1a1a1a;strokeColor=none;fontColor=#ffffff;fontSize=11;rounded=1;arcSize=10;" value="⚠️ ชน &lt;font color=&quot;#FACC15&quot;&gt;&lt;b&gt;C&lt;/b&gt;&lt;/font&gt;: Notification" vertex="1">
                     <mxGeometry height="22" width="280" x="740" y="2396" as="geometry"/>
                 </mxCell>
-            <mxCell id="v3-legend" parent="1" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;container=1;collapsible=0;" value="" vertex="1"><mxGeometry x="-1660" y="3340" width="760" height="422" as="geometry"/></mxCell><mxCell id="v3-legend-title" parent="v3-legend" style="text;html=1;align=left;verticalAlign=middle;fontSize=18;fontStyle=1;fontColor=#111111;spacingLeft=4;" value="คำอธิบายสี (สีประจำทีม)" vertex="1"><mxGeometry x="16" y="10" width="500" height="32" as="geometry"/></mxCell><mxCell id="v3-legend-team0" parent="v3-legend" style="rounded=1;arcSize=20;fillColor=#2DD4BF;strokeColor=none;" value="" vertex="1"><mxGeometry x="16" y="56" width="28" height="22" as="geometry"/></mxCell><mxCell id="v3-legend-team0-t" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ทีม A ฟ้าเขียว" vertex="1"><mxGeometry x="48" y="50" width="200" height="34" as="geometry"/></mxCell><mxCell id="v3-legend-team1" parent="v3-legend" style="rounded=1;arcSize=20;fillColor=#F87171;strokeColor=none;" value="" vertex="1"><mxGeometry x="256" y="56" width="28" height="22" as="geometry"/></mxCell><mxCell id="v3-legend-team1-t" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ทีม B (เรา) แดง" vertex="1"><mxGeometry x="288" y="50" width="200" height="34" as="geometry"/></mxCell><mxCell id="v3-legend-team2" parent="v3-legend" style="rounded=1;arcSize=20;fillColor=#FACC15;strokeColor=none;" value="" vertex="1"><mxGeometry x="496" y="56" width="28" height="22" as="geometry"/></mxCell><mxCell id="v3-legend-team2-t" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ทีม C เหลือง" vertex="1"><mxGeometry x="528" y="50" width="200" height="34" as="geometry"/></mxCell><mxCell id="v3-legend-s0" parent="v3-legend" style="rounded=1;arcSize=8;fillColor=#1a1a1a;strokeColor=none;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;html=1;fontColor=#F87171;" value="ชื่อตาราง" vertex="1"><mxGeometry x="16" y="103" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend-d0" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="หัวตารางดำ + ชื่อแดง = ตารางของเรา (B) ที่ merge กับทีมอื่นแล้ว" vertex="1"><mxGeometry x="196" y="100" width="548" height="36" as="geometry"/></mxCell><mxCell id="v3-legend-s1" parent="v3-legend" style="rounded=1;arcSize=8;fillColor=#1a1a1a;strokeColor=none;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;html=1;fontColor=#2DD4BF;" value="ชื่อตาราง" vertex="1"><mxGeometry x="16" y="147" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend-d1" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="หัวตารางดำ + ชื่อฟ้าเขียว = ตารางของทีม A ที่เราเอามาใช้" vertex="1"><mxGeometry x="196" y="144" width="548" height="36" as="geometry"/></mxCell><mxCell id="v3-legend-s2" parent="v3-legend" style="rounded=1;arcSize=8;fillColor=#1a1a1a;strokeColor=none;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;html=1;fontColor=#FACC15;" value="ชื่อตาราง" vertex="1"><mxGeometry x="16" y="191" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend-d2" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="หัวตารางดำ + ชื่อเหลือง = ตารางของทีม C" vertex="1"><mxGeometry x="196" y="188" width="548" height="36" as="geometry"/></mxCell><mxCell id="v3-legend-s3" parent="v3-legend" style="rounded=1;arcSize=8;fillColor=#1a1a1a;strokeColor=none;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;html=1;fontColor=#ffffff;" value="ชื่อตาราง" vertex="1"><mxGeometry x="16" y="235" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend-d3" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="หัวตารางดำ + ชื่อขาว = ชนกับทีมอื่นแน่ แต่ยังไม่ได้ตกลง (ต้องคุยต่อ)" vertex="1"><mxGeometry x="196" y="232" width="548" height="36" as="geometry"/></mxCell><mxCell id="v3-legend-s4" parent="v3-legend" style="rounded=0;fillColor=#2DD4BF;strokeColor=#999999;fontColor=#000000;fontSize=12;align=left;spacingLeft=6;verticalAlign=middle;html=1;" value="column_name" vertex="1"><mxGeometry x="16" y="279" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend-d4" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="แถวพื้นสีทีม ตัวหนังสือดำ = คอลัมน์ที่เพิ่ม/เปลี่ยนเพราะทีมนั้นขอ (สีพื้นบอกว่าทีมไหน)" vertex="1"><mxGeometry x="196" y="276" width="548" height="36" as="geometry"/></mxCell><mxCell id="v3-legend-s5" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#1a1a1a;strokeColor=none;fontColor=#ffffff;fontSize=11;rounded=1;arcSize=10;" value="✓ merge A ← …" vertex="1"><mxGeometry x="16" y="323" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend-d5" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ป้ายดำเหนือ/ใต้ตาราง = merge มาจากตารางไหน (✓) หรือชนกับทีมไหน (⚠️)" vertex="1"><mxGeometry x="196" y="320" width="548" height="36" as="geometry"/></mxCell><mxCell id="v3-legend-s6" parent="v3-legend" style="rounded=1;arcSize=8;fillColor=#ffe6cc;strokeColor=#d79b00;dashed=1;fontColor=#777777;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="(เดิม) ชื่อตาราง" vertex="1"><mxGeometry x="16" y="367" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend-d6" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="กล่อง (เดิม) พื้นส้มอ่อน กรอบประ = หน้าตาตารางของเราก่อน merge · เส้นประเทาชี้ไปตารางใหม่" vertex="1"><mxGeometry x="196" y="364" width="548" height="36" as="geometry"/></mxCell><mxCell id="v3-legend2" parent="1" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;container=1;collapsible=0;" value="" vertex="1"><mxGeometry x="-880" y="3340" width="1360" height="556" as="geometry"/></mxCell><mxCell id="v3-legend2-title" parent="v3-legend2" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#111111;spacingLeft=4;" value="สีของตาราง (ทีม B)" vertex="1"><mxGeometry x="16" y="10" width="600" height="34" as="geometry"/></mxCell><mxCell id="v3-legend2-hint" parent="v3-legend2" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontStyle=2;fontColor=#666666;spacingLeft=4;" value="สีหัวตารางบอกว่าตารางอยู่กลุ่มไหน และใครเป็นคนทำ · ตารางที่หัวเปลี่ยนเป็นสีดำแล้ว ดูสีทีมในกล่องซ้ายมือ" vertex="1"><mxGeometry x="16" y="44" width="1328" height="22" as="geometry"/></mxCell><mxCell id="v3-legend2-c0" parent="v3-legend2" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;fontColor=#ffffff;spacingLeft=10;rounded=1;arcSize=12;strokeColor=none;fillColor=#3b6fb6;" value="ตารางของเนยสด" vertex="1"><mxGeometry x="16" y="76" width="656" height="34" as="geometry"/></mxCell><mxCell id="v3-legend2-c0-s0" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#000000;" value="admission_round" vertex="1"><mxGeometry x="16" y="127" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend2-c0-d0" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ฟ้า = รับสมัคร · ใบสมัคร (application · applicant_*)" vertex="1"><mxGeometry x="194" y="122" width="478" height="40" as="geometry"/></mxCell><mxCell id="v3-legend2-c0-s1" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#000000;" value="student_health" vertex="1"><mxGeometry x="16" y="175" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend2-c0-d1" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ฟ้า = ข้อมูลนักเรียนที่คัดลอกจากใบสมัครตอนมอบตัว (student_address · student_health · student_status_history)" vertex="1"><mxGeometry x="194" y="170" width="478" height="40" as="geometry"/></mxCell><mxCell id="v3-legend2-c0-s2" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#000000;" value="system_setting" vertex="1"><mxGeometry x="16" y="223" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend2-c0-d2" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ฟ้า = ตั้งค่ากลาง (system_setting · field_definition · student_column_setting)" vertex="1"><mxGeometry x="194" y="218" width="478" height="40" as="geometry"/></mxCell><mxCell id="v3-legend2-c1" parent="v3-legend2" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;fontColor=#ffffff;spacingLeft=10;rounded=1;arcSize=12;strokeColor=none;fillColor=#a8860f;" value="ตารางของแคร์" vertex="1"><mxGeometry x="688" y="76" width="656" height="34" as="geometry"/></mxCell><mxCell id="v3-legend2-c1-s0" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontColor=#000000;" value="school_data" vertex="1"><mxGeometry x="688" y="127" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend2-c1-d0" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ส้ม = ตั้งค่าโรงเรียน (school_data · school_schedule · study_program)" vertex="1"><mxGeometry x="866" y="122" width="478" height="40" as="geometry"/></mxCell><mxCell id="v3-legend2-c1-s1" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontColor=#000000;" value="province" vertex="1"><mxGeometry x="688" y="175" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend2-c1-d1" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ชมพู = ข้อมูลอ้างอิงที่อยู่ (country · province · district · sub_district)" vertex="1"><mxGeometry x="866" y="170" width="478" height="40" as="geometry"/></mxCell><mxCell id="v3-legend2-c1-s2" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#000000;" value="education" vertex="1"><mxGeometry x="688" y="223" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend2-c1-d2" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="เหลืองอ่อน = ข้อมูลบุคลากร (education · license · training · family_member · address)" vertex="1"><mxGeometry x="866" y="218" width="478" height="40" as="geometry"/></mxCell><mxCell id="v3-legend2-c1-s3" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontColor=#000000;" value="staff_type" vertex="1"><mxGeometry x="688" y="271" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend2-c1-d3" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="เขียว = ตั้งค่าบุคลากร (staff_type · shift · signatory)" vertex="1"><mxGeometry x="866" y="266" width="478" height="40" as="geometry"/></mxCell><mxCell id="v3-legend2-c1-s4" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontColor=#000000;" value="student_leave_type" vertex="1"><mxGeometry x="688" y="319" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend2-c1-d4" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ม่วง = ลา/บัตร ต้องถามก่อน (ยังไม่มีไฟล์ final ของแคร์)" vertex="1"><mxGeometry x="866" y="314" width="478" height="40" as="geometry"/></mxCell><mxCell id="v3-legend2-div" parent="v3-legend2" style="line;strokeWidth=1;direction=south;html=1;strokeColor=#cccccc;dashed=1;" value="" vertex="1"><mxGeometry x="676" y="76" width="8" height="286" as="geometry"/></mxCell><mxCell id="v3-legend2-sample" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontColor=#666666;dashed=1;" value="ตัวอย่างข้อมูล …" vertex="1"><mxGeometry x="16" y="373" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend2-sample-t" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="เทาเส้นประ = ตารางตัวอย่างข้อมูล ไม่ใช่ตารางจริง (ไม่ใช่ของฝั่งไหน)" vertex="1"><mxGeometry x="194" y="368" width="656" height="40" as="geometry"/></mxCell><mxCell id="v3-legend2-sec2" parent="v3-legend2" style="text;html=1;align=left;verticalAlign=middle;fontSize=15;fontStyle=1;fontColor=#444444;spacingLeft=4;" value="ในตาราง" vertex="1"><mxGeometry x="16" y="424" width="400" height="28" as="geometry"/></mxCell><mxCell id="v3-legend2-i0" parent="v3-legend2" style="rounded=0;fillColor=#d5e8d4;strokeColor=#999999;fontColor=#000000;fontSize=12;align=left;spacingLeft=6;verticalAlign=middle;html=1;" value="column_name" vertex="1"><mxGeometry x="16" y="461" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend2-i0-t" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="แถวพื้นเขียว = คอลัมน์ที่เพิ่ม/เปลี่ยนจากการ grill · เส้นเขียว = ความสัมพันธ์ที่เพิ่มจาก grill" vertex="1"><mxGeometry x="194" y="458" width="478" height="36" as="geometry"/></mxCell><mxCell id="v3-legend2-i1" parent="v3-legend2" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontStyle=1;rounded=0;fillColor=#ffffff;strokeColor=#999999;" value="&lt;font color=&quot;#000000&quot;&gt;PK&lt;/font&gt; · &lt;font color=&quot;#1d4ed8&quot;&gt;FK&lt;/font&gt; · &lt;font color=&quot;#7c3aed&quot;&gt;UK&lt;/font&gt;" vertex="1"><mxGeometry x="688" y="461" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend2-i1-t" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="PK = คีย์หลัก (ดำ) · FK = คีย์อ้างอิง (น้ำเงิน) · UK = ห้ามซ้ำ (ม่วง)" vertex="1"><mxGeometry x="866" y="458" width="478" height="36" as="geometry"/></mxCell><mxCell id="v3-legend2-i2" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#eef4fd;strokeColor=none;fontColor=#555555;fontSize=11;rounded=1;arcSize=10;" value="คำอธิบายตาราง 🟡" vertex="1"><mxGeometry x="16" y="505" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend2-i2-t" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="กล่องสีจางเหนือตาราง = คำอธิบายตาราง (สีตามกลุ่ม) · 🟡 = คำอธิบายที่เลขาเขียนเอง รอตรวจ" vertex="1"><mxGeometry x="194" y="502" width="478" height="36" as="geometry"/></mxCell><mxCell id="v3-legend2-i3" parent="v3-legend2" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontColor=#666666;fillColor=#ffffff;strokeColor=#999999;rounded=0;" value="—————&lt;" vertex="1"><mxGeometry x="688" y="505" width="170" height="30" as="geometry"/></mxCell><mxCell id="v3-legend2-i3-t" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="เส้นปลายตีนกา = ฝั่ง &quot;หลาย&quot; ของความสัมพันธ์" vertex="1"><mxGeometry x="866" y="502" width="478" height="36" as="geometry"/></mxCell></root>
+                <mxCell id="v3-legend" parent="1" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;container=1;collapsible=0;" value="" vertex="1">
+                    <mxGeometry height="422" width="760" x="-1660" y="3340" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-title" parent="v3-legend" style="text;html=1;align=left;verticalAlign=middle;fontSize=18;fontStyle=1;fontColor=#111111;spacingLeft=4;" value="คำอธิบายสี (สีประจำทีม)" vertex="1">
+                    <mxGeometry height="32" width="500" x="16" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-team0" parent="v3-legend" style="rounded=1;arcSize=20;fillColor=#2DD4BF;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="22" width="28" x="16" y="56" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-team0-t" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ทีม A ฟ้าเขียว" vertex="1">
+                    <mxGeometry height="34" width="200" x="48" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-team1" parent="v3-legend" style="rounded=1;arcSize=20;fillColor=#F87171;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="22" width="28" x="256" y="56" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-team1-t" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ทีม B (เรา) แดง" vertex="1">
+                    <mxGeometry height="34" width="200" x="288" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-team2" parent="v3-legend" style="rounded=1;arcSize=20;fillColor=#FACC15;strokeColor=none;" value="" vertex="1">
+                    <mxGeometry height="22" width="28" x="496" y="56" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-team2-t" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ทีม C เหลือง" vertex="1">
+                    <mxGeometry height="34" width="200" x="528" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-s0" parent="v3-legend" style="rounded=1;arcSize=8;fillColor=#1a1a1a;strokeColor=none;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;html=1;fontColor=#F87171;" value="ชื่อตาราง" vertex="1">
+                    <mxGeometry height="30" width="170" x="16" y="103" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-d0" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="หัวตารางดำ + ชื่อแดง = ตารางของเรา (B) ที่ merge กับทีมอื่นแล้ว" vertex="1">
+                    <mxGeometry height="36" width="548" x="196" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-s1" parent="v3-legend" style="rounded=1;arcSize=8;fillColor=#1a1a1a;strokeColor=none;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;html=1;fontColor=#2DD4BF;" value="ชื่อตาราง" vertex="1">
+                    <mxGeometry height="30" width="170" x="16" y="147" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-d1" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="หัวตารางดำ + ชื่อฟ้าเขียว = ตารางของทีม A ที่เราเอามาใช้" vertex="1">
+                    <mxGeometry height="36" width="548" x="196" y="144" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-s2" parent="v3-legend" style="rounded=1;arcSize=8;fillColor=#1a1a1a;strokeColor=none;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;html=1;fontColor=#FACC15;" value="ชื่อตาราง" vertex="1">
+                    <mxGeometry height="30" width="170" x="16" y="191" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-d2" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="หัวตารางดำ + ชื่อเหลือง = ตารางของทีม C" vertex="1">
+                    <mxGeometry height="36" width="548" x="196" y="188" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-s3" parent="v3-legend" style="rounded=1;arcSize=8;fillColor=#1a1a1a;strokeColor=none;fontStyle=1;fontSize=13;align=center;verticalAlign=middle;html=1;fontColor=#ffffff;" value="ชื่อตาราง" vertex="1">
+                    <mxGeometry height="30" width="170" x="16" y="235" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-d3" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="หัวตารางดำ + ชื่อขาว = ชนกับทีมอื่นแน่ แต่ยังไม่ได้ตกลง (ต้องคุยต่อ)" vertex="1">
+                    <mxGeometry height="36" width="548" x="196" y="232" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-s4" parent="v3-legend" style="rounded=0;fillColor=#2DD4BF;strokeColor=#999999;fontColor=#000000;fontSize=12;align=left;spacingLeft=6;verticalAlign=middle;html=1;" value="column_name" vertex="1">
+                    <mxGeometry height="30" width="170" x="16" y="279" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-d4" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="แถวพื้นสีทีม ตัวหนังสือดำ = คอลัมน์ที่เพิ่ม/เปลี่ยนเพราะทีมนั้นขอ (สีพื้นบอกว่าทีมไหน)" vertex="1">
+                    <mxGeometry height="36" width="548" x="196" y="276" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-s5" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#1a1a1a;strokeColor=none;fontColor=#ffffff;fontSize=11;rounded=1;arcSize=10;" value="✓ merge A ← …" vertex="1">
+                    <mxGeometry height="30" width="170" x="16" y="323" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-d5" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ป้ายดำเหนือ/ใต้ตาราง = merge มาจากตารางไหน (✓) หรือชนกับทีมไหน (⚠️)" vertex="1">
+                    <mxGeometry height="36" width="548" x="196" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-s6" parent="v3-legend" style="rounded=1;arcSize=8;fillColor=#ffe6cc;strokeColor=#d79b00;dashed=1;fontColor=#777777;fontSize=12;fontStyle=1;align=center;verticalAlign=middle;html=1;" value="(เดิม) ชื่อตาราง" vertex="1">
+                    <mxGeometry height="30" width="170" x="16" y="367" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend-d6" parent="v3-legend" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="กล่อง (เดิม) พื้นส้มอ่อน กรอบประ = หน้าตาตารางของเราก่อน merge · เส้นประเทาชี้ไปตารางใหม่" vertex="1">
+                    <mxGeometry height="36" width="548" x="196" y="364" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2" parent="1" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;container=1;collapsible=0;" value="" vertex="1">
+                    <mxGeometry height="556" width="1360" x="-880" y="3340" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-title" parent="v3-legend2" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#111111;spacingLeft=4;" value="สีของตาราง (ทีม B)" vertex="1">
+                    <mxGeometry height="34" width="600" x="16" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-hint" parent="v3-legend2" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontStyle=2;fontColor=#666666;spacingLeft=4;" value="สีหัวตารางบอกว่าตารางอยู่กลุ่มไหน และใครเป็นคนทำ · ตารางที่หัวเปลี่ยนเป็นสีดำแล้ว ดูสีทีมในกล่องซ้ายมือ" vertex="1">
+                    <mxGeometry height="22" width="1328" x="16" y="44" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c0" parent="v3-legend2" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;fontColor=#ffffff;spacingLeft=10;rounded=1;arcSize=12;strokeColor=none;fillColor=#3b6fb6;" value="ตารางของเนยสด" vertex="1">
+                    <mxGeometry height="34" width="656" x="16" y="76" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c0-s0" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#000000;" value="admission_round" vertex="1">
+                    <mxGeometry height="30" width="170" x="16" y="127" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c0-d0" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ฟ้า = รับสมัคร · ใบสมัคร (application · applicant_*)" vertex="1">
+                    <mxGeometry height="40" width="478" x="194" y="122" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c0-s1" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#000000;" value="student_health" vertex="1">
+                    <mxGeometry height="30" width="170" x="16" y="175" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c0-d1" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ฟ้า = ข้อมูลนักเรียนที่คัดลอกจากใบสมัครตอนมอบตัว (student_address · student_health · student_status_history)" vertex="1">
+                    <mxGeometry height="40" width="478" x="194" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c0-s2" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontColor=#000000;" value="system_setting" vertex="1">
+                    <mxGeometry height="30" width="170" x="16" y="223" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c0-d2" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ฟ้า = ตั้งค่ากลาง (system_setting · field_definition · student_column_setting)" vertex="1">
+                    <mxGeometry height="40" width="478" x="194" y="218" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c1" parent="v3-legend2" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;fontColor=#ffffff;spacingLeft=10;rounded=1;arcSize=12;strokeColor=none;fillColor=#a8860f;" value="ตารางของแคร์" vertex="1">
+                    <mxGeometry height="34" width="656" x="688" y="76" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c1-s0" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontColor=#000000;" value="school_data" vertex="1">
+                    <mxGeometry height="30" width="170" x="688" y="127" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c1-d0" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ส้ม = ตั้งค่าโรงเรียน (school_data · school_schedule · study_program)" vertex="1">
+                    <mxGeometry height="40" width="478" x="866" y="122" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c1-s1" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontColor=#000000;" value="province" vertex="1">
+                    <mxGeometry height="30" width="170" x="688" y="175" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c1-d1" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ชมพู = ข้อมูลอ้างอิงที่อยู่ (country · province · district · sub_district)" vertex="1">
+                    <mxGeometry height="40" width="478" x="866" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c1-s2" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontColor=#000000;" value="education" vertex="1">
+                    <mxGeometry height="30" width="170" x="688" y="223" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c1-d2" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="เหลืองอ่อน = ข้อมูลบุคลากร (education · license · training · family_member · address)" vertex="1">
+                    <mxGeometry height="40" width="478" x="866" y="218" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c1-s3" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontColor=#000000;" value="staff_type" vertex="1">
+                    <mxGeometry height="30" width="170" x="688" y="271" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c1-d3" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="เขียว = ตั้งค่าบุคลากร (staff_type · shift · signatory)" vertex="1">
+                    <mxGeometry height="40" width="478" x="866" y="266" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c1-s4" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontColor=#000000;" value="student_leave_type" vertex="1">
+                    <mxGeometry height="30" width="170" x="688" y="319" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-c1-d4" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="ม่วง = ลา/บัตร ต้องถามก่อน (ยังไม่มีไฟล์ final ของแคร์)" vertex="1">
+                    <mxGeometry height="40" width="478" x="866" y="314" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-div" parent="v3-legend2" style="line;strokeWidth=1;direction=south;html=1;strokeColor=#cccccc;dashed=1;" value="" vertex="1">
+                    <mxGeometry height="286" width="8" x="676" y="76" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-sample" parent="v3-legend2" style="rounded=1;arcSize=8;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontColor=#666666;dashed=1;" value="ตัวอย่างข้อมูล …" vertex="1">
+                    <mxGeometry height="30" width="170" x="16" y="373" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-sample-t" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="เทาเส้นประ = ตารางตัวอย่างข้อมูล ไม่ใช่ตารางจริง (ไม่ใช่ของฝั่งไหน)" vertex="1">
+                    <mxGeometry height="40" width="656" x="194" y="368" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-sec2" parent="v3-legend2" style="text;html=1;align=left;verticalAlign=middle;fontSize=15;fontStyle=1;fontColor=#444444;spacingLeft=4;" value="ในตาราง" vertex="1">
+                    <mxGeometry height="28" width="400" x="16" y="424" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-i0" parent="v3-legend2" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#2e7d32;fillColor=#ffffff;strokeColor=#999999;rounded=0;" value="—————" vertex="1">
+                    <mxGeometry height="30" width="170" x="16" y="461" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-i0-t" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="เส้นเขียว = ความสัมพันธ์ที่เพิ่มจาก grill" vertex="1">
+                    <mxGeometry height="36" width="478" x="194" y="458" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-i1" parent="v3-legend2" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;fontSize=13;fontStyle=1;rounded=0;fillColor=#ffffff;strokeColor=#999999;" value="&lt;font color=&quot;#000000&quot;&gt;PK&lt;/font&gt; · &lt;font color=&quot;#1d4ed8&quot;&gt;FK&lt;/font&gt; · &lt;font color=&quot;#7c3aed&quot;&gt;UK&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="30" width="170" x="688" y="461" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-i1-t" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="PK = คีย์หลัก (ดำ) · FK = คีย์อ้างอิง (น้ำเงิน) · UK = ห้ามซ้ำ (ม่วง)" vertex="1">
+                    <mxGeometry height="36" width="478" x="866" y="458" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-i2" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=6;fillColor=#eef4fd;strokeColor=none;fontColor=#555555;fontSize=11;rounded=1;arcSize=10;" value="คำอธิบายตาราง 🟡" vertex="1">
+                    <mxGeometry height="30" width="170" x="16" y="505" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-i2-t" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="กล่องสีจางเหนือตาราง = คำอธิบายตาราง (สีตามกลุ่ม) · 🟡 = คำอธิบายที่เลขาเขียนเอง รอตรวจ" vertex="1">
+                    <mxGeometry height="36" width="478" x="194" y="502" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-i3" parent="v3-legend2" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontColor=#666666;fillColor=#ffffff;strokeColor=#999999;rounded=0;" value="—————&lt;" vertex="1">
+                    <mxGeometry height="30" width="170" x="688" y="505" as="geometry"/>
+                </mxCell>
+                <mxCell id="v3-legend2-i3-t" parent="v3-legend2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#222222;spacingLeft=4;" value="เส้นปลายตีนกา = ฝั่ง &quot;หลาย&quot; ของความสัมพันธ์" vertex="1">
+                    <mxGeometry height="36" width="478" x="866" y="502" as="geometry"/>
+                </mxCell>
+            </root>
         </mxGraphModel>
     </diagram>
     <diagram name="Copy of ER ทั้งระบบ (ต้นฉบับ · แก้ที่นี่ที่เดียว) v3" id="BEvaaprRZ92RsksUyfKQ">
-        <mxGraphModel dx="6736" dy="4692" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="3270" dy="2103" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="JK8i8bq7FqXSCipR4cN1-0"/>
                 <mxCell id="JK8i8bq7FqXSCipR4cN1-1" parent="JK8i8bq7FqXSCipR4cN1-0"/>
@@ -22483,7 +22647,7 @@
         </mxGraphModel>
     </diagram>
     <diagram name="(draft) ER · ช่องกรอกที่โรงเรียนเพิ่มเอง" id="pg-customfields">
-        <mxGraphModel dx="3010" dy="3383" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="3265" dy="2578" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -23746,7 +23910,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="pg-dataflow-overview" name="(draft) Data flow · ภาพรวมทั้งระบบ (A4)">
-        <mxGraphModel dx="1175" dy="1192" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="2063" dy="1192" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -23915,7 +24079,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="pg-chen-a4" name="(draft) Chen · ทั้งระบบ (A3 หน้าเดียว)">
-        <mxGraphModel dx="1661" dy="1685" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="2032" dy="1174" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
