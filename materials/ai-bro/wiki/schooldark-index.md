@@ -27,12 +27,13 @@
 - `present-256/` — สคริปต์ครั้งเดียวของสไลด์ proj1 (หยุดแก้แล้ว)
 - `erd-merge/` — สคริปต์ตอน merge ER กับทีม A (plan 229–230 ฝั่งเลขา)
 - `usecase-docx/` — สร้างตาราง use case description เป็น docx (`ucpart1–3` · `fill_one_tpl`)
+- `erd_v3_datadict.py` — สร้าง data dictionary 2 ไฟล์ใน `doc/erd/spec/` จากแท็บ ER v3 + เล่ม proj1 (รันซ้ำทุกครั้งที่แก้ผัง)
 
 ## ai-bro/TODO.md — งานทั้งหมดของทีม
 
 ## doc/<เรื่อง>/ — diagram ของทีม (ต้นฉบับที่ราก · ver-doc = A4 · ver-present = 16:9)
 
-- `erd/` — ต้นฉบับ `erd-by-claude.drawio` (แท็บ ER v3) · `ver-doc/` ER A4 · Chen A4 · `ver-present/` Chen สไลด์ · db-subject-areas · `spec/` erd-spec · erd-narrative · erd-types · data dict docx · `archive/` ร่าง ER ยุคแรก · ไฟล์ Chen ที่ไม่ใช้ · old-data-dict
+- `erd/` — ต้นฉบับ `erd-by-claude.drawio` (แท็บ ER v3) · `ver-doc/` ER A4 · Chen A4 · `ver-present/` Chen สไลด์ · db-subject-areas · `spec/` erd-spec · erd-narrative · erd-types · data dict docx · `data-dict-v3.md` (ตรงผัง v3 + จุดชนทีม A/C · ใช้ภายใน) · `data-dict-registry-v3.md` (ฉบับส่งทีม A/C มีชนิดข้อมูลตามข้อตกลง + ข้อบังคับ) · `reply-to-team-a-2026-12-13.md` · `team-b-db-merge-decisions-2026-12-13.md` · แท็บ "พักไว้" = ตารางลา/บัตรสาย · `data-dict-proj1-snake.md` (เล่ม proj1 ชื่อ snake_case) · `archive/` ร่าง ER ยุคแรก · ไฟล์ Chen ที่ไม่ใช้ · old-data-dict
 - `usecase/` — ต้นฉบับ `usecase-merge-all.drawio` (แท็บ `all`) · `ver-present/` usecase-package · `spec/` use case description md/docx · `archive/` ร่าง use case/sequence ยุคแรก · old-*
 - `swimlane/` — ต้นฉบับ `swimlane.drawio` (แท็บหน้า A4 ยังอยู่ในไฟล์นี้) · `ver-present/` staff-teacher-swimlane · staff-record-flow
 - `ai-workflow/` — ต้นฉบับ `unit3-how-we-work.drawio` · `3.5.3-ai-workflow.md` (ร่างเนื้อ 3.5.3 รอคอมเมนต์) · `ver-doc/` ai-workflow-a4

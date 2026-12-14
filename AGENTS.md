@@ -16,7 +16,7 @@
 |---|---|---|
 | `wiki/` | ความรู้ฉบับล่าสุด: `schooldark-index.md` (แผนที่) · `schooldark-log.md` (ต่อท้ายอย่างเดียว) · `CONTEXT.md` · `adr/` (การตัดสินใจเรื่อง ER) | AI แก้ทับให้เป็นปัจจุบันได้ · จดใน log ทุกครั้ง |
 | `raw/` | ของดิบ: `final-report.md` + `images/` (แปลงจาก Word) · `word/` (ที่วาง .docx เล่มจริง + template) · `team-books/` (เล่มทีม A/C) · `handoff/` · `present-proj1/` (สคริปต์แคร์ · presentation-scope) | **ห้ามแก้มือ** · เพิ่มไฟล์ใหม่ได้ (handoff ใหม่ · Word ฉบับใหม่) |
-| `tools/` | สคริปต์ (แปลง Word · chen-slides · present-256 · erd-merge · usecase-docx) | ได้ |
+| `tools/` | สคริปต์ (แปลง Word · chen-slides · present-256 · erd-merge · usecase-docx · erd_v3_datadict) | ได้ |
 | `TODO.md` | งานทั้งหมดของทีม | ได้ ตามกติกาหัวไฟล์ |
 
 ## แผนที่ `materials/doc/` (ที่เดียว · ย้ายไฟล์เมื่อไหร่ แก้ตรงนี้)
@@ -25,7 +25,7 @@
 
 | โฟลเดอร์ | ต้นฉบับ (ราก) | โฟลเดอร์ย่อย |
 |---|---|---|
-| `erd/` | `erd-by-claude.drawio` แท็บ "ER ทั้งระบบ (ต้นฉบับ · แก้ที่นี่ที่เดียว) v3" + แท็บ draft | `ver-doc/` ER A4 · Chen A4 · `ver-present/` Chen สไลด์ · db-subject-areas · `spec/` erd-spec · data dict · `archive/` |
+| `erd/` | `erd-by-claude.drawio` แท็บ "ER ทั้งระบบ (ต้นฉบับ · แก้ที่นี่ที่เดียว) v3" + แท็บ draft | `ver-doc/` ER A4 · Chen A4 · `ver-present/` Chen สไลด์ · db-subject-areas · `spec/` erd-spec · data dict (`data-dict-v3.md` = ฉบับตรงผัง v3 + จุดชนทีม A/C · `data-dict-proj1-snake.md` = ฉบับเล่ม proj1 ชื่อ snake_case · สร้างด้วย `ai-bro/tools/erd_v3_datadict.py` ห้ามแก้มือ) · `archive/` |
 | `usecase/` | `usecase-merge-all.drawio` (แท็บ `all` = ต้นฉบับ) | `ver-present/` usecase-package · `spec/` use case description · `archive/` (รวม sequence-noeysod) |
 | `swimlane/` | `swimlane.drawio` | `ver-present/` staff-teacher-swimlane · staff-record-flow |
 | `ai-workflow/` | `unit3-how-we-work.drawio` · `3.5.3-ai-workflow.md` (ร่างเนื้อ 3.5.3 รอเนยสดคอมเมนต์ `(( ))` · plan 245) | `ver-doc/` ai-workflow-a4 (รูป 3.5.3) |

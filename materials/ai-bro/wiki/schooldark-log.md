@@ -11,3 +11,8 @@
 ## [2026-12-13] update | แตก present-proj1 เป็น school-org + user-journey | plan 364 ฝั่งเลขา
 - `doc/present-proj1/` → `doc/school-org/` (ผังฝ่ายงาน) · `doc/user-journey/` (student-journey · user-journey-old-vs-new · archive ตัวอย่างสไตล์)
 - แก้ path ใน AGENTS · TODO · index · present-256 7 ไฟล์ · กำกับ final-report ว่าเป็นเล่ม proj1 ทีม B
+
+## [2026-12-13] ingest | data dictionary ฉบับ snake_case + ฉบับ ER v3 | plan 366 ฝั่งเลขา
+- `doc/erd/spec/data-dict-proj1-snake.md` — 56 ตารางจากเล่ม 3.4.6 · เปลี่ยนแค่ชื่อตาราง/คอลัมน์ตามผัง v3 · Key Type Description ตรงเล่มทุกช่อง
+- `doc/erd/spec/data-dict-v3.md` — 63 ตาราง 527 คอลัมน์จากแท็บ v3 · จุดชนข้ามทีมจากป้ายดำ + สีหัว + สีแถว · Type ยืมจากเล่ม
+- สคริปต์ `ai-bro/tools/erd_v3_datadict.py` · ไม่แตะ drawio / final-report
