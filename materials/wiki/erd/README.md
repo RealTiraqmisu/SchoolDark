@@ -1,0 +1,53 @@
+# wiki/erd — ER อ่านอะไรก่อน
+
+> จัด 2026-12-15 (plan 379 · 380 · นายจัดมือต่อ) · ผังต้นฉบับอยู่ข้างนอก `wiki/erd-by-claude.drawio` · โฟลเดอร์นี้มีแต่เอกสารประกอบ · ผลตัดสินที่ผ่าน grill อยู่ `decisions/` · ของเก่า ฉบับส่งแล้ว ของทีม A อยู่ `materials/raw/erd/`
+
+## ลำดับอ่าน (คนหรือ AI ที่เพิ่งมา)
+
+1. `decisions/team-b-db-merge-decisions-2026-12-13.md` — ทีม B ตัดสินอะไรไปแล้วตอนรวม DB กับทีม A และเพราะอะไร
+2. `to-other-teams/data-dict-registry-v3.md` — ตารางของเรา (schema `registry`) ฉบับส่งทีมอื่น
+3. `../erd-by-claude.drawio` แท็บ "ER ทั้งระบบ (ต้นฉบับ · แก้ที่นี่ที่เดียว) v3" — ตัวผัง
+
+## `data-dict-v3.md` — ทุกตาราง + จุดชน
+
+| ไฟล์ | คืออะไร | แก้มือได้ไหม |
+|---|---|---|
+| `data-dict-v3.md` | data dictionary ทุกตารางในผัง + จุดชนข้ามทีม A / C + เทียบกับเล่ม proj1 (ทีม A อ้างฉบับนี้) | ไม่ได้ — รัน `tools/erd_v3_datadict.py` |
+
+## `to-other-teams/` — ของที่ส่งให้ทีมอื่น
+
+| ไฟล์ | คืออะไร | แก้มือได้ไหม |
+|---|---|---|
+| `reply-to-team-a-2026-12-13.md` | คำตอบที่ส่งกลับทีม A (ตอบ `for-registry-team.md`) | ได้ |
+| `data-dict-registry-v3.md` | data dictionary เฉพาะ 57 ตารางของเรา (schema `registry`) + ข้อตกลง PK / ชนิดข้อมูล | ไม่ได้ — รัน `tools/erd_v3_registry_dict.py` |
+
+## ที่อื่นที่เกี่ยวกับ ER
+
+| ไฟล์ | คืออะไร |
+|---|---|
+| `../erd-by-claude.drawio` | **ผัง ER ต้นฉบับที่เดียว** (แท็บ v3) · แก้ที่นี่ แล้วรันสคริปต์สร้าง data dictionary ใหม่ |
+| `decisions/erd-spec.md` · `decisions/adr/` | ผล grill ER ตั้งแต่ พ.ย. + ❓ ที่ยังไม่ตัดสิน · ADR 2 ข้อ |
+| `materials/raw/erd/data-dict-proj1-snake.md` | data dict ฉบับเล่ม proj1 เปลี่ยนชื่อเป็น snake_case (สคริปต์สร้าง · ไม่มีใครอ่าน) |
+| `materials/raw/erd/from-team-a/` | ของที่ทีม A ส่งมา: `for-registry-team.md` · `learning-area-teacher-learning-area.md` · `data-dict-academic.md` |
+
+## ฉบับลงเล่ม / สไลด์ที่เคยส่ง — `materials/raw/erd/` (วาดจาก ER รุ่นก่อน v3 · จะใช้ให้ export ใหม่จากต้นฉบับ)
+
+| ไฟล์ | คืออะไร |
+|---|---|
+| `ver-doc/erd-er-a4.drawio` | ER ขนาด A4 ลงเล่ม proj1 |
+| `ver-doc/erd-hierarchical-chen-a4.drawio` | ER แบบ Chen ขนาด A4 (ต้นทางของสไลด์ Chen) |
+| `ver-present/2026-11-16-erd-chen-slides.drawio` | ER แบบ Chen แบ่งเป็นสไลด์ 16:9 |
+| `ver-present/2026-11-17-db-subject-areas.drawio` | สไลด์กลุ่มข้อมูลของ DB (subject areas) |
+
+## `materials/raw/erd/archive/` — ไม่ใช้แล้ว (เก็บไว้ดูประวัติ)
+
+| ไฟล์ | ทำไมเลิกใช้ |
+|---|---|
+| `erd-by-claude-before-plan370.drawio` · `erd-by-claude-before-plan377.drawio` · `erd-by-claude-before-plan378.drawio` | สำรองก่อนแก้ผังรอบนั้น ๆ |
+| `plan377-school-schedule-preview.png` · `plan378-preview.png` | ภาพตรวจผลตอนแก้ผัง |
+| `erd-by-claude.md` · `erd-by-claude-guide.md` | คำอธิบาย + คู่มืออ่าน ER 18 ตาราง (2 พ.ย.) ก่อน v3 |
+| `erd-types.md` | ชนิดข้อมูลที่ AI เดาไว้ 7 พ.ย. (ชื่อตารางแบบเก่า) · ตอนนี้ดู Type ใน `data-dict-v3.md` |
+| `erd-narrative.md` | ร่างคำอธิบาย DB รายหมวดสำหรับเล่ม (8 พ.ย.) · เนื้อเล่มจริงอยู่ `wiki/books/final-report.md` |
+| `data-dict-by-opencode.docx` · `data-dict-by-opencode-doc-layout.docx` · `erd-description-by-opencode-doc-layout.docx` | data dictionary + คำอธิบาย ER ที่ opencode ทำ 8 พ.ย. (ต้นทางของหัวข้อ 3.4.6 ในเล่ม) |
+| `draft-erd-by-claude.drawio` · `erd-care.drawio` · `erd-care.png` · `data-dict-care-employee.md` · `old-data-dict.docx` · `erd-v2-explained.html` | ER/ data dictionary รุ่นแรก (5–10 พ.ย.) |
+| `2026-11-16-erd-chen-slide-16x9.drawio` · `2026-11-16-erd-chen-slide1-sample.drawio` | ตัวลองสไลด์ Chen ก่อนได้ฉบับใน `ver-present/` |

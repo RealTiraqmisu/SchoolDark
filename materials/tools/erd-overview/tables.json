@@ -1,0 +1,1575 @@
+{
+ "A": [
+  {
+   "name": "learning_area",
+   "category": "ข้อมูลหลัก",
+   "fks": []
+  },
+  {
+   "name": "teacher_learning_area",
+   "category": "ข้อมูลหลัก",
+   "fks": [
+    {
+     "col": "employee_id",
+     "target": "employee"
+    }
+   ]
+  },
+  {
+   "name": "semester_setting",
+   "category": "ข้อมูลหลัก",
+   "fks": [
+    {
+     "col": "semester_id",
+     "target": "semester"
+    }
+   ]
+  },
+  {
+   "name": "subject",
+   "category": "หลักสูตร",
+   "fks": []
+  },
+  {
+   "name": "subject_grade_level",
+   "category": "หลักสูตร",
+   "fks": [
+    {
+     "col": "education_level_id",
+     "target": "education_level"
+    }
+   ]
+  },
+  {
+   "name": "subject_score_component",
+   "category": "หลักสูตร",
+   "fks": []
+  },
+  {
+   "name": "indicator",
+   "category": "หลักสูตร",
+   "fks": []
+  },
+  {
+   "name": "curriculum",
+   "category": "หลักสูตร",
+   "fks": [
+    {
+     "col": "start_year",
+     "target": "academic_year"
+    },
+    {
+     "col": "education_stage_id",
+     "target": "education_stage"
+    },
+    {
+     "col": "published_by",
+     "target": "app_user"
+    },
+    {
+     "col": "updated_by",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "curriculum_credit_requirement",
+   "category": "หลักสูตร",
+   "fks": []
+  },
+  {
+   "name": "study_plan",
+   "category": "หลักสูตร",
+   "fks": [
+    {
+     "col": "education_level_id",
+     "target": "education_level"
+    },
+    {
+     "col": "study_program_id",
+     "target": "study_program"
+    }
+   ]
+  },
+  {
+   "name": "study_plan_subject",
+   "category": "หลักสูตร",
+   "fks": []
+  },
+  {
+   "name": "class_subject",
+   "category": "หลักสูตร",
+   "fks": [
+    {
+     "col": "classroom_id",
+     "target": "classroom"
+    },
+    {
+     "col": "semester_id",
+     "target": "semester"
+    }
+   ]
+  },
+  {
+   "name": "class_subject_teacher",
+   "category": "หลักสูตร",
+   "fks": [
+    {
+     "col": "employee_id",
+     "target": "employee"
+    }
+   ]
+  },
+  {
+   "name": "teaching_group",
+   "category": "หลักสูตร",
+   "fks": [
+    {
+     "col": "semester_id",
+     "target": "semester"
+    },
+    {
+     "col": "advisor_id",
+     "target": "employee"
+    }
+   ]
+  },
+  {
+   "name": "student_enrollment",
+   "category": "หลักสูตร",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    }
+   ]
+  },
+  {
+   "name": "assessment_category",
+   "category": "บันทึกคะแนน",
+   "fks": []
+  },
+  {
+   "name": "assessment_item",
+   "category": "บันทึกคะแนน",
+   "fks": [
+    {
+     "col": "created_by",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "assessment_item_indicator",
+   "category": "บันทึกคะแนน",
+   "fks": []
+  },
+  {
+   "name": "student_score",
+   "category": "บันทึกคะแนน",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "updated_by",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "trait_item",
+   "category": "บันทึกคะแนน",
+   "fks": []
+  },
+  {
+   "name": "student_trait_score",
+   "category": "บันทึกคะแนน",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "updated_by",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "grading_policy",
+   "category": "บันทึกคะแนน",
+   "fks": [
+    {
+     "col": "academic_year",
+     "target": "academic_year"
+    },
+    {
+     "col": "education_stage_id",
+     "target": "education_stage"
+    },
+    {
+     "col": "created_by",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "grade_scale",
+   "category": "บันทึกคะแนน",
+   "fks": []
+  },
+  {
+   "name": "student_subject_result",
+   "category": "บันทึกคะแนน",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    }
+   ]
+  },
+  {
+   "name": "remedial_attempt",
+   "category": "บันทึกคะแนน",
+   "fks": [
+    {
+     "col": "recorded_by",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "activity_result",
+   "category": "บันทึกคะแนน",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "updated_by",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "grade_submission",
+   "category": "บันทึกคะแนน",
+   "fks": [
+    {
+     "col": "submitted_by",
+     "target": "app_user"
+    },
+    {
+     "col": "reviewer_id",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "review_note",
+   "category": "บันทึกคะแนน",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "created_by",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "unlock_request",
+   "category": "บันทึกคะแนน",
+   "fks": [
+    {
+     "col": "requested_by",
+     "target": "app_user"
+    },
+    {
+     "col": "decided_by",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "grade_change_log",
+   "category": "บันทึกคะแนน",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "changed_by",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "teacher_subject",
+   "category": "ตารางสอน",
+   "fks": [
+    {
+     "col": "employee_id",
+     "target": "employee"
+    }
+   ]
+  },
+  {
+   "name": "timetable_version",
+   "category": "ตารางสอน",
+   "fks": [
+    {
+     "col": "semester_id",
+     "target": "semester"
+    },
+    {
+     "col": "created_by",
+     "target": "app_user"
+    },
+    {
+     "col": "published_by",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "time_structure",
+   "category": "ตารางสอน",
+   "fks": []
+  },
+  {
+   "name": "time_structure_grade_level",
+   "category": "ตารางสอน",
+   "fks": [
+    {
+     "col": "education_level_id",
+     "target": "education_level"
+    }
+   ]
+  },
+  {
+   "name": "period",
+   "category": "ตารางสอน",
+   "fks": []
+  },
+  {
+   "name": "locked_activity",
+   "category": "ตารางสอน",
+   "fks": [
+    {
+     "col": "education_level_id",
+     "target": "education_level"
+    }
+   ]
+  },
+  {
+   "name": "locked_activity_teacher",
+   "category": "ตารางสอน",
+   "fks": [
+    {
+     "col": "employee_id",
+     "target": "employee"
+    }
+   ]
+  },
+  {
+   "name": "teacher_condition",
+   "category": "ตารางสอน",
+   "fks": [
+    {
+     "col": "employee_id",
+     "target": "employee"
+    }
+   ]
+  },
+  {
+   "name": "subject_condition",
+   "category": "ตารางสอน",
+   "fks": []
+  },
+  {
+   "name": "subject_forbidden_slot",
+   "category": "ตารางสอน",
+   "fks": []
+  },
+  {
+   "name": "room_unavailability",
+   "category": "ตารางสอน",
+   "fks": [
+    {
+     "col": "school_room_id",
+     "target": "school_room"
+    }
+   ]
+  },
+  {
+   "name": "timetable_entry",
+   "category": "ตารางสอน",
+   "fks": [
+    {
+     "col": "school_room_id",
+     "target": "school_room"
+    }
+   ]
+  },
+  {
+   "name": "timetable_entry_teacher",
+   "category": "ตารางสอน",
+   "fks": [
+    {
+     "col": "employee_id",
+     "target": "employee"
+    }
+   ]
+  },
+  {
+   "name": "teacher_unavailability",
+   "category": "ตารางสอน",
+   "fks": [
+    {
+     "col": "semester_id",
+     "target": "semester"
+    },
+    {
+     "col": "employee_id",
+     "target": "employee"
+    },
+    {
+     "col": "entered_by",
+     "target": "app_user"
+    },
+    {
+     "col": "decided_by",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "schedule_change_request",
+   "category": "ตารางสอน",
+   "fks": [
+    {
+     "col": "requested_by",
+     "target": "app_user"
+    },
+    {
+     "col": "target_room_id",
+     "target": "school_room"
+    },
+    {
+     "col": "final_room_id",
+     "target": "school_room"
+    },
+    {
+     "col": "decided_by",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "timetable_history",
+   "category": "ตารางสอน",
+   "fks": [
+    {
+     "col": "semester_id",
+     "target": "semester"
+    },
+    {
+     "col": "actor_id",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "notification",
+   "category": "ตารางสอน",
+   "fks": [
+    {
+     "col": "recipient_user_id",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "attendance_session",
+   "category": "เช็คชื่อ",
+   "fks": [
+    {
+     "col": "checked_by",
+     "target": "app_user"
+    }
+   ]
+  },
+  {
+   "name": "attendance_record",
+   "category": "เช็คชื่อ",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    }
+   ]
+  },
+  {
+   "name": "ms_waiver",
+   "category": "เช็คชื่อ",
+   "fks": [
+    {
+     "col": "recorded_by",
+     "target": "app_user"
+    }
+   ]
+  }
+ ],
+ "B": [
+  {
+   "name": "employee",
+   "merge": "✓ merge A ← app_user (ชื่อครู) · ใช้ตารางทีม B"
+  },
+  {
+   "name": "education_level",
+   "merge": "✓ merge A ← grade_level · ใช้ตารางทีม B"
+  },
+  {
+   "name": "academic_year",
+   "merge": "✓ merge A ← academic_year · ใช้ตารางทีม B"
+  },
+  {
+   "name": "education",
+   "merge": ""
+  },
+  {
+   "name": "royal_decoration",
+   "merge": ""
+  },
+  {
+   "name": "license",
+   "merge": ""
+  },
+  {
+   "name": "toeic_score",
+   "merge": ""
+  },
+  {
+   "name": "job_detail",
+   "merge": "✓ merge A ← app_user (สังกัด สถานะ) · ใช้ตารางทีม B"
+  },
+  {
+   "name": "training",
+   "merge": ""
+  },
+  {
+   "name": "family_member",
+   "merge": ""
+  },
+  {
+   "name": "address",
+   "merge": ""
+  },
+  {
+   "name": "country",
+   "merge": ""
+  },
+  {
+   "name": "province",
+   "merge": ""
+  },
+  {
+   "name": "district",
+   "merge": ""
+  },
+  {
+   "name": "sub_district",
+   "merge": ""
+  },
+  {
+   "name": "semester",
+   "merge": "✓ merge A ← semester · ใช้ตารางทีม B"
+  },
+  {
+   "name": "school_schedule",
+   "merge": ""
+  },
+  {
+   "name": "school_calendar",
+   "merge": "✓ merge A ← school_holiday · ใช้ตารางทีม B"
+  },
+  {
+   "name": "admission_round",
+   "merge": ""
+  },
+  {
+   "name": "study_program",
+   "merge": ""
+  },
+  {
+   "name": "admission_course_plan",
+   "merge": ""
+  },
+  {
+   "name": "exam_room",
+   "merge": ""
+  },
+  {
+   "name": "school_room",
+   "merge": "✓ merge A ← room · ใช้ตารางทีม B"
+  },
+  {
+   "name": "field_definition",
+   "merge": ""
+  },
+  {
+   "name": "student_column_setting",
+   "merge": ""
+  },
+  {
+   "name": "email_template",
+   "merge": "⚠️ ชน C: Notification · ยังไม่ได้ตกลงกับทีม C"
+  },
+  {
+   "name": "system_setting",
+   "merge": ""
+  },
+  {
+   "name": "activity_log",
+   "merge": "⚠️ ชน C: ChangeLog · ยังไม่ได้ตกลงกับทีม C"
+  },
+  {
+   "name": "applicant_guardian",
+   "merge": ""
+  },
+  {
+   "name": "applicant_health",
+   "merge": ""
+  },
+  {
+   "name": "application_document",
+   "merge": ""
+  },
+  {
+   "name": "application_status_history",
+   "merge": ""
+  },
+  {
+   "name": "classroom",
+   "merge": "✓ merge A ← classroom · ใช้ตารางทีม B"
+  },
+  {
+   "name": "student",
+   "merge": "✓ merge A ← student · ใช้ตารางทีม B"
+  },
+  {
+   "name": "student_class_history",
+   "merge": "✓ merge A ← student_classroom · ใช้ตารางทีม B"
+  },
+  {
+   "name": "classroom_homeroom_teacher",
+   "merge": "✓ merge A ← homeroom_teacher · ใช้ตารางทีม B⚠️ ชน C: TeacherResponsibility (ครูที่ปรึกษา × นักเรียน × ภาค) · ยังไม่ได้ตกลงกับทีม C"
+  },
+  {
+   "name": "student_address",
+   "merge": ""
+  },
+  {
+   "name": "student_health",
+   "merge": ""
+  },
+  {
+   "name": "student_guardian",
+   "merge": "⚠️ ชน C: ParentStudentLink (ผู้ปกครอง · is_primary ซ้ำ) · ยังไม่ได้ตกลงกับทีม C"
+  },
+  {
+   "name": "school_data",
+   "merge": ""
+  },
+  {
+   "name": "application",
+   "merge": ""
+  },
+  {
+   "name": "applicant_address",
+   "merge": ""
+  },
+  {
+   "name": "education_stage",
+   "merge": "✓ merge A ← grade_level (ม.ต้น/ม.ปลาย) · ใช้ตารางทีม B"
+  },
+  {
+   "name": "building",
+   "merge": "✓ merge A ← room · ใช้ตารางทีม B"
+  },
+  {
+   "name": "student_document",
+   "merge": "⚠️ ชน C: FileObject · ยังไม่ได้ตกลงกับทีม C"
+  },
+  {
+   "name": "student_status_history",
+   "merge": ""
+  },
+  {
+   "name": "staff_type",
+   "merge": ""
+  },
+  {
+   "name": "position",
+   "merge": "✓ merge A ← role (ตำแหน่ง) · ใช้ตารางทีม B"
+  },
+  {
+   "name": "department",
+   "merge": "✓ merge A ← app_user (สังกัด) · ใช้ตารางทีม Bกลุ่มสาระใช้ learning_area ของ A (Q2 ตกลงแล้ว)"
+  },
+  {
+   "name": "position_staff_type",
+   "merge": ""
+  },
+  {
+   "name": "shift",
+   "merge": ""
+  },
+  {
+   "name": "staff_work_time",
+   "merge": ""
+  },
+  {
+   "name": "app_user",
+   "merge": "✓ merge A ← app_user · ใช้ตารางทีม B⚠️ ชน C: app_user ของ C มีบัญชีนักเรียน/ผู้ปกครอง (Q6) · ยังไม่ได้ตกลงกับทีม C"
+  },
+  {
+   "name": "permission",
+   "merge": "✓ merge A ← role · user_role · ใช้ตารางทีม B"
+  },
+  {
+   "name": "user_permission",
+   "merge": "⚠️ ชน C: บัญชีนักเรียน/ผู้ปกครอง (Q6) · ฝั่ง A ตกลงแล้ว (Q5) · ยังไม่ได้ตกลงกับทีม C"
+  },
+  {
+   "name": "signatory",
+   "merge": ""
+  },
+  {
+   "name": "doc_signatory",
+   "merge": ""
+  }
+ ],
+ "C": [
+  {
+   "name": "TeacherResponsibility",
+   "category": "ข้อมูลร่วมของระบบ",
+   "fks": [
+    {
+     "col": "teacher_id",
+     "target": "app_user"
+    },
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "term_id",
+     "target": "semester"
+    }
+   ],
+   "internal": [],
+   "conflict": "classroom_homeroom_teacher"
+  },
+  {
+   "name": "ParentStudentLink",
+   "category": "ข้อมูลร่วมของระบบ",
+   "fks": [
+    {
+     "col": "parent_id",
+     "target": "app_user"
+    },
+    {
+     "col": "student_id",
+     "target": "student"
+    }
+   ],
+   "internal": [],
+   "conflict": "student_guardian"
+  },
+  {
+   "name": "Notification",
+   "category": "ข้อมูลร่วมของระบบ",
+   "fks": [
+    {
+     "col": "recipient_id",
+     "target": "app_user"
+    }
+   ],
+   "internal": [],
+   "conflict": "email_template"
+  },
+  {
+   "name": "FileObject",
+   "category": "ข้อมูลร่วมของระบบ",
+   "fks": [
+    {
+     "col": "uploaded_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "result_item_id",
+     "target": "VisitResultItem"
+    },
+    {
+     "col": "behavior_entry_id",
+     "target": "BehaviorEntry"
+    }
+   ],
+   "conflict": "student_document"
+  },
+  {
+   "name": "GenerationJob",
+   "category": "ข้อมูลร่วมของระบบ",
+   "fks": [
+    {
+     "col": "academic_year",
+     "target": "academic_year"
+    },
+    {
+     "col": "term_id",
+     "target": "semester"
+    },
+    {
+     "col": "classroom_id",
+     "target": "classroom"
+    },
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "created_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "doc_type_code",
+     "target": "DocumentType"
+    },
+    {
+     "col": "request_id",
+     "target": "DocumentRequest"
+    },
+    {
+     "col": "output_file_id",
+     "target": "FileObject"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "GenerationJobItem",
+   "category": "ข้อมูลร่วมของระบบ",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    }
+   ],
+   "internal": [
+    {
+     "col": "job_id",
+     "target": "GenerationJob"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "ChangeLog",
+   "category": "ข้อมูลร่วมของระบบ",
+   "fks": [
+    {
+     "col": "changed_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [],
+   "conflict": "activity_log"
+  },
+  {
+   "name": "HomeVisitPeriod",
+   "category": "การเยี่ยมบ้าน",
+   "fks": [
+    {
+     "col": "term_id",
+     "target": "semester"
+    },
+    {
+     "col": "created_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [],
+   "conflict": null
+  },
+  {
+   "name": "HomeVisit",
+   "category": "การเยี่ยมบ้าน",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "term_id",
+     "target": "semester"
+    },
+    {
+     "col": "teacher_id",
+     "target": "app_user"
+    },
+    {
+     "col": "contact_updated_by",
+     "target": "app_user"
+    },
+    {
+     "col": "result_recorded_by",
+     "target": "app_user"
+    },
+    {
+     "col": "verify_responded_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [],
+   "conflict": null
+  },
+  {
+   "name": "HomeVisitAppointment",
+   "category": "การเยี่ยมบ้าน",
+   "fks": [
+    {
+     "col": "created_by",
+     "target": "app_user"
+    },
+    {
+     "col": "decided_by",
+     "target": "app_user"
+    },
+    {
+     "col": "confirmed_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "home_visit_id",
+     "target": "HomeVisit"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "VisitTopic",
+   "category": "การเยี่ยมบ้าน",
+   "fks": [],
+   "internal": [],
+   "conflict": null
+  },
+  {
+   "name": "VisitResultItem",
+   "category": "การเยี่ยมบ้าน",
+   "fks": [],
+   "internal": [
+    {
+     "col": "home_visit_id",
+     "target": "HomeVisit"
+    },
+    {
+     "col": "topic_id",
+     "target": "VisitTopic"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "RegistryCorrectionRequest",
+   "category": "การเยี่ยมบ้าน",
+   "fks": [
+    {
+     "col": "requested_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "result_item_id",
+     "target": "VisitResultItem"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "ScreeningDimension",
+   "category": "การคัดกรองนักเรียน",
+   "fks": [],
+   "internal": [],
+   "conflict": null
+  },
+  {
+   "name": "ScreeningItem",
+   "category": "การคัดกรองนักเรียน",
+   "fks": [],
+   "internal": [
+    {
+     "col": "dimension_id",
+     "target": "ScreeningDimension"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "Screening",
+   "category": "การคัดกรองนักเรียน",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "term_id",
+     "target": "semester"
+    },
+    {
+     "col": "teacher_id",
+     "target": "app_user"
+    }
+   ],
+   "internal": [],
+   "conflict": null
+  },
+  {
+   "name": "ScreeningItemAnswer",
+   "category": "การคัดกรองนักเรียน",
+   "fks": [
+    {
+     "col": "answered_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "screening_id",
+     "target": "Screening"
+    },
+    {
+     "col": "item_id",
+     "target": "ScreeningItem"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "RuleSetVersion",
+   "category": "พฤติกรรมและคะแนนความประพฤติ",
+   "fks": [
+    {
+     "col": "academic_year",
+     "target": "academic_year"
+    },
+    {
+     "col": "created_by",
+     "target": "app_user"
+    },
+    {
+     "col": "published_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [],
+   "conflict": null
+  },
+  {
+   "name": "BehaviorRule",
+   "category": "พฤติกรรมและคะแนนความประพฤติ",
+   "fks": [],
+   "internal": [
+    {
+     "col": "version_id",
+     "target": "RuleSetVersion"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "WatchThreshold",
+   "category": "พฤติกรรมและคะแนนความประพฤติ",
+   "fks": [],
+   "internal": [
+    {
+     "col": "version_id",
+     "target": "RuleSetVersion"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "StudentWatch",
+   "category": "พฤติกรรมและคะแนนความประพฤติ",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "academic_year",
+     "target": "academic_year"
+    },
+    {
+     "col": "kept_by",
+     "target": "app_user"
+    },
+    {
+     "col": "released_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "threshold_id",
+     "target": "WatchThreshold"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "BehaviorEntry",
+   "category": "พฤติกรรมและคะแนนความประพฤติ",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "recorded_by",
+     "target": "app_user"
+    },
+    {
+     "col": "cancelled_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "rule_id",
+     "target": "BehaviorRule"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "AssessmentForm",
+   "category": "แบบประเมิน SDQ / EQ / 9S Plus",
+   "fks": [],
+   "internal": [],
+   "conflict": null
+  },
+  {
+   "name": "AssessmentQuestion",
+   "category": "แบบประเมิน SDQ / EQ / 9S Plus",
+   "fks": [],
+   "internal": [
+    {
+     "col": "form_id",
+     "target": "AssessmentForm"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "AssessmentRound",
+   "category": "แบบประเมิน SDQ / EQ / 9S Plus",
+   "fks": [
+    {
+     "col": "term_id",
+     "target": "semester"
+    },
+    {
+     "col": "created_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "form_id",
+     "target": "AssessmentForm"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "RoundCriterion",
+   "category": "แบบประเมิน SDQ / EQ / 9S Plus",
+   "fks": [],
+   "internal": [
+    {
+     "col": "round_id",
+     "target": "AssessmentRound"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "AssessmentAssignment",
+   "category": "แบบประเมิน SDQ / EQ / 9S Plus",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "respondent_id",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "round_id",
+     "target": "AssessmentRound"
+    },
+    {
+     "col": "source_screening_id",
+     "target": "Screening"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "AssessmentAnswer",
+   "category": "แบบประเมิน SDQ / EQ / 9S Plus",
+   "fks": [],
+   "internal": [
+    {
+     "col": "assignment_id",
+     "target": "AssessmentAssignment"
+    },
+    {
+     "col": "question_id",
+     "target": "AssessmentQuestion"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "AssessmentResult",
+   "category": "แบบประเมิน SDQ / EQ / 9S Plus",
+   "fks": [
+    {
+     "col": "reviewed_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "assignment_id",
+     "target": "AssessmentAssignment"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "SupportCase",
+   "category": "การติดตามและช่วยเหลือนักเรียน",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "owner_teacher_id",
+     "target": "app_user"
+    },
+    {
+     "col": "plan_created_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "dimension_id",
+     "target": "ScreeningDimension"
+    },
+    {
+     "col": "previous_case_id",
+     "target": "SupportCase"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "CaseSource",
+   "category": "การติดตามและช่วยเหลือนักเรียน",
+   "fks": [],
+   "internal": [
+    {
+     "col": "case_id",
+     "target": "SupportCase"
+    },
+    {
+     "col": "screening_id",
+     "target": "Screening"
+    },
+    {
+     "col": "watch_id",
+     "target": "StudentWatch"
+    },
+    {
+     "col": "assessment_result_id",
+     "target": "AssessmentResult"
+    },
+    {
+     "col": "characteristic_eval_id",
+     "target": "CharacteristicEvaluation"
+    },
+    {
+     "col": "home_visit_id",
+     "target": "HomeVisit"
+    },
+    {
+     "col": "behavior_entry_id",
+     "target": "BehaviorEntry"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "CaseActivity",
+   "category": "การติดตามและช่วยเหลือนักเรียน",
+   "fks": [
+    {
+     "col": "reviewed_by",
+     "target": "app_user"
+    },
+    {
+     "col": "custodian_id",
+     "target": "app_user"
+    },
+    {
+     "col": "recorded_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "case_id",
+     "target": "SupportCase"
+    },
+    {
+     "col": "file_id",
+     "target": "FileObject"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "DesirableCharacteristic",
+   "category": "คุณลักษณะอันพึงประสงค์",
+   "fks": [],
+   "internal": [],
+   "conflict": null
+  },
+  {
+   "name": "CharacteristicRound",
+   "category": "คุณลักษณะอันพึงประสงค์",
+   "fks": [
+    {
+     "col": "term_id",
+     "target": "semester"
+    },
+    {
+     "col": "activated_by",
+     "target": "app_user"
+    },
+    {
+     "col": "updated_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [],
+   "conflict": null
+  },
+  {
+   "name": "CharacteristicEvaluation",
+   "category": "คุณลักษณะอันพึงประสงค์",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "evaluated_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "round_id",
+     "target": "CharacteristicRound"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "CharacteristicEvalItem",
+   "category": "คุณลักษณะอันพึงประสงค์",
+   "fks": [],
+   "internal": [
+    {
+     "col": "eval_id",
+     "target": "CharacteristicEvaluation"
+    },
+    {
+     "col": "characteristic_id",
+     "target": "DesirableCharacteristic"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "StudentCard",
+   "category": "บัตรนักเรียนและเอกสาร ปพ.3–7",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "academic_year",
+     "target": "academic_year"
+    },
+    {
+     "col": "printed_by",
+     "target": "app_user"
+    },
+    {
+     "col": "delivered_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "job_id",
+     "target": "GenerationJob"
+    },
+    {
+     "col": "photo_file_id",
+     "target": "FileObject"
+    },
+    {
+     "col": "replaces_card_id",
+     "target": "StudentCard"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "DocumentType",
+   "category": "บัตรนักเรียนและเอกสาร ปพ.3–7",
+   "fks": [],
+   "internal": [],
+   "conflict": null
+  },
+  {
+   "name": "DocumentLayoutVersion",
+   "category": "บัตรนักเรียนและเอกสาร ปพ.3–7",
+   "fks": [
+    {
+     "col": "created_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "doc_type_code",
+     "target": "DocumentType"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "DocumentRequest",
+   "category": "บัตรนักเรียนและเอกสาร ปพ.3–7",
+   "fks": [
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "requested_by",
+     "target": "app_user"
+    },
+    {
+     "col": "handled_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "doc_type_code",
+     "target": "DocumentType"
+    }
+   ],
+   "conflict": null
+  },
+  {
+   "name": "EducationDocument",
+   "category": "บัตรนักเรียนและเอกสาร ปพ.3–7",
+   "fks": [
+    {
+     "col": "academic_year",
+     "target": "academic_year"
+    },
+    {
+     "col": "term_id",
+     "target": "semester"
+    },
+    {
+     "col": "student_id",
+     "target": "student"
+    },
+    {
+     "col": "classroom_id",
+     "target": "classroom"
+    },
+    {
+     "col": "created_by",
+     "target": "app_user"
+    },
+    {
+     "col": "delivered_by",
+     "target": "app_user"
+    }
+   ],
+   "internal": [
+    {
+     "col": "doc_type_code",
+     "target": "DocumentType"
+    },
+    {
+     "col": "job_id",
+     "target": "GenerationJob"
+    },
+    {
+     "col": "layout_id",
+     "target": "DocumentLayoutVersion"
+    },
+    {
+     "col": "file_id",
+     "target": "FileObject"
+    }
+   ],
+   "conflict": null
+  }
+ ]
+}
