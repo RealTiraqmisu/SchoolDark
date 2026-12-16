@@ -2,3 +2,5 @@
 /.vscode
 /node_modules
 /(delete this)/
+# Discord reminder secrets for local testing (never commit)
+/.github/discord-reminder/.env
