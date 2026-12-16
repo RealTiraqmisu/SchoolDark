@@ -275,9 +275,9 @@ def send_discord(webhook_url, text):
 
 def main():
     parser = argparse.ArgumentParser(description="เตือนงาน School Dark ใน Discord")
-    parser.add_argument("--env-file", help="ไฟล์ KEY=VALUE สำหรับทดสอบในเครื่อง")
-    parser.add_argument("--force", action="store_true", help="ส่งเลยไม่ต้องรอถึงเวลาแจ้ง")
-    parser.add_argument("--dry-run", action="store_true", help="พิมพ์ข้อความออกจอ ไม่ส่งเข้า Discord")
+    parser.add_argument("--env-file", help="ไฟล์ KEY=VALUE สำหรับทดสอบในเครื่อง (--env-file)")
+    parser.add_argument("--force", action="store_true", help="ส่งเลยไม่ต้องรอถึงเวลาแจ้ง (--force)")
+    parser.add_argument("--dry-run", action="store_true", help="พิมพ์ข้อความออกจอ ไม่ส่งเข้า Discord (--dry-run)")
     args = parser.parse_args()
 
     if args.env_file:
