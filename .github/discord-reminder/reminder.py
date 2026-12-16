@@ -12,6 +12,7 @@ NOTIFY_HOUR = 8          # ส่งกี่โมง เวลาไทย 0�
 START_DAYS = [1]         # เตือนก่อนวันเริ่มงานกี่วัน (เริ่มวันนี้ เตือนเสมอ)
 DUE_DAYS = [1, 7]        # เตือนก่อนวันส่งกี่วัน (ส่งวันนี้ กับ เลยกำหนด เตือนเสมอ)
 SEND_WHEN_EMPTY = False  # True = วันที่ไม่มีงานก็ส่ง "วันนี้ไม่มีงาน"
+SHOW_ONGOING = True      # True = งานที่อยู่ระหว่างวันเริ่มกับวันส่ง ขึ้นทุกวันจนกว่าจะเสร็จ
 # =======================================================
 
 import argparse
@@ -31,7 +32,7 @@ DISCORD_LIMIT = 2000
 THAI_DAYS = ["จันทร์", "อังคาร", "พุธ", "พฤหัสบดี", "ศุกร์", "เสาร์", "อาทิตย์"]
 # ชื่อคอลัมน์ที่สคริปต์ใช้ (Notion รุ่นใหม่ส่งมาแค่คอลัมน์ที่ขอ)
 DELIVERABLE_COLUMNS = ["Name", "Deadline", "Team"]
-SETTING_COLUMNS = ["Name", "เวลาแจ้ง", "เตือนก่อนเริ่ม", "เตือนก่อนส่ง", "เปิดใช้", "ส่งแม้ไม่มีงาน"]
+SETTING_COLUMNS = ["Name", "เวลาแจ้ง", "เตือนก่อนเริ่ม", "เตือนก่อนส่ง", "เปิดใช้", "ส่งแม้ไม่มีงาน", "แสดงงานที่กำลังทำ"]
 
 
 # ---------- 1. อ่านค่าตั้งต้น ----------
@@ -126,7 +127,7 @@ def parse_days(text, default):
 def read_settings(rows):
     """แถวแรกของ Discord Reminder Settings → dict ค่าตั้ง (ช่องไหนว่างหรือไม่มี database ใช้ค่าตั้งหัวไฟล์)"""
     settings = {"hour": NOTIFY_HOUR, "start_days": START_DAYS, "due_days": DUE_DAYS,
-                "enabled": True, "send_empty": SEND_WHEN_EMPTY}
+                "enabled": True, "send_empty": SEND_WHEN_EMPTY, "show_ongoing": SHOW_ONGOING}
     if not rows:
         return settings
     props = rows[0]["properties"]
@@ -139,6 +140,8 @@ def read_settings(rows):
         settings["enabled"] = bool(props["เปิดใช้"].get("checkbox"))
     if "ส่งแม้ไม่มีงาน" in props:
         settings["send_empty"] = bool(props["ส่งแม้ไม่มีงาน"].get("checkbox"))
+    if "แสดงงานที่กำลังทำ" in props:
+        settings["show_ongoing"] = bool(props["แสดงงานที่กำลังทำ"].get("checkbox"))
     return settings
 
 
@@ -173,6 +176,17 @@ def days_label(days, verb):
     return f"อีก {days} วัน{verb}"
 
 
+def make_task(row, start, end, today):
+    return {
+        "name": prop_text(row["properties"].get("Name")) or "(ไม่มีชื่อ)",
+        "team": prop_text(row["properties"].get("Team")),
+        "url": row.get("url", ""),
+        "start": start,
+        "end": end,
+        "left": (end - today).days,
+    }
+
+
 def group_tasks(rows, today, start_days, due_days):
     """คืน (กลุ่มงานที่จะเริ่ม, กลุ่มงานที่ต้องส่ง) แต่ละอันเป็น list ของ (หัวกลุ่ม, [งาน])"""
     starting = {0: []} | {d: [] for d in start_days}
@@ -181,14 +195,7 @@ def group_tasks(rows, today, start_days, due_days):
         start, end = dates_of(row)
         if end is None:
             continue
-        task = {
-            "name": prop_text(row["properties"].get("Name")) or "(ไม่มีชื่อ)",
-            "team": prop_text(row["properties"].get("Team")),
-            "url": row.get("url", ""),
-            "start": start,
-            "end": end,
-            "left": (end - today).days,
-        }
+        task = make_task(row, start, end, today)
         if start is not None and (start - today).days in starting:
             starting[(start - today).days].append(task)
         if task["left"] < 0:
@@ -212,6 +219,21 @@ def group_tasks(rows, today, start_days, due_days):
     return start_groups, due_groups
 
 
+def ongoing_tasks(rows, today, due_days):
+    """งานแบบช่วงวันที่วันนี้อยู่ระหว่างวันเริ่มกับวันส่ง เรียงตามวันส่ง
+    ไม่รวมวันเริ่ม (ขึ้นใน 🚀 แล้ว) และวันที่งานนั้นขึ้นในกลุ่ม 📌 อยู่แล้ว เลยวันส่งไปจะย้ายไป 🔴 เลยกำหนดเอง"""
+    already_due = {0, *due_days}
+    tasks = []
+    for row in rows:
+        start, end = dates_of(row)
+        if start is None or end is None:
+            continue
+        task = make_task(row, start, end, today)
+        if start < today and task["left"] > 0 and task["left"] not in already_due:
+            tasks.append(task)
+    return sorted(tasks, key=lambda t: t["end"])
+
+
 # ---------- 5. เขียนข้อความ ----------
 
 def thai_date(d):
@@ -223,24 +245,33 @@ def short_date(d):
 
 
 def task_line(task):
+    """งานหนึ่งชิ้น = หัวข้อบรรทัดแรก + บรรทัดย่อยเยื้องเข้าไป (ทีม · วันที่) คืนเป็นข้อความหลายบรรทัดก้อนเดียว
+    split_messages นับทั้งก้อนเป็นหน่วยเดียว จึงไม่ตัดบรรทัดย่อยแยกจากชื่องาน"""
     name = f"[{task['name']}](<{task['url']}>)" if task["url"] else task["name"]
-    team = f" · {task['team']}" if task["team"] else ""
     when = f"{short_date(task['start'])}–{short_date(task['end'])}" if task["start"] else f"ส่ง {short_date(task['end'])}"
     late = f" (เลยมา {-task['left']} วัน)" if task["left"] < 0 else ""
-    return f"- {name}{team} · {when}{late}"
+    lines = [f"- {name}"]
+    if task["team"]:
+        lines.append(f"ทีมที่เกี่ยวข้อง  - {task['team']}")
+    lines.append(f"  - วันที่: {when}{late}{task.get('note', '')}")
+    return "\n".join(lines)
 
 
-def build_lines(start_groups, due_groups, today):
+def build_lines(start_groups, due_groups, today, ongoing=()):
     lines = [f"📅 **งาน School Dark** — วัน{thai_date(today)}"]
-    if not start_groups and not due_groups:
+    if not start_groups and not due_groups and not ongoing:
         lines.append("วันนี้ไม่มีงานที่ต้องเตือน 🎉")
-    for header, groups in (("### 🚀 งานที่จะเริ่ม", start_groups), ("### 📌 งานที่ต้องส่ง", due_groups)):
+    ongoing_groups = [("", [dict(t, note=f" · เหลือ {t['left']} วัน") for t in ongoing])] if ongoing else []
+    for header, groups in (("### 🚀 งานที่จะเริ่ม", start_groups),
+                           ("### ⏳ กำลังทำอยู่", ongoing_groups),
+                           ("### 📌 งานที่ต้องส่ง", due_groups)):
         if not groups:
             continue
         lines.append("")
         lines.append(header)
         for title, tasks in groups:
-            lines.append(title)
+            if title:
+                lines.append(title)
             lines.extend(task_line(t) for t in tasks)
     return lines
 
@@ -275,9 +306,9 @@ def send_discord(webhook_url, text):
 
 def main():
     parser = argparse.ArgumentParser(description="เตือนงาน School Dark ใน Discord")
-    parser.add_argument("--env-file", help="ไฟล์ KEY=VALUE สำหรับทดสอบในเครื่อง (--env-file)")
-    parser.add_argument("--force", action="store_true", help="ส่งเลยไม่ต้องรอถึงเวลาแจ้ง (--force)")
-    parser.add_argument("--dry-run", action="store_true", help="พิมพ์ข้อความออกจอ ไม่ส่งเข้า Discord (--dry-run)")
+    parser.add_argument("--env-file", help="ไฟล์ KEY=VALUE สำหรับทดสอบในเครื่อง")
+    parser.add_argument("--force", action="store_true", help="ส่งเลยไม่ต้องรอถึงเวลาแจ้ง")
+    parser.add_argument("--dry-run", action="store_true", help="พิมพ์ข้อความออกจอ ไม่ส่งเข้า Discord")
     args = parser.parse_args()
 
     if args.env_file:
@@ -302,13 +333,14 @@ def main():
         {"filter": {"and": [{"property": "Deadline", "date": {"is_not_empty": True}}] + status_filter}},
     )
     start_groups, due_groups = group_tasks(rows, now.date(), settings["start_days"], settings["due_days"])
-    count = sum(len(tasks) for _, tasks in start_groups + due_groups)
+    ongoing = ongoing_tasks(rows, now.date(), settings["due_days"]) if settings["show_ongoing"] else []
+    count = sum(len(tasks) for _, tasks in start_groups + due_groups) + len(ongoing)
 
     if count == 0 and not settings["send_empty"]:
         print("ไม่มีงานเข้าเกณฑ์ และไม่ได้ติ๊ก ส่งแม้ไม่มีงาน จึงไม่ส่ง")
         return
 
-    messages = split_messages(build_lines(start_groups, due_groups, now.date()))
+    messages = split_messages(build_lines(start_groups, due_groups, now.date(), ongoing))
     if args.dry_run:
         print("\n\n----- ข้อความถัดไป -----\n\n".join(messages))
         return
