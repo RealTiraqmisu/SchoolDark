@@ -28,7 +28,7 @@
 ### wiki/erd/ — เอกสารประกอบ ER (เปิด [README.md](erd/README.md) ก่อน)
 
 - `data-dict/` — data dictionary สามทีม (plan 381): [README.md](erd/data-dict/README.md) อ่านก่อน · [data-dict-team-b.md](erd/data-dict/data-dict-team-b.md) ตารางเราครบ · [data-dict-team-a.md](erd/data-dict/data-dict-team-a.md) · [data-dict-team-c.md](erd/data-dict/data-dict-team-c.md) ฉบับเต็ม · [data-dict-team-a-short.md](erd/data-dict/data-dict-team-a-short.md) · [data-dict-team-c-short.md](erd/data-dict/data-dict-team-c-short.md) ฉบับย่อ (FK ที่ชี้มาหาเรา + คู่ที่ยังชน) · สคริปต์สร้าง ห้ามแก้มือ
-- `to-other-teams/` — ของที่ส่งทีมอื่น: [reply-to-team-a-2026-12-13.md](erd/to-other-teams/reply-to-team-a-2026-12-13.md) คำตอบทีม A
+- `to-other-teams/` — ของที่ส่งทีมอื่น: [reply-to-team-a-2026-12-13.md](erd/to-other-teams/reply-to-team-a-2026-12-13.md) คำตอบทีม A · [for-team-c-2026-12-16.md](erd/to-other-teams/for-team-c-2026-12-16.md) ข้อตกลงและคำถามถึงทีม C เรื่องรวม DB (ไล่ถามทีละข้อ)
 
 #### wiki/erd/decisions/ — ผลตัดสินที่ผ่าน grill (grill รอบใหม่เขียนที่นี่)
 
@@ -40,7 +40,7 @@
 
 - `_ai/` — ของ AI (**ข้อยกเว้น: AI อัปเดตได้**): [schooldark-log.md](../raw/_ai/schooldark-log.md) (ต่อท้ายอย่างเดียว) · [CONTEXT.md](../raw/_ai/CONTEXT.md) คำศัพท์ ER ทีม B · `handoff/` 7 ไฟล์ (8–17 พ.ย. · path ข้างในเป็นของเก่า) · handoff ใหม่เขียนที่นี่
 - `books/word/` — ที่วาง .docx เล่มจริง (ตอนนี้ไม่มีเล่ม) · `template-real-layout-proj1-doc-for-ai.docx` เป็นต้นแบบ layout ห้ามแปลง
-- `erd/` — `from-team-a/` · `from-team-c/` = ที่วางไฟล์ที่ทีมนั้นส่งมา (`for-registry-team.md` · `learning-area-teacher-learning-area.md` · `data-dict-academic.md` ของทีม A) · `ver-doc/` ER A4 · Chen A4 · `ver-present/` Chen สไลด์ · db-subject-areas · `archive/` ร่าง ER ยุคแรก · erd-narrative · erd-types · erd-by-claude.md + guide · docx ของ opencode · สำรองก่อน plan 370/377/378
+- `erd/` — `from-team-a/` · `from-team-c/` = ที่วางไฟล์ที่ทีมนั้นส่งมา (`for-registry-team.md` · `learning-area-teacher-learning-area.md` · `data-dict-academic.md` ของทีม A · `data-dic-teamC.md` ของทีม C 15 ธ.ค.) · `ver-doc/` ER A4 · Chen A4 · `ver-present/` Chen สไลด์ · db-subject-areas · `archive/` ร่าง ER ยุคแรก · erd-narrative · erd-types · erd-by-claude.md + guide · docx ของ opencode · สำรองก่อน plan 370/377/378
 - `usecase/` — `ver-present/` usecase-package · `spec/` use case description md/docx · `archive/` ร่าง use case/sequence ยุคแรก
 - `swimlane/` — `ver-present/` staff-teacher-swimlane · staff-record-flow
 - `user-journey/` — `archive/` ตัวอย่างสไตล์

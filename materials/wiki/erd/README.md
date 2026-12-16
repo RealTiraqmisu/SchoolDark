@@ -17,12 +17,14 @@
 | `data-dict/data-dict-team-b.md` | ตารางของเราครบทุกคอลัมน์ (57 ตาราง) | ไม่ได้ — รัน `tools/erd_v3_registry_dict.py` |
 | `data-dict/data-dict-team-a.md` · `data-dict-team-c.md` | ฉบับเต็ม: ทุกตารางทุกคอลัมน์ของทีมนั้น | ไม่ได้ — รัน `tools/erd-overview/build_team_dicts.py` |
 | `data-dict/data-dict-team-a-short.md` · `data-dict-team-c-short.md` | ฉบับย่อ ดูไว: FK ของทีมนั้นที่ชี้มาหาเรา (+ คอลัมน์ตารางที่ยังชน) | ไม่ได้ — รัน `tools/erd-overview/build_team_dicts.py` |
+| `team-c-old-vs-new-2026-12-16.md` · `.drawio` | ทีม C ฉบับเดิม (เล่ม proj1) เทียบฉบับใหม่ (15 ธ.ค.) · ตาราง/คอลัมน์/FK ที่เปลี่ยน · drawio 1 แท็บต่อกลุ่ม (8 แท็บ) | ไม่ได้ — รัน `tools/erd-overview/compare_team_c_versions.py` |
 
 ## `to-other-teams/` — ของที่ส่งให้ทีมอื่น
 
 | ไฟล์ | คืออะไร | แก้มือได้ไหม |
 |---|---|---|
 | `reply-to-team-a-2026-12-13.md` | คำตอบที่ส่งกลับทีม A (ตอบ `for-registry-team.md`) | ได้ |
+| `for-team-c-2026-12-16.md` | ข้อตกลงและคำถามถึงทีม C (อ้าง `data-dic-teamC.md` 15 ธ.ค.) · C-1 บัญชีนักเรียน/ผู้ปกครองอยู่ทีม B ตัดสินแล้ว · ที่เหลือรอคำตอบ จดคำตอบลงไฟล์นี้ | ได้ |
 
 ## ที่อื่นที่เกี่ยวกับ ER
 
