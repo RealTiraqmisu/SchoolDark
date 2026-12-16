@@ -18,7 +18,7 @@
 |---|---|---|
 | `wiki/` | ไฟล์ที่คนเปิด: `schooldark-index.md` (แผนที่) · ผังต้นฉบับ `.drawio` ทุกเรื่อง (รวม `erd-by-claude.drawio` แท็บ v3 = ER ต้นฉบับ) · `books/` · `erd/` | ผัง + index แก้ได้ · `books/` **ห้ามแก้มือ** |
 | `wiki/books/` | เล่ม proj1 ที่แปลงจาก Word: `final-report.md` + `images/` (ทีม B) · `team-a-final-proj1.md` · `team-c-final-proj1.md` + รูป · `team-a-cross-team-change-summary.md` | ห้ามแก้มือ (สคริปต์เขียนทับ) |
-| `wiki/erd/` | `README.md` (ER อ่านอะไรก่อน) · `data-dict-v3.md` (ทุกตารางในผัง + จุดชนทีม A/C · สคริปต์สร้าง ห้ามแก้มือ) · `to-other-teams/` = ของที่ส่งทีมอื่น: คำตอบทีม A · `data-dict-registry-v3.md` (ตารางของเรา schema registry · สคริปต์สร้าง ห้ามแก้มือ) · `decisions/` (แถวถัดไป) | ดู `wiki/erd/README.md` |
+| `wiki/erd/` | `README.md` (ER อ่านอะไรก่อน) · `data-dict/` = data dictionary สามทีม (`README.md` อ่านก่อน · `data-dict-team-b.md` ครบทุกคอลัมน์ · `data-dict-team-a.md` / `-c.md` ฉบับเต็ม · `-short.md` ฉบับย่อดูไว · สคริปต์สร้าง ห้ามแก้มือ · ทีมอื่นแก้ตาราง = ส่งไฟล์มา `raw/erd/from-team-a/` · `from-team-c/`) · `to-other-teams/` = คำตอบทีม A · ภาพรวมสามทีม `wiki/erd-overview-3-teams.drawio` | ดู `wiki/erd/README.md` |
 | `wiki/erd/decisions/` | **ผลตัดสินที่ผ่าน grill** (คนต้องรู้ว่าตกลงอะไรไปแล้ว): `team-b-db-merge-decisions-2026-12-13.md` · `erd-spec.md` (grill ER พ.ย. + ❓ ที่ยังไม่ตัดสิน) · `adr/` · grill รอบใหม่ให้เขียนผลลงที่นี่ | แก้ได้ เมื่อเจ้าของตัดสินเพิ่ม |
 | `raw/` | ของที่คนไม่เปิด แบ่งตามเรื่อง: `erd/` `usecase/` `swimlane/` `user-journey/` `ai-workflow/` `system-architecture/` `present-proj1/` `books/word/` | **ห้ามแก้เนื้อ** · เพิ่มไฟล์ได้ |
 | `raw/_ai/` | ของ AI: `schooldark-log.md` (ต่อท้ายอย่างเดียว) · `CONTEXT.md` · `handoff/` | **ข้อยกเว้น** AI อัปเดต log / CONTEXT ได้ · handoff เพิ่มได้ |
@@ -67,5 +67,6 @@
 - งานใหม่ / งานค้าง → `TODO.md` ที่ราก repo · handoff เขียนแค่ "ทำอะไรไป รู้อะไรมา" ไม่เก็บ todo · ชื่อ handoff `materials/raw/_ai/handoff/YYYY-MM-DD-topic.md`
 - ย้าย/เพิ่มไฟล์ใน `materials/` → แก้แผนที่ในไฟล์นี้ + `materials/wiki/schooldark-index.md` แล้วต่อท้าย `materials/raw/_ai/schooldark-log.md`
 - ไฟล์รอลบอยู่ `(delete this)/` ที่ราก repo (อยู่ใน `.gitignore` ไม่ขึ้น git)
+- **data dict สามทีม** (`materials/wiki/erd/data-dict/` · plan 381 ฝั่งเลขา 2026-12-15): ห้ามแก้มือ แก้ต้นทางแล้วรันสคริปต์ (ดู `README.md` ในโฟลเดอร์) · บรรทัดที่ 3 ของทุกไฟล์ `data-dict-team-*.md` มี 2 วัน: `อัปเดตล่าสุด` = วันที่รันสคริปต์ · `บันทึกล่าสุด` = เวลาที่ไฟล์ต้นทางของทีมนั้นถูกบันทึก · **ก่อนตอบเรื่องตารางของทีม A / C ดูวัน `บันทึกล่าสุด` ก่อน ถ้าเก่า บอกเจ้าของว่าข้อมูลของทีมนั้นอาจไม่ล่าสุด และให้ทีมนั้นส่งไฟล์ล่าสุดมาวางที่ `materials/raw/erd/from-team-a/` · `from-team-c/`** · ดูไวใช้ `-short.md` ก่อน ฉบับเต็มเปิดเมื่อต้องการทุกคอลัมน์
 - ห้าม commit / push ถ้าเจ้าของไม่สั่ง · ห้ามลบไฟล์ของคนอื่น
 - คุยกับเจ้าของเป็นภาษาไทย ตรง ๆ สั้น ๆ · ก่อนตัดสินเรื่องใหญ่ ถามหนึ่งคำถามพร้อมตัวเลือกที่แนะนำ

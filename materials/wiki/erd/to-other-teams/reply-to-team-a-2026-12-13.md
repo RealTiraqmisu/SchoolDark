@@ -1,5 +1,7 @@
 # คำตอบจากทีม Registry · สิ่งที่ทีม A ขอให้ปรับแก้ ER v3
 
+> 📌 2026-12-15 (plan 381): `data-dict-v3.md` และ `data-dict-registry-v3.md` ที่อ้างในไฟล์นี้ย้ายไป `materials/raw/erd/archive/` แล้ว · ฉบับปัจจุบันอยู่ `materials/wiki/erd/data-dict/` (เปิด `README.md`)
+
 > **จาก:** Team B ระบบบริหารข้อมูลหลักและงานทะเบียน (Registry) · **ถึง:** Team A ระบบงานวิชาการ
 > **วันที่:** 13 ธันวาคม 2569
 > **ตอบเอกสาร:** `for-registry-team.md` ของทีม A ลงวันที่ 13 ธ.ค. 2569 (อ้าง `data-dict-v3.md` 63 ตาราง)

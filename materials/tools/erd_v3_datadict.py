@@ -23,8 +23,8 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[2]
 DRAWIO = ROOT / "materials/wiki/erd-by-claude.drawio"
 BOOK = ROOT / "materials/wiki/books/final-report.md"
-OUT1 = ROOT / "materials/raw/erd/data-dict-proj1-snake.md"
-OUT2 = ROOT / "materials/wiki/erd/data-dict-v3.md"
+OUT1 = ROOT / "materials/raw/erd/archive/data-dict-proj1-snake.md"  # plan 381: เลิกใช้แล้ว
+OUT2 = ROOT / "materials/raw/erd/archive/data-dict-v3.md"  # plan 381: เลิกใช้แล้ว ไฟล์หลักคือ wiki/erd/data-dict/
 
 TEAM_FILL = {"#2DD4BF": "A", "#FACC15": "C", "#F87171": "B"}
 GROUP_FILL = {

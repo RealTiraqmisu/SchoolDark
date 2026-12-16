@@ -1,5 +1,7 @@
 # ทีม B · ผลตัดสินเรื่องรวม DB กับทีม A และงานที่ต้องทำ
 
+> 📌 2026-12-15 (plan 381): `data-dict-v3.md` และ `data-dict-registry-v3.md` ที่อ้างในไฟล์นี้ย้ายไป `materials/raw/erd/archive/` แล้ว · ฉบับปัจจุบันอยู่ `materials/wiki/erd/data-dict/` (เปิด `README.md`)
+
 > **วันที่:** 13 ธันวาคม 2569
 > **ที่มา:** `raw/erd/from-team-a/for-registry-team.md` (ทีม A ส่งมา) · คำตอบที่ส่งกลับอยู่ `reply-to-team-a-2026-12-13.md` ในโฟลเดอร์เดียวกัน
 > **งานจริงติดตามที่ `TODO.md` (ราก repo)** · ไฟล์นี้เก็บแค่ว่าตัดสินอะไรไป เพราะอะไร
