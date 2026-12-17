@@ -12,7 +12,7 @@ NOTIFY_HOUR = 8          # ส่งกี่โมง เวลาไทย 0�
 START_DAYS = [1]         # เตือนก่อนวันเริ่มงานกี่วัน (เริ่มวันนี้ เตือนเสมอ)
 DUE_DAYS = [1, 7]        # เตือนก่อนวันส่งกี่วัน (ส่งวันนี้ กับ เลยกำหนด เตือนเสมอ)
 SEND_WHEN_EMPTY = False  # True = วันที่ไม่มีงานก็ส่ง "วันนี้ไม่มีงาน"
-SHOW_ONGOING = True      # True = งานที่อยู่ระหว่างวันเริ่มกับวันส่ง ขึ้นทุกวันจนกว่าจะเสร็จ
+SHOW_ONGOING = True      # True = วันที่มีข้อความส่ง จะแนบกลุ่ม ⏳ งานที่อยู่ระหว่างวันเริ่มกับวันส่งมาด้วย (⏳ ไม่ทำให้ส่งเอง)
 # =======================================================
 
 import argparse
@@ -252,7 +252,7 @@ def task_line(task):
     late = f" (เลยมา {-task['left']} วัน)" if task["left"] < 0 else ""
     lines = [f"- {name}"]
     if task["team"]:
-        lines.append(f"ทีมที่เกี่ยวข้อง  - {task['team']}")
+        lines.append(f"  - ทีมที่เกี่ยวข้อง: {task['team']}")
     lines.append(f"  - วันที่: {when}{late}{task.get('note', '')}")
     return "\n".join(lines)
 
@@ -333,13 +333,14 @@ def main():
         {"filter": {"and": [{"property": "Deadline", "date": {"is_not_empty": True}}] + status_filter}},
     )
     start_groups, due_groups = group_tasks(rows, now.date(), settings["start_days"], settings["due_days"])
-    ongoing = ongoing_tasks(rows, now.date(), settings["due_days"]) if settings["show_ongoing"] else []
-    count = sum(len(tasks) for _, tasks in start_groups + due_groups) + len(ongoing)
+    count = sum(len(tasks) for _, tasks in start_groups + due_groups)   # ⏳ ไม่นับ: ไม่ใช่ตัวทำให้ส่ง
 
     if count == 0 and not settings["send_empty"]:
         print("ไม่มีงานเข้าเกณฑ์ และไม่ได้ติ๊ก ส่งแม้ไม่มีงาน จึงไม่ส่ง")
         return
 
+    # ถึงตรงนี้แปลว่าจะส่งแล้ว (มีงานเข้าเกณฑ์ หรือเปิด ส่งแม้ไม่มีงาน) จึงค่อยแนบ ⏳ ให้ดูพร้อมกัน
+    ongoing = ongoing_tasks(rows, now.date(), settings["due_days"]) if settings["show_ongoing"] else []
     messages = split_messages(build_lines(start_groups, due_groups, now.date(), ongoing))
     if args.dry_run:
         print("\n\n----- ข้อความถัดไป -----\n\n".join(messages))
