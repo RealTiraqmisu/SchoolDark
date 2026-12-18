@@ -4,7 +4,7 @@
 
 ## ลำดับอ่าน (คนหรือ AI ที่เพิ่งมา)
 
-1. `decisions/team-b-db-merge-decisions-2026-12-13.md` — ทีม B ตัดสินอะไรไปแล้วตอนรวม DB กับทีม A และเพราะอะไร
+1. `decisions/team-b-db-merge-decisions-2026-12-13.md` — ทีม B ตัดสินอะไรไปแล้วตอนรวม DB กับทีม A และเพราะอะไร · ต่อด้วย `decisions/team-b-team-c-decisions-2026-12-18.md` (รวม DB กับทีม C)
 2. `data-dict/README.md` — data dictionary สามทีม: ไฟล์ไหนมีอะไร · ข้อตกลงร่วม · ตารางที่ยังชน · ทีมอื่นแก้ตารางทำยังไง
 3. `../erd-overview-3-teams.drawio` — ภาพรวม ER สามทีม (ทุกตาราง + เส้น FK ข้ามทีม + เส้นดำคู่ที่ชน)
 4. `../erd-by-claude.drawio` แท็บ "ER ทั้งระบบ (ต้นฉบับ · แก้ที่นี่ที่เดียว) v3" — ผังละเอียดของทีม B
@@ -24,7 +24,7 @@
 | ไฟล์ | คืออะไร | แก้มือได้ไหม |
 |---|---|---|
 | `reply-to-team-a-2026-12-13.md` | คำตอบที่ส่งกลับทีม A (ตอบ `for-registry-team.md`) | ได้ |
-| `for-team-c-2026-12-16.md` | ข้อตกลงและคำถามถึงทีม C (อ้าง `data-dic-teamC.md` 15 ธ.ค.) · C-1 บัญชีนักเรียน/ผู้ปกครองอยู่ทีม B ตัดสินแล้ว · ที่เหลือรอคำตอบ จดคำตอบลงไฟล์นี้ | ได้ |
+| `reply-to-team-c-2026-12-16.md` | ไฟล์ตามงานกับทีม C (ไฟล์เดียว) · ถามไป 16 ธ.ค. · ทีม C ตอบ 18 ธ.ค. (`raw/erd/from-team-c/reply-to-team-b-2026-12-18.md`) · คำตอบและที่ทีม B ตอบกลับอยู่ในช่องเดียวกัน · หัวข้อ 5 ตาราง ปพ. ย้ายมาทีม B · หัวข้อ 6 สิ่งที่ทีม B รับปาก · ค้าง N-3 I-3 | ได้ |
 
 ## ที่อื่นที่เกี่ยวกับ ER
 
@@ -32,6 +32,7 @@
 |---|---|
 | `../erd-by-claude.drawio` | **ผัง ER ต้นฉบับที่เดียว** (แท็บ v3) · แก้ที่นี่ แล้วรันสคริปต์สร้าง data dictionary ใหม่ |
 | `../erd-overview-3-teams.drawio` | ER สามทีม (plan 381) · แท็บ 1 ภาพรวม (จัดเส้นมือแล้ว สคริปต์ไม่เขียนทับ) · แท็บ 2–4 รายละเอียด FK ภายในทีม A / B / C (`tools/erd-overview/build_detail_tabs.py`) |
+| `decisions/team-b-team-c-decisions-2026-12-18.md` | ผลตัดสินรวม DB กับทีม C 18 ธ.ค. · หัวข้อ 3 รายการแก้ผัง 8 ข้อให้แชท ER |
 | `decisions/erd-spec.md` · `decisions/adr/` | ผล grill ER ตั้งแต่ พ.ย. + ❓ ที่ยังไม่ตัดสิน · ADR 2 ข้อ |
 | `materials/raw/erd/from-team-a/` | ของที่ทีม A ส่งมา: `for-registry-team.md` · `learning-area-teacher-learning-area.md` · `data-dict-academic.md` |
 

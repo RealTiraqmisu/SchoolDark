@@ -28,11 +28,12 @@
 ### wiki/erd/ — เอกสารประกอบ ER (เปิด [README.md](erd/README.md) ก่อน)
 
 - `data-dict/` — data dictionary สามทีม (plan 381): [README.md](erd/data-dict/README.md) อ่านก่อน · [data-dict-team-b.md](erd/data-dict/data-dict-team-b.md) ตารางเราครบ · [data-dict-team-a.md](erd/data-dict/data-dict-team-a.md) · [data-dict-team-c.md](erd/data-dict/data-dict-team-c.md) ฉบับเต็ม · [data-dict-team-a-short.md](erd/data-dict/data-dict-team-a-short.md) · [data-dict-team-c-short.md](erd/data-dict/data-dict-team-c-short.md) ฉบับย่อ (FK ที่ชี้มาหาเรา + คู่ที่ยังชน) · สคริปต์สร้าง ห้ามแก้มือ
-- `to-other-teams/` — ของที่ส่งทีมอื่น: [reply-to-team-a-2026-12-13.md](erd/to-other-teams/reply-to-team-a-2026-12-13.md) คำตอบทีม A · [for-team-c-2026-12-16.md](erd/to-other-teams/for-team-c-2026-12-16.md) ข้อตกลงและคำถามถึงทีม C เรื่องรวม DB (ไล่ถามทีละข้อ)
+- `to-other-teams/` — ของที่ส่งทีมอื่น: [reply-to-team-a-2026-12-13.md](erd/to-other-teams/reply-to-team-a-2026-12-13.md) คำตอบทีม A · [reply-to-team-c-2026-12-16.md](erd/to-other-teams/reply-to-team-c-2026-12-16.md) ข้อตกลงและคำถามถึงทีม C เรื่องรวม DB (ไล่ถามทีละข้อ)
 
 #### wiki/erd/decisions/ — ผลตัดสินที่ผ่าน grill (grill รอบใหม่เขียนที่นี่)
 
 - [team-b-db-merge-decisions-2026-12-13.md](erd/decisions/team-b-db-merge-decisions-2026-12-13.md) — ผลตัดสินรวม DB กับทีม A
+- [team-b-team-c-decisions-2026-12-18.md](erd/decisions/team-b-team-c-decisions-2026-12-18.md) — ผลตัดสินรวม DB กับทีม C + รายการแก้ผังให้แชท ER
 - [erd-spec.md](erd/decisions/erd-spec.md) — ผล grill ER ตั้งแต่ พ.ย. + ❓ ที่ยังไม่ตัดสิน
 - [adr/0001-application-is-a-log.md](erd/decisions/adr/0001-application-is-a-log.md) — ใบสมัครเป็น log · [adr/0002-no-person-table.md](erd/decisions/adr/0002-no-person-table.md) — ไม่มีตาราง person
 
