@@ -8,7 +8,7 @@
 """
 
 # ===== ค่าตั้ง: แก้ตรงนี้ได้เลย แล้ว commit + push =====
-NOTIFY_HOUR = 8          # ส่งกี่โมง เวลาไทย 0–23 (8 = 8 โมงเช้า, 20 = 2 ทุ่ม)
+NOTIFY_HOUR = 8          # ส่งได้ตั้งแต่กี่โมง เวลาไทย 0–23 (8 = ตั้งแต่ 8 โมงเช้า) ส่งรอบแรกที่ GitHub ปลุกหลังเวลานี้ วันละครั้ง
 START_DAYS = [1]         # เตือนก่อนวันเริ่มงานกี่วัน (เริ่มวันนี้ เตือนเสมอ)
 DUE_DAYS = [1, 7]        # เตือนก่อนวันส่งกี่วัน (ส่งวันนี้ กับ เลยกำหนด เตือนเสมอ)
 SEND_WHEN_EMPTY = False  # True = วันที่ไม่มีงานก็ส่ง "วันนี้ไม่มีงาน"
@@ -262,14 +262,16 @@ def build_lines(start_groups, due_groups, today, ongoing=()):
     if not start_groups and not due_groups and not ongoing:
         lines.append("วันนี้ไม่มีงานที่ต้องเตือน 🎉")
     ongoing_groups = [("", [dict(t, note=f" · เหลือ {t['left']} วัน") for t in ongoing])] if ongoing else []
-    for header, groups in (("### 🚀 งานที่จะเริ่ม", start_groups),
-                           ("### ⏳ กำลังทำอยู่", ongoing_groups),
-                           ("### 📌 งานที่ต้องส่ง", due_groups)):
+    for header, groups in (("## 🚀 งานที่จะเริ่ม", start_groups),
+                           ("## ⏳ กำลังทำอยู่", ongoing_groups),
+                           ("## 📌 งานที่ต้องส่ง", due_groups)):
         if not groups:
             continue
         lines.append("")
         lines.append(header)
-        for title, tasks in groups:
+        for i, (title, tasks) in enumerate(groups):
+            if i > 0:
+                lines.append("")   # เว้นบรรทัดระหว่างกลุ่มย่อย เช่น 🔴 กับ 🟡
             if title:
                 lines.append(title)
             lines.extend(task_line(t) for t in tasks)
@@ -309,7 +311,14 @@ def main():
     parser.add_argument("--env-file", help="ไฟล์ KEY=VALUE สำหรับทดสอบในเครื่อง")
     parser.add_argument("--force", action="store_true", help="ส่งเลยไม่ต้องรอถึงเวลาแจ้ง")
     parser.add_argument("--dry-run", action="store_true", help="พิมพ์ข้อความออกจอ ไม่ส่งเข้า Discord")
+    parser.add_argument("--mark-file", help="ไฟล์ที่จะเขียนไว้เมื่อวันนี้ตัดสินใจเสร็จแล้ว (workflow ใช้จำว่าวันนี้ส่งแล้ว)")
     args = parser.parse_args()
+
+    def mark_done():
+        # ปุ่ม Run workflow (--force) ไม่นับ เพื่อไม่ให้รอบเช้าตามปกติของวันนั้นหายไป
+        if args.mark_file and not args.force:
+            with open(args.mark_file, "w", encoding="utf-8") as f:
+                f.write(now.date().isoformat())
 
     if args.env_file:
         load_env_file(args.env_file)
@@ -321,7 +330,9 @@ def main():
     if not settings["enabled"]:
         print("ปิดการเตือนอยู่ (ช่อง เปิดใช้ ใน Notion ไม่ได้ติ๊ก)")
         return
-    if not args.force and now.hour != settings["hour"]:
+    # GitHub ปลุกไม่ตรงทุกชั่วโมง (บางวันเว้น 4–6 ชั่วโมง) จึงส่งรอบแรกที่ถึงหรือเลยเวลาแจ้ง
+    # ส่วน "วันนี้ส่งไปแล้ว" workflow เป็นคนจำ (ดู --mark-file) รอบหลังของวันเดียวกันจะไม่มาถึงตรงนี้
+    if not args.force and now.hour < settings["hour"]:
         print(f"ตอนนี้ {now:%H:%M} ยังไม่ถึงเวลาแจ้ง ({settings['hour']}:00) จบเลย")
         return
 
@@ -337,6 +348,7 @@ def main():
 
     if count == 0 and not settings["send_empty"]:
         print("ไม่มีงานเข้าเกณฑ์ และไม่ได้ติ๊ก ส่งแม้ไม่มีงาน จึงไม่ส่ง")
+        mark_done()   # วันนี้ตัดสินแล้ว รอบหลังไม่ต้องดึง Notion ซ้ำ
         return
 
     # ถึงตรงนี้แปลว่าจะส่งแล้ว (มีงานเข้าเกณฑ์ หรือเปิด ส่งแม้ไม่มีงาน) จึงค่อยแนบ ⏳ ให้ดูพร้อมกัน
@@ -348,6 +360,7 @@ def main():
     webhook = need("DISCORD_WEBHOOK_URL")
     for text in messages:
         send_discord(webhook, text)
+    mark_done()
     # repo เป็น public ใครก็อ่าน log ได้ จึงพิมพ์แค่จำนวน ไม่พิมพ์ชื่องาน
     print(f"ส่งเข้า Discord แล้ว {count} รายการ ({len(messages)} ข้อความ)")
 

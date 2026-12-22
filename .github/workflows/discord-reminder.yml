@@ -21,10 +21,29 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
+      # GitHub ปลุกไม่ตรงทุกชั่วโมง จึงส่งรอบแรกหลังเวลาแจ้ง แล้วใช้ cache จำว่า "วันนี้ส่งแล้ว"
+      - name: หาวันที่วันนี้ (เวลาไทย)
+        id: today
+        run: echo "date=$(TZ=Asia/Bangkok date +%F)" >> "$GITHUB_OUTPUT"
+      - name: เช็กว่าวันนี้ส่งไปแล้วหรือยัง
+        id: sent
+        if: ${{ !inputs.force }}
+        uses: actions/cache/restore@v6
+        with:
+          path: .reminder-sent
+          key: discord-reminder-${{ steps.today.outputs.date }}
+          lookup-only: true
       - name: ส่งเตือนงานเข้า Discord
+        if: ${{ inputs.force || steps.sent.outputs.cache-hit != 'true' }}
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           NOTION_DELIVERABLES_DB: ${{ vars.NOTION_DELIVERABLES_DB }}
           NOTION_SETTINGS_DB: ${{ vars.NOTION_SETTINGS_DB }}
-        run: python .github/discord-reminder/reminder.py ${{ inputs.force && '--force' || '' }}
+        run: python .github/discord-reminder/reminder.py --mark-file .reminder-sent ${{ inputs.force && '--force' || '' }}
+      - name: จำว่าวันนี้ส่งแล้ว
+        if: ${{ !inputs.force && hashFiles('.reminder-sent') != '' }}
+        uses: actions/cache/save@v6
+        with:
+          path: .reminder-sent
+          key: discord-reminder-${{ steps.today.outputs.date }}
