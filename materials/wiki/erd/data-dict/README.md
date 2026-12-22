@@ -7,7 +7,7 @@
 
 | ไฟล์ | มีอะไร | สร้างจาก | รัน |
 |---|---|---|---|
-| `data-dict-team-b.md` | **ตารางของเราครบทุกคอลัมน์** (57 ตาราง schema `registry`) · ตารางไหนทีม A/C อ้าง · ⚠️ ตารางที่ยังชน | แท็บ v3 ใน `materials/wiki/erd-by-claude.drawio` | `python materials/tools/erd_v3_registry_dict.py` |
+| `data-dict-team-b.md` | **ตารางของเราครบทุกคอลัมน์** (65 ตาราง schema `registry`) · ตารางไหนทีม A/C อ้าง · 🆕 8 ตารางกับ 4 คอลัมน์ที่ตกลง 18 ธ.ค. แต่ยังไม่ได้วาดในผัง | แท็บ v3 ใน `materials/wiki/erd-by-claude.drawio` + ชุด `PENDING_*` ในสคริปต์ (ของที่ยังไม่ได้วาด · วาดแล้วลบออกจากชุดนี้) | `python materials/tools/erd_v3_registry_dict.py` |
 | `data-dict-team-a.md` · `data-dict-team-c.md` | **ฉบับเต็ม**: ทุกตาราง ทุกคอลัมน์ของทีมนั้น รูปแบบเดียวกับไฟล์ทีม B · ช่องที่ชี้ตารางเราเป็นตัวหนา · ทีม C มี ⚠️ ที่ตารางที่ชน | A: `materials/raw/erd/from-team-a/data-dict-academic.md` · C: `materials/wiki/books/team-c-final-proj1.md` บท Database Design | `python materials/tools/erd-overview/build_team_dicts.py` |
 | `data-dict-team-a-short.md` · `data-dict-team-c-short.md` | **ฉบับย่อ ไว้ดูไว**: คอลัมน์ FK ของทีมนั้นที่ชี้มาตารางเรา (+ ทีม C: คอลัมน์ครบของ 5 ตารางที่ยังชน) | ต้นทางเดียวกับฉบับเต็ม | สคริปต์เดียวกัน |
 
@@ -25,7 +25,7 @@
 | **ทีม A / C แก้ตาราง** | **ทีมนั้นส่งไฟล์ล่าสุดมาวางที่ `materials/raw/erd/from-team-a/` หรือ `from-team-c/`** → เลขาแก้ `SRC_A` / `SRC_C` ใน `build_team_dicts.py` ให้ชี้ไฟล์ใหม่ → รัน · ทีมอื่น**ไม่แก้ไฟล์ในโฟลเดอร์นี้ตรง** |
 | ตกลงคู่ที่ชนได้แล้ว | แก้ป้ายในแท็บ v3 · ลบเส้นดำคู่นั้นใน `erd-overview-3-teams.drawio` · ลบคู่นั้นจาก `CONFLICT_C` ใน `erd_v3_registry_dict.py` และ `C_CONFLICT` ใน `build_team_dicts.py` · รันทั้งสองสคริปต์ |
 
-## ข้อตกลงร่วม (ตกลงกับทีม A แล้ว · ทีม C ยังไม่ได้คุย)
+## ข้อตกลงร่วม (ตกลงกับทีม A และทีม C แล้ว)
 
 | เรื่อง | ข้อตกลง |
 |---|---|
@@ -40,16 +40,10 @@
 | ชื่อ | snake_case เอกพจน์ |
 | ตารางที่ merge แล้ว | อยู่ schema `registry` ที่เดียว = ทีมอื่นใช้ตารางของทีม B เป็นหลัก |
 
-ทีม C ยังต่างจากข้อตกลง: ชื่อตาราง PascalCase · PK เป็น UUID · เรียกภาคเรียนว่า `term_id`
+## ⚠️ อย่าใช้ไฟล์ทีม C ในโฟลเดอร์นี้สร้างฐานข้อมูล
 
-## ⚠️ ตารางที่ยังชน (ยังไม่ได้ตกลง)
+`data-dict-team-c.md` และ `-short.md` มาจากเล่มโครงงาน 1 (ชื่อ PascalCase · PK เป็น UUID) และยังมีป้ายว่าชนกัน 5 คู่ ซึ่ง**ตกลงครบแล้ว 18 ธ.ค.** (`../decisions/team-b-team-c-decisions-2026-12-18.md`) · จะสร้างใหม่เมื่อทีม C ส่งฉบับ 37 ตาราง · `data-dict-team-a.md` ยังมี `time_structure.school_days` ที่ทีม A ตกลงตัดแล้ว 22 ธ.ค.
 
-| ทีม C (`care`) | ทีม B (`registry`) |
-|---|---|
-| `TeacherResponsibility` | `classroom_homeroom_teacher` |
-| `ParentStudentLink` | `student_guardian` |
-| `Notification` | `email_template` |
-| `FileObject` | `student_document` |
-| `ChangeLog` | `activity_log` |
+คนที่จะสร้างฐานข้อมูลจริง เริ่มที่ `../to-other-teams/for-db-builder-2026-12-22.md`
 
 ทีม A: ไม่มีคู่ชนค้างแล้ว (merge ครบ 17 ตาราง)

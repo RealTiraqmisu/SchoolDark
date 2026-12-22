@@ -1,19 +1,21 @@
 # Data Dictionary ทีม B · schema `registry` (ระบบบริหารข้อมูลหลักและงานทะเบียน)
 
-**อัปเดตล่าสุด:** 2026-12-15 · ต้นทาง: ผัง `erd-by-claude.drawio` บันทึกล่าสุด 2026-12-15 23:28
+**อัปเดตล่าสุด:** 2026-12-22 · ต้นทาง: ผัง `erd-by-claude.drawio` บันทึกล่าสุด 2026-12-15 23:28
 
-> **ไฟล์หลักของทีม B** · สร้างจากแท็บ ER v3 ใน `materials/wiki/erd-by-claude.drawio` ด้วยสคริปต์ `materials/tools/erd_v3_registry_dict.py` เมื่อ 2026-12-15 · **ห้ามแก้มือ** แก้ที่ผังแล้วรันสคริปต์
+> **ไฟล์หลักของทีม B** · สร้างจากแท็บ ER v3 ใน `materials/wiki/erd-by-claude.drawio` ด้วยสคริปต์ `materials/tools/erd_v3_registry_dict.py` เมื่อ 2026-12-22 · **ห้ามแก้มือ** แก้ที่ผังแล้วรันสคริปต์
 > ข้อตกลง PK / ชนิดข้อมูล / FK ข้าม schema · รายการตารางที่ยังชน · วิธีอัปเดตเมื่อทีมอื่นแก้ → `README.md` ในโฟลเดอร์นี้
 > ทีมอื่นอ้างตารางเราที่คอลัมน์ไหน → `data-dict-team-a-short.md` · `data-dict-team-c-short.md` (ดูไว) · ทุกคอลัมน์ของทีมอื่น → `data-dict-team-a.md` · `data-dict-team-c.md` · ภาพรวม → `materials/wiki/erd-overview-3-teams.drawio`
 
 ช่อง Key: PK = คีย์หลัก · FK = คีย์นอก · UK = ห้ามซ้ำ (แถวที่ชื่อขึ้นต้นด้วยวงเล็บ = ห้ามซ้ำแบบหลายคอลัมน์)
-ชนิดที่มี † = คอลัมน์ใหม่ที่ทีม B เสนอชนิดเอง ยังไม่เคยอยู่ในเล่ม
+ชนิดหรือข้อบังคับที่มี † = ทีม B เสนอเอง ยังไม่เคยอยู่ในเล่ม
+🆕 = ตกลงแล้ว 18 ธ.ค. 2569 แต่ยังไม่ได้วาดในผัง `erd-by-claude.drawio` · ไฟล์นี้จึงใหม่กว่าผัง
+ชนิดที่ไม่มี `NOT NULL` หรือ `NULL` และ `VARCHAR` ที่ไม่มีความยาว = ยังไม่กำหนด
 
 **ตารางที่ไม่อยู่ในไฟล์นี้**
 - ตารางลาและบัตรสาย 6 ตาราง ทีม B ไม่ทำแล้ว (ย้ายไปแท็บ "พักไว้" ในไฟล์ drawio)
 - ของทีม A: `learning_area` · `teacher_learning_area` · `teacher_subject` · `semester_setting` อยู่ schema `academic`
 
-## 1. รายชื่อตาราง (57 ตาราง)
+## 1. รายชื่อตาราง (65 ตาราง)
 
 | # | ตาราง | คำอธิบาย | merge กับทีม A | ทีม A อ้าง | ทีม C อ้าง |
 |---|---|---|---|---|---|
@@ -26,20 +28,20 @@
 | 7 | `application_document` | เอกสารแนบใบสมัคร และผลตรวจของเจ้าหน้าที่ |  |  |  |
 | 8 | `application_status_history` | ประวัติการเปลี่ยนสถานะ ใช้ย้อนกลับรายการ |  |  |  |
 | 9 | `exam_room` | ห้องสอบของแต่ละรอบ ชี้ไปห้องกายภาพที่ใช้สอบ |  |  |  |
-| 10 | `student` | นักเรียนที่มอบตัวแล้ว ข้อมูลตัวบุคคล สถานะ การจำหน่ายออก | ✓ | 8 | 14 |
+| 10 | `student` | นักเรียนที่มอบตัวแล้ว ข้อมูลตัวบุคคล สถานะ การจำหน่ายออก | ✓ | 8 | 11 |
 | 11 | `student_address` | ที่อยู่นักเรียน คัดลอกจากใบสมัครตอนมอบตัว |  |  |  |
 | 12 | `student_health` | สุขภาพนักเรียน คัดลอกจากใบสมัครตอนมอบตัว |  |  |  |
-| 13 | `student_guardian` ⚠️ | ผู้ปกครองของนักเรียน คัดลอกจากใบสมัคร ไม่มีตารางคั่น |  |  |  |
-| 14 | `student_document` ⚠️ | เอกสารของนักเรียน คัดลอกจากเอกสารใบสมัครตอนมอบตัว |  |  |  |
+| 13 | `student_guardian` | ผู้ปกครองของนักเรียน คัดลอกจากใบสมัคร ไม่มีตารางคั่น |  |  | 1 |
+| 14 | `student_document` | เอกสารของนักเรียน คัดลอกจากเอกสารใบสมัครตอนมอบตัว |  |  |  |
 | 15 | `student_status_history` | ประวัติการเปลี่ยนสถานะนักเรียน ใช้ย้อนกลับรายการ |  |  |  |
 | 16 | `student_class_history` | ประวัติห้องของนักเรียน เริ่ม-สิ้นสุด เลขที่ | ✓ |  |  |
-| 17 | `classroom` | ห้องเรียนต่อปีการศึกษา ระดับชั้น เลขห้อง | ✓ | 1 | 2 |
-| 18 | `classroom_homeroom_teacher` ⚠️ | ครูประจำชั้นของห้อง ห้องหนึ่งหลายครู ครู 1 ห้องต่อปี | ✓ |  |  |
+| 17 | `classroom` | ห้องเรียนต่อปีการศึกษา ระดับชั้น เลขห้อง | ✓ | 1 |  |
+| 18 | `classroom_homeroom_teacher` | ครูประจำชั้นของห้อง ห้องหนึ่งหลายครู ครู 1 ห้องต่อปี | ✓ |  |  |
 | 19 | `school_data` | ข้อมูลโรงเรียน (โรงเรียนเดียว มีแถวเดียว) · ตัดรหัส สพฐ. |  |  |  |
 | 20 | `education_stage` | ช่วงชั้น เช่น มัธยมต้น มัธยมปลาย ใช้ร่วมระดับชั้นและแผนการเรียน | ✓ | 2 |  |
 | 21 | `education_level` | ระดับชั้นแถวละชั้น (ม.1–ม.6 อนาคตประถม) ใช้ร่วมสองฝั่ง · เลื่อนชั้นผ่านชั้นถัดไป | ✓ | 4 |  |
-| 22 | `academic_year` | ปีการศึกษา ใช้ร่วมสองฝั่ง · โรงเรียนเดียว ไม่มี schoolID | ✓ | 2 | 5 |
-| 23 | `semester` | ภาคเรียนของปีการศึกษา · ภาคที่ 1, 2 ห้ามซ้ำในปีเดียวกัน | ✓ | 6 | 8 |
+| 22 | `academic_year` | ปีการศึกษา ใช้ร่วมสองฝั่ง · โรงเรียนเดียว ไม่มี schoolID | ✓ | 2 | 3 |
+| 23 | `semester` | ภาคเรียนของปีการศึกษา · ภาคที่ 1, 2 ห้ามซ้ำในปีเดียวกัน | ✓ | 6 | 5 |
 | 24 | `school_schedule` | เวลาเข้า-ออกโรงเรียนและวันเรียน แยกตามระดับชั้น แผนการเรียน รายภาค |  |  |  |
 | 25 | `school_calendar` | ปฏิทินโรงเรียน: เหตุการณ์ในปีการศึกษา | ✓ |  |  |
 | 26 | `study_program` | แผนการเรียนในระดับการศึกษาหนึ่ง แถวเดียวถาวร | ✓ | 1 |  |
@@ -51,10 +53,10 @@
 | 32 | `sub_district` | ตำบล/แขวง |  |  |  |
 | 33 | `field_definition` | ตั้งค่าช่องในฟอร์ม (เปิด/ปิด · บังคับกรอก · ชื่อที่แสดง · ลำดับ) ไม่ใช่ตัวข้อมูลผู้สมัคร คำตอบเก็บในคอลัมน์ของ Application / Student ตาม fieldKey |  |  |  |
 | 34 | `student_column_setting` | ตั้งว่าหน้ารายชื่อนักเรียนโชว์คอลัมน์ไหน ข้อมูลจริงอยู่ในตาราง Student |  |  |  |
-| 35 | `email_template` ⚠️ | แบบร่างอีเมลสำเร็จรูปสำหรับแจ้งผลผู้ปกครอง |  |  |  |
+| 35 | `email_template` | แบบร่างอีเมลสำเร็จรูปสำหรับแจ้งผลผู้ปกครอง |  |  |  |
 | 36 | `system_setting` | ค่าตั้งค่าระบบ เช่น รูปแบบรหัสนักเรียน |  |  |  |
-| 37 | `activity_log` ⚠️ | ประวัติการทำรายการของเจ้าหน้าที่ |  |  |  |
-| 38 | `employee` | ข้อมูลหลักของบุคลากร/ครู (ตารางแม่ของตารางบุคลากรทุกตาราง) | ✓ | 8 |  |
+| 37 | `activity_log` | ประวัติการทำรายการของเจ้าหน้าที่ |  |  |  |
+| 38 | `employee` | ข้อมูลหลักของบุคลากร/ครู (ตารางแม่ของตารางบุคลากรทุกตาราง) | ✓ | 8 | 1 |
 | 39 | `education` | ประวัติการศึกษาของบุคลากร (1 คนมีได้หลายแถว) |  |  |  |
 | 40 | `royal_decoration` | เครื่องราชอิสริยาภรณ์ที่บุคลากรได้รับ |  |  |  |
 | 41 | `license` | ใบอนุญาต/ใบประกอบวิชาชีพของบุคลากร |  |  |  |
@@ -69,11 +71,19 @@
 | 50 | `department` | ฝ่ายงานของโรงเรียน เช่น ฝ่ายทะเบียน ฝ่ายกิจการนักเรียน มีหัวหน้าได้ (ไม่บังคับ) · กลุ่มสาระใช้ academic.learning_area ของทีม A | ✓ |  |  |
 | 51 | `staff_work_time` | เวลาทำงานปกติของบุคลากร ทั้งโรงเรียนมีแถวเดียว (วันเวลาเข้าออกงาน) |  |  |  |
 | 52 | `shift` | กะพิเศษ เช่น เวรรถโรงเรียน เวรกลางคืน (กะที่เลยเที่ยงคืน เวลาสิ้นสุดน้อยกว่าเวลาเริ่ม) |  |  |  |
-| 53 | `app_user` | ผู้ใช้งานระบบ 1 บุคลากรมีได้ 1 บัญชี ชื่อและตำแหน่งดึงจาก Employees | ✓ | 18 | 26 |
+| 53 | `app_user` | ผู้ใช้งานระบบ 1 บุคลากรมีได้ 1 บัญชี ชื่อและตำแหน่งดึงจาก Employees | ✓ | 18 | 22 |
 | 54 | `permission` | สิทธิ์การใช้งานแต่ละอย่าง (8 รายการ รวม academic_teach · academic_manage ที่ทีม A ขอ) · ตารางสิทธิ์ตามบทบาทเขียนอยู่ในโค้ด ไม่ได้อยู่ในฐานข้อมูล | ✓ |  |  |
 | 55 | `user_permission` | สิทธิ์รายบุคคลของผู้ใช้ (1 แถว = ให้สิทธิ์ 1 อย่าง) |  |  |  |
 | 56 | `signatory` | ผู้ลงนามในเอกสาร ชื่อและตำแหน่งที่พิมพ์ลงเอกสาร ผูกกับบุคลากรได้ (ว่าง = บุคคลภายนอก) |  |  |  |
 | 57 | `doc_signatory` | เอกสารชนิดไหนให้ใครลงนามได้ (หนึ่งชนิดมีได้หลายคน) |  |  |  |
+| 58 | `document_type` 🆕 | ประเภทเอกสาร ปพ. (ย้ายจากทีม C) |  |  |  |
+| 59 | `document_layout_version` 🆕 | รูปแบบเอกสาร ปพ. ที่ผู้ดูแลระบบตั้งค่า (ย้ายจากทีม C) |  |  |  |
+| 60 | `document_request` 🆕 | คำขอจัดทำ ปพ.7 (ย้ายจากทีม C) |  |  | 1 |
+| 61 | `education_document` 🆕 | เอกสาร ปพ. 1 ฉบับ (ย้ายจากทีม C · ทีม C เขียนผ่าน API) |  |  | 1 |
+| 62 | `grade_level_head` 🆕 | หัวหน้าระดับและรองหัวหน้าระดับ ต่อระดับชั้นต่อปีการศึกษา |  |  |  |
+| 63 | `parent_student_link` 🆕 | ผูกบัญชีผู้ปกครองกับนักเรียน (ย้ายจากทีม C) |  |  |  |
+| 64 | `registry_correction_request` 🆕 | กล่องขาเข้าของคำขอแก้ข้อมูลทะเบียน ทีม C สร้างผ่าน API (R-1) |  |  |  |
+| 65 | `data_access_log` 🆕 | ประวัติการเปิดดูข้อมูลอ่อนไหวของทีม B (PDPA) รูปแบบเดียวกับ `care.data_access_log` (L-2) |  |  |  |
 
 ## 2. พจนานุกรมข้อมูล
 
@@ -265,7 +275,7 @@
 
 นักเรียนที่มอบตัวแล้ว ข้อมูลตัวบุคคล สถานะ การจำหน่ายออก
 
-ทีมอื่นอ้างตารางนี้ — ทีม A: `activity_result`, `attendance_record`, `grade_change_log`, `review_note`, `student_enrollment`, `student_score`, `student_subject_result`, `student_trait_score` · ทีม C: `AssessmentAssignment`, `BehaviorEntry`, `CharacteristicEvaluation`, `DocumentRequest`, `EducationDocument`, `GenerationJob`, `GenerationJobItem`, `HomeVisit`, `ParentStudentLink`, `Screening`, `StudentCard`, `StudentWatch`, `SupportCase`, `TeacherResponsibility`
+ทีมอื่นอ้างตารางนี้ — ทีม A: `activity_result`, `attendance_record`, `grade_change_log`, `review_note`, `student_enrollment`, `student_score`, `student_subject_result`, `student_trait_score` · ทีม C: `assessment_assignment`, `behavior_entry`, `consent_record`, `data_access_log`, `generation_job_item`, `home_visit`, `screening`, `student_card`, `student_watch`, `support_case`, `trait_evaluation`
 
 | Column | Key | Type | อ้างถึง | Description |
 | --- | --- | --- | --- | --- |
@@ -341,7 +351,7 @@
 
 ผู้ปกครองของนักเรียน คัดลอกจากใบสมัคร ไม่มีตารางคั่น
 
-> ⚠️ **ยังไม่เคลียร์:** ซ้ำกับ `ParentStudentLink` ของทีม C (schema `care`) · ยังไม่ได้ตกลงว่าจะใช้ของใคร · คอลัมน์ฝั่ง C ดู `data-dict-team-c.md`
+ทีมอื่นอ้างตารางนี้ — ทีม C: `consent_record`
 
 | Column | Key | Type | อ้างถึง | Description |
 | --- | --- | --- | --- | --- |
@@ -368,11 +378,12 @@
 | address_same_as |  | VARCHAR |  | ที่อยู่เดียวกับใคร |
 | is_primary_contact |  | BOOLEAN |  | ผู้ติดต่อหลัก |
 
+ข้อบังคับ
+- partial unique index `(student_id) WHERE is_primary_contact` · นักเรียน 1 คนมีผู้ติดต่อหลักคนเดียว (C-1)
+
 #### 14. student_document
 
 เอกสารของนักเรียน คัดลอกจากเอกสารใบสมัครตอนมอบตัว
-
-> ⚠️ **ยังไม่เคลียร์:** ซ้ำกับ `FileObject` ของทีม C (schema `care`) · ยังไม่ได้ตกลงว่าจะใช้ของใคร · คอลัมน์ฝั่ง C ดู `data-dict-team-c.md`
 
 | Column | Key | Type | อ้างถึง | Description |
 | --- | --- | --- | --- | --- |
@@ -423,7 +434,7 @@
 
 ห้องเรียนต่อปีการศึกษา ระดับชั้น เลขห้อง
 
-ทีมอื่นอ้างตารางนี้ — ทีม A: `class_subject` · ทีม C: `EducationDocument`, `GenerationJob`
+ทีมอื่นอ้างตารางนี้ — ทีม A: `class_subject`
 
 | Column | Key | Type | อ้างถึง | Description |
 | --- | --- | --- | --- | --- |
@@ -445,14 +456,13 @@
 
 ครูประจำชั้นของห้อง ห้องหนึ่งหลายครู ครู 1 ห้องต่อปี
 
-> ⚠️ **ยังไม่เคลียร์:** ซ้ำกับ `TeacherResponsibility` ของทีม C (schema `care`) · ยังไม่ได้ตกลงว่าจะใช้ของใคร · คอลัมน์ฝั่ง C ดู `data-dict-team-c.md`
-
 | Column | Key | Type | อ้างถึง | Description |
 | --- | --- | --- | --- | --- |
 | classroom_homeroom_teacher_id | PK | INTEGER GENERATED BY DEFAULT AS IDENTITY |  | รหัสรายการ |
 | classroom_id | FK | INTEGER | `classroom` | ห้องเรียนไหน |
 | employee_id | FK | INTEGER | `employee` | ครูคนไหน |
 | academic_year | FK | INTEGER | `academic_year` | ปีการศึกษา |
+| updated_at 🆕 |  | TIMESTAMPTZ |  | แก้ไขล่าสุด ให้ทีม C รู้ว่าเปลี่ยนครูกลางปี (G-2) |
 
 ข้อบังคับ
 - UK `(employee_id, academic_year)` · ครู 1 คนเป็นครูประจำชั้นได้ 1 ห้องต่อปี (เหตุผลที่คง `academic_year` ไว้ · R-24)
@@ -473,6 +483,7 @@
 | soi |  | VARCHAR |  | ซอย |
 | street |  | VARCHAR |  | ถนน |
 | sub_district_id | FK | INTEGER | `sub_district` | ตำบล/แขวง |
+| logo_file_path 🆕 |  | VARCHAR NULL† |  | ที่เก็บไฟล์ตราโรงเรียน (S-5) |
 
 #### 20. education_stage
 
@@ -508,7 +519,7 @@
 
 ปีการศึกษา ใช้ร่วมสองฝั่ง · โรงเรียนเดียว ไม่มี schoolID
 
-ทีมอื่นอ้างตารางนี้ — ทีม A: `curriculum`, `grading_policy` · ทีม C: `EducationDocument`, `GenerationJob`, `RuleSetVersion`, `StudentCard`, `StudentWatch`
+ทีมอื่นอ้างตารางนี้ — ทีม A: `curriculum`, `grading_policy` · ทีม C: `consent_record`, `rule_set_version`, `student_card`
 
 | Column | Key | Type | อ้างถึง | Description |
 | --- | --- | --- | --- | --- |
@@ -519,7 +530,7 @@
 
 ภาคเรียนของปีการศึกษา · ภาคที่ 1, 2 ห้ามซ้ำในปีเดียวกัน
 
-ทีมอื่นอ้างตารางนี้ — ทีม A: `class_subject`, `semester_setting`, `teacher_unavailability`, `teaching_group`, `timetable_history`, `timetable_version` · ทีม C: `AssessmentRound`, `CharacteristicRound`, `EducationDocument`, `GenerationJob`, `HomeVisit`, `HomeVisitPeriod`, `Screening`, `TeacherResponsibility`
+ทีมอื่นอ้างตารางนี้ — ทีม A: `class_subject`, `semester_setting`, `teacher_unavailability`, `teaching_group`, `timetable_history`, `timetable_version` · ทีม C: `assessment_round`, `home_visit`, `home_visit_period`, `screening`, `trait_round`
 
 | Column | Key | Type | อ้างถึง | Description |
 | --- | --- | --- | --- | --- |
@@ -714,8 +725,6 @@
 
 แบบร่างอีเมลสำเร็จรูปสำหรับแจ้งผลผู้ปกครอง
 
-> ⚠️ **ยังไม่เคลียร์:** ซ้ำกับ `Notification` ของทีม C (schema `care`) · ยังไม่ได้ตกลงว่าจะใช้ของใคร · คอลัมน์ฝั่ง C ดู `data-dict-team-c.md`
-
 | Column | Key | Type | อ้างถึง | Description |
 | --- | --- | --- | --- | --- |
 | template_key | PK | VARCHAR |  | รหัสแบบร่าง |
@@ -738,8 +747,6 @@
 
 ประวัติการทำรายการของเจ้าหน้าที่
 
-> ⚠️ **ยังไม่เคลียร์:** ซ้ำกับ `ChangeLog` ของทีม C (schema `care`) · ยังไม่ได้ตกลงว่าจะใช้ของใคร · คอลัมน์ฝั่ง C ดู `data-dict-team-c.md`
-
 | Column | Key | Type | อ้างถึง | Description |
 | --- | --- | --- | --- | --- |
 | activity_log_id | PK | INTEGER GENERATED BY DEFAULT AS IDENTITY |  | รหัสรายการ |
@@ -757,7 +764,7 @@
 
 ข้อมูลหลักของบุคลากร/ครู (ตารางแม่ของตารางบุคลากรทุกตาราง)
 
-ทีมอื่นอ้างตารางนี้ — ทีม A: `class_subject_teacher`, `locked_activity_teacher`, `teacher_condition`, `teacher_learning_area`, `teacher_subject`, `teacher_unavailability`, `teaching_group`, `timetable_entry_teacher`
+ทีมอื่นอ้างตารางนี้ — ทีม A: `class_subject_teacher`, `locked_activity_teacher`, `teacher_condition`, `teacher_learning_area`, `teacher_subject`, `teacher_unavailability`, `teaching_group`, `timetable_entry_teacher` · ทีม C: `support_case`
 
 | Column | Key | Type | อ้างถึง | Description |
 | --- | --- | --- | --- | --- |
@@ -997,7 +1004,7 @@
 
 ผู้ใช้งานระบบ 1 บุคลากรมีได้ 1 บัญชี ชื่อและตำแหน่งดึงจาก Employees
 
-ทีมอื่นอ้างตารางนี้ — ทีม A: `activity_result`, `assessment_item`, `attendance_session`, `curriculum`, `grade_change_log`, `grade_submission`, `grading_policy`, `ms_waiver`, `notification`, `remedial_attempt`, `review_note`, `schedule_change_request`, `student_score`, `student_trait_score`, `teacher_unavailability`, `timetable_history`, `timetable_version`, `unlock_request` · ทีม C: `AssessmentAssignment`, `AssessmentResult`, `AssessmentRound`, `BehaviorEntry`, `CaseActivity`, `ChangeLog`, `CharacteristicEvaluation`, `CharacteristicRound`, `DocumentLayoutVersion`, `DocumentRequest`, `EducationDocument`, `FileObject`, `GenerationJob`, `HomeVisit`, `HomeVisitAppointment`, `HomeVisitPeriod`, `Notification`, `ParentStudentLink`, `RegistryCorrectionRequest`, `RuleSetVersion`, `Screening`, `ScreeningItemAnswer`, `StudentCard`, `StudentWatch`, `SupportCase`, `TeacherResponsibility`
+ทีมอื่นอ้างตารางนี้ — ทีม A: `activity_result`, `assessment_item`, `attendance_session`, `curriculum`, `grade_change_log`, `grade_submission`, `grading_policy`, `ms_waiver`, `notification`, `remedial_attempt`, `review_note`, `schedule_change_request`, `student_score`, `student_trait_score`, `teacher_unavailability`, `timetable_history`, `timetable_version`, `unlock_request` · ทีม C: `assessment_assignment`, `assessment_result`, `assessment_round`, `behavior_entry`, `case_activity`, `change_log`, `consent_record`, `data_access_log`, `file_object`, `generation_job`, `home_visit`, `home_visit_appointment`, `home_visit_period`, `notification`, `registry_correction_request`, `rule_set_version`, `screening_item_answer`, `student_card`, `student_watch`, `support_case`, `trait_evaluation`, `trait_round`
 
 | Column | Key | Type | อ้างถึง | Description |
 | --- | --- | --- | --- | --- |
@@ -1005,9 +1012,14 @@
 | employee_id | UK | INTEGER |  | เป็นบัญชีของบุคลากรคนไหน |
 | access_role |  | VARCHAR |  | ผู้อำนวยการ/รองผู้อำนวยการ/ผู้ดูแลระบบ/ครู |
 | is_active |  | BOOLEAN |  | ใช้งานอยู่ไหม |
+| student_id 🆕 | FK, UK | INTEGER NULL† | `student` | เป็นบัญชีของนักเรียนคนไหน (ว่าง = ไม่ใช่บัญชีนักเรียน) |
 
 ข้อบังคับ
 - บุคลากร 1 คนมีบัญชีได้ 1 บัญชี และอาจยังไม่มีบัญชี · ตารางที่อ้างตัวครูให้อ้าง `employee.employee_id`
+- `employee_id` ว่างได้ · UK `(student_id)` นักเรียน 1 คนมี 1 บัญชี
+- CHECK `num_nonnulls(employee_id, student_id) <= 1` † · บัญชีผู้ปกครองว่างทั้งสองช่อง ผูกกับนักเรียนผ่าน `parent_student_link`
+- `access_role` มี 6 บทบาท: ผู้อำนวยการ · รองผู้อำนวยการ · ผู้ดูแลระบบ · ครู · นักเรียน · ผู้ปกครอง (A-6)
+- นักเรียนสถานะ `studying` มีบัญชีทุกคน (A-1) · ผู้ปกครอง 1 คน 1 บัญชี จับคู่คนเดียวกันจาก `student_guardian.citizen_id` (A-2)
 
 #### 54. permission
 
@@ -1021,6 +1033,7 @@
 
 ข้อบังคับ
 - ค่าในตาราง: สิทธิ์เดิม 6 รายการ + `academic_teach` (ครูผู้สอน) + `academic_manage` (ครูฝ่ายวิชาการ) · ทีมอื่นอ้างด้วย `permission_key` ไม่ใช่ `permission_id`
+- เพิ่มอีก 18 รายการ `care.*` ของทีม C (A-7) · รายชื่อครบอยู่ภาคผนวก ก ของ `raw/erd/from-team-c/reply-to-team-b-2026-12-18.md`
 
 #### 55. user_permission
 
@@ -1049,6 +1062,9 @@
 | display_order |  | INTEGER |  | ลำดับ |
 | is_active |  | BOOLEAN |  | ใช้งานอยู่ไหม |
 
+ข้อบังคับ
+- ใช้รายชื่อผู้ลงนามที่นี่ที่เดียวทั้ง ปพ.1–7 (S-1)
+
 #### 57. doc_signatory
 
 เอกสารชนิดไหนให้ใครลงนามได้ (หนึ่งชนิดมีได้หลายคน)
@@ -1058,6 +1074,173 @@
 | doc_signatory_id | PK | INTEGER GENERATED BY DEFAULT AS IDENTITY |  | รหัสรายการ |
 | signatory_id | FK | INTEGER | `signatory` | ผู้ลงนามคนไหน |
 | doc_type |  | VARCHAR |  | ชนิดเอกสาร |
+| display_order 🆕 |  | INTEGER |  | ลำดับลายเซ็นของเอกสารชนิดนั้น (S-4) |
 
 ข้อบังคับ
 - UK `(doc_type, signatory_id)` · คู่นี้ซ้ำไม่ได้
+- `doc_type` ของเอกสารที่ทีม C ทำใช้ `PP3` `PP4` `PP5` `PP6` `PP7` ตรงกับ `document_type.doc_type_code` (S-2)
+
+### ตารางที่ตกลงกับทีม C 18 ธ.ค. 2569
+
+#### 58. document_type
+
+🆕 ประเภทเอกสาร ปพ. (ย้ายจากทีม C)
+
+| Column | Key | Type | อ้างถึง | Description |
+| --- | --- | --- | --- | --- |
+| doc_type_code | PK | VARCHAR(5) |  | `PP3`–`PP7` |
+| name |  | VARCHAR(100) NOT NULL |  | ชื่อเอกสาร |
+| scope_level |  | VARCHAR(20) NOT NULL |  | ขอบเขตเอกสาร: รายนักเรียน / รายห้อง / ทั้งรุ่น |
+| requires_request |  | BOOLEAN NOT NULL |  | ต้องมีคำขอก่อน (ปพ.7) |
+| return_to_requester |  | BOOLEAN NOT NULL |  | ส่งกลับให้ครูผู้ขอ |
+
+ข้อบังคับ
+- CHECK `scope_level IN ('student', 'classroom', 'cohort')`
+- ตัด `signer_titles` แล้ว · ผู้ลงนามและลำดับดูจาก `doc_signatory` (S-4)
+
+#### 59. document_layout_version
+
+🆕 รูปแบบเอกสาร ปพ. ที่ผู้ดูแลระบบตั้งค่า (ย้ายจากทีม C)
+
+| Column | Key | Type | อ้างถึง | Description |
+| --- | --- | --- | --- | --- |
+| layout_id | PK | INTEGER GENERATED BY DEFAULT AS IDENTITY |  | รหัสรูปแบบ |
+| doc_type_code | FK | VARCHAR(5) NOT NULL | `document_type` | ประเภทเอกสาร |
+| version_no |  | SMALLINT NOT NULL |  | เวอร์ชันของรูปแบบ |
+| config |  | JSONB NOT NULL |  | ช่องที่ซ่อนและข้อความที่โรงเรียนกำหนด |
+| created_by | FK | INTEGER NOT NULL | `app_user` | ผู้ตั้งค่า |
+| created_at |  | TIMESTAMPTZ NOT NULL |  | เวลาบันทึก |
+
+ข้อบังคับ
+- UK `(doc_type_code, version_no)`
+- trigger ห้ามแก้หรือลบแถว · แก้รูปแบบ = เพิ่มเวอร์ชันใหม่
+
+#### 60. document_request
+
+🆕 คำขอจัดทำ ปพ.7 (ย้ายจากทีม C)
+
+ทีมอื่นอ้างตารางนี้ — ทีม C: `generation_job`
+
+| Column | Key | Type | อ้างถึง | Description |
+| --- | --- | --- | --- | --- |
+| request_id | PK | INTEGER GENERATED BY DEFAULT AS IDENTITY |  | รหัสคำขอ |
+| doc_type_code | FK | VARCHAR(5) NOT NULL | `document_type` | ประเภทเอกสาร |
+| student_id | FK | INTEGER NOT NULL | `student` | นักเรียน |
+| requested_by | FK | INTEGER NOT NULL | `app_user` | ครูผู้ขอ |
+| requested_at |  | TIMESTAMPTZ NOT NULL |  | เวลาขอ |
+| status |  | VARCHAR(20) NOT NULL |  | รอรับคำขอ / รับแล้ว / จัดทำเสร็จ / ส่งกลับให้ครูแล้ว |
+| handled_by | FK | INTEGER NULL | `app_user` | ผู้รับคำขอ |
+| accepted_at |  | TIMESTAMPTZ NULL |  | เวลารับ |
+| returned_at |  | TIMESTAMPTZ NULL |  | เวลาส่งกลับให้ครู |
+
+ข้อบังคับ
+- CHECK `status IN ('pending', 'accepted', 'completed', 'returned')`
+- CHECK `status = 'pending' OR accepted_at IS NOT NULL`
+- CHECK `status <> 'returned' OR returned_at IS NOT NULL`
+
+#### 61. education_document
+
+🆕 เอกสาร ปพ. 1 ฉบับ (ย้ายจากทีม C · ทีม C เขียนผ่าน API)
+
+ทีมอื่นอ้างตารางนี้ — ทีม C: `generation_job_item`
+
+| Column | Key | Type | อ้างถึง | Description |
+| --- | --- | --- | --- | --- |
+| document_id | PK | INTEGER GENERATED BY DEFAULT AS IDENTITY |  | รหัสฉบับ |
+| doc_type_code | FK | VARCHAR(5) NOT NULL | `document_type` | ประเภทเอกสาร |
+| academic_year | FK | INTEGER NOT NULL | `academic_year` | ปีการศึกษา |
+| semester_id | FK | INTEGER NULL | `semester` | ภาคเรียน |
+| student_id | FK | INTEGER NULL | `student` | นักเรียน (เมื่อ `scope_level = student`) |
+| classroom_id | FK | INTEGER NULL | `classroom` | ห้อง (เมื่อ `scope_level = classroom`) |
+| version_no |  | SMALLINT NOT NULL |  | ฉบับที่ของเอกสารขอบเขตเดียวกัน |
+| doc_no |  | VARCHAR(30) NULL |  | เลขที่เอกสาร |
+| layout_id | FK | INTEGER NULL | `document_layout_version` | รูปแบบที่ใช้ (ว่าง = รูปแบบมาตรฐาน) |
+| file_id | UK | INTEGER NOT NULL |  | รหัสไฟล์ใน `care.file_object` ของทีม C · **ไม่ทำ FK** (P-3) |
+| status |  | VARCHAR(20) NOT NULL |  | สถานะฉบับ |
+| signatures |  | JSONB NULL |  | การลงนาม เรียงตาม `doc_signatory.display_order` · เก็บชื่อ ณ วันลงนาม และ `signatory_id` |
+| delivered_at |  | TIMESTAMPTZ NULL |  | เวลาส่งมอบ |
+| delivered_by | FK | INTEGER NULL | `app_user` | ผู้ส่งมอบ |
+
+ข้อบังคับ
+- CHECK `status IN ('printed', 'signed', 'delivered', 'superseded')`
+- UK `(doc_type_code, academic_year, semester_id, student_id, classroom_id, version_no)` NULLS NOT DISTINCT
+- UK `(doc_type_code, academic_year, semester_id, student_id, classroom_id)` NULLS NOT DISTINCT `WHERE status <> 'superseded'` · ฉบับปัจจุบันมีได้ 1 ฉบับต่อขอบเขต
+- CHECK `status <> 'delivered' OR delivered_at IS NOT NULL`
+- CHECK `status NOT IN ('signed', 'delivered') OR signatures IS NOT NULL`
+- trigger: ปีของ `semester_id` และ `classroom_id` ต้องตรงกับ `academic_year` (H-4)
+- trigger: ขอบเขตตรงกับ `document_type.scope_level` (`student` มีแค่ `student_id` · `classroom` มีแค่ `classroom_id` · `cohort` ว่างทั้งคู่) และ `layout_id` เป็นของ `doc_type_code` เดียวกัน
+- ตัด `job_id` แล้ว · ทีม C ผูกจาก `generation_job_item` ฝั่งตัวเอง (P-2)
+
+#### 62. grade_level_head
+
+🆕 หัวหน้าระดับและรองหัวหน้าระดับ ต่อระดับชั้นต่อปีการศึกษา
+
+| Column | Key | Type | อ้างถึง | Description |
+| --- | --- | --- | --- | --- |
+| grade_level_head_id | PK | INTEGER GENERATED BY DEFAULT AS IDENTITY |  | รหัสรายการ |
+| education_level_id | FK | INTEGER NOT NULL | `education_level` | ระดับชั้น |
+| academic_year | FK | INTEGER NOT NULL | `academic_year` | ปีการศึกษา |
+| employee_id | FK | INTEGER NOT NULL | `employee` | บุคลากรคนไหน |
+| role |  | VARCHAR NOT NULL |  | หัวหน้า / รอง |
+
+ข้อบังคับ
+- CHECK `role IN ('head', 'deputy')`
+- UK `(education_level_id, academic_year, role)` · หัวหน้า 1 รอง 1 ต่อระดับต่อปี
+- UK `(education_level_id, academic_year, employee_id)`
+
+#### 63. parent_student_link
+
+🆕 ผูกบัญชีผู้ปกครองกับนักเรียน (ย้ายจากทีม C)
+
+| Column | Key | Type | อ้างถึง | Description |
+| --- | --- | --- | --- | --- |
+| link_id | PK | INTEGER GENERATED BY DEFAULT AS IDENTITY |  | รหัสการผูกบัญชี |
+| user_id | FK | INTEGER NOT NULL | `app_user` | บัญชีผู้ปกครอง (เดิมทีม C ชื่อ `parent_id`) |
+| student_id | FK | INTEGER NOT NULL | `student` | นักเรียน |
+| linked_at |  | TIMESTAMPTZ NOT NULL |  | วันที่ผูก |
+
+ข้อบังคับ
+- UK `(user_id, student_id)` (C-1)
+- ตัด `is_primary` แล้ว · ผู้ติดต่อหลักดู `student_guardian.is_primary_contact`
+
+#### 64. registry_correction_request
+
+🆕 กล่องขาเข้าของคำขอแก้ข้อมูลทะเบียน ทีม C สร้างผ่าน API (R-1)
+
+| Column | Key | Type | อ้างถึง | Description |
+| --- | --- | --- | --- | --- |
+| registry_correction_request_id | PK | INTEGER GENERATED BY DEFAULT AS IDENTITY |  | รหัสคำขอ |
+| student_id | FK | INTEGER NOT NULL | `student` | นักเรียนที่ขอแก้ข้อมูล |
+| field_key |  | VARCHAR(80) NOT NULL |  | คอลัมน์ที่ขอแก้ แบบ ตาราง.คอลัมน์ เช่น `student_guardian.phone_number` |
+| old_value |  | TEXT NULL |  | ค่าเดิม |
+| new_value |  | TEXT NOT NULL |  | ค่าที่ขอให้แก้ |
+| requested_by | FK | INTEGER NOT NULL | `app_user` | ครูผู้ขอ |
+| requested_at |  | TIMESTAMPTZ NOT NULL |  | เวลาขอ |
+| result_item_id |  | INTEGER NULL |  | รหัสอ้างอิงฝั่งทีม C · **ไม่ทำ FK** |
+| status |  | VARCHAR NOT NULL† |  | รอตรวจ / แก้แล้ว / ปฏิเสธ |
+| handled_by | FK | INTEGER NULL† | `app_user` | เจ้าหน้าที่งานทะเบียนที่ตรวจ |
+| handled_at |  | TIMESTAMPTZ NULL† |  | เวลาที่ตรวจ |
+
+ข้อบังคับ
+- CHECK `status IN ('pending', 'approved', 'rejected')` †
+- รายการ `field_key` ที่ขอแก้ได้อยู่ภาคผนวก ง ของ `raw/erd/from-team-c/reply-to-team-b-2026-12-18.md` (R-3)
+- คนละตารางกับคิวสำรองของทีม C ซึ่งทีม C จะเปลี่ยนชื่อ (C2-3)
+
+#### 65. data_access_log
+
+🆕 ประวัติการเปิดดูข้อมูลอ่อนไหวของทีม B (PDPA) รูปแบบเดียวกับ `care.data_access_log` (L-2)
+
+| Column | Key | Type | อ้างถึง | Description |
+| --- | --- | --- | --- | --- |
+| access_id | PK | INTEGER GENERATED BY DEFAULT AS IDENTITY |  | รหัสรายการ |
+| user_id | FK | INTEGER NOT NULL | `app_user` | ผู้เปิดดู |
+| student_id | FK | INTEGER NOT NULL | `student` | นักเรียนเจ้าของข้อมูล |
+| data_category |  | VARCHAR(20) NOT NULL |  | หมวดข้อมูลที่เปิด · ทีม B ยังไม่กำหนดรายการค่า จึงยังไม่มี CHECK |
+| entity_id |  | INTEGER NULL |  | แถวที่เปิด (ว่าง = เปิดทั้งหมวด) |
+| action |  | VARCHAR(20) NOT NULL |  | เปิดดู / ดาวน์โหลด |
+| accessed_at |  | TIMESTAMPTZ NOT NULL |  | เวลาเปิด |
+
+ข้อบังคับ
+- CHECK `action IN ('view', 'download')`
+- INDEX `(student_id, accessed_at)` · `(user_id, accessed_at)`
+- บัญชีของแอปได้แค่ `INSERT` และ `SELECT` (ห้ามแก้หรือลบประวัติ)
